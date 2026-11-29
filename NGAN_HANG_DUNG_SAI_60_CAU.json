@@ -1,0 +1,842 @@
+[
+  {
+    "id": "TF-M1-01",
+    "type": "truefalse",
+    "module": "m1",
+    "level": 1,
+    "prompt": "Trong nguyên tử trung hòa, số proton bằng số electron.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Nguyên tử trung hòa có tổng điện tích bằng 0 nên p = e.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M1-02",
+    "type": "truefalse",
+    "module": "m1",
+    "level": 1,
+    "prompt": "Neutron mang điện tích dương bằng điện tích proton.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Neutron không mang điện; proton mang điện tích +1e.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M1-03",
+    "type": "truefalse",
+    "module": "m1",
+    "level": 2,
+    "prompt": "Hầu hết khối lượng nguyên tử tập trung ở hạt nhân.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Proton và neutron có khối lượng lớn hơn electron rất nhiều.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M1-04",
+    "type": "truefalse",
+    "module": "m1",
+    "level": 2,
+    "prompt": "Mọi đồng vị của hydrogen đều có ít nhất một neutron.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Đồng vị ¹H (protium) không có neutron.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M1-05",
+    "type": "truefalse",
+    "module": "m1",
+    "level": 2,
+    "prompt": "Khối lượng một electron xấp xỉ khối lượng một proton.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Khối lượng proton lớn hơn electron xấp xỉ 1836 lần.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M1-06",
+    "type": "truefalse",
+    "module": "m1",
+    "level": 3,
+    "prompt": "Kích thước hạt nhân nhỏ hơn rất nhiều so với kích thước nguyên tử.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Bán kính hạt nhân vào cỡ 10⁻¹⁵ m, còn bán kính nguyên tử vào cỡ 10⁻¹⁰ m.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M2-01",
+    "type": "truefalse",
+    "module": "m2",
+    "level": 1,
+    "prompt": "Số khối A được tính theo công thức A = Z + N.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Z là số proton, N là số neutron.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M2-02",
+    "type": "truefalse",
+    "module": "m2",
+    "level": 2,
+    "prompt": "Trong nguyên tử trung hòa, tổng số hạt p, n, e bằng 2Z + N.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Vì p = e = Z, tổng p + n + e = 2Z + N.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M2-03",
+    "type": "truefalse",
+    "module": "m2",
+    "level": 3,
+    "prompt": "Nguyên tử có 11 proton và 12 neutron có số khối bằng 12.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Số khối A = 11 + 12 = 23.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M2-04",
+    "type": "truefalse",
+    "module": "m2",
+    "level": 2,
+    "prompt": "Nguyên tử có 17 electron thì nhất thiết có 17 neutron.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Số electron của nguyên tử trung hòa bằng số proton, không quyết định số neutron.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M2-05",
+    "type": "truefalse",
+    "module": "m2",
+    "level": 4,
+    "prompt": "Biết tổng số hạt S và số khối A của nguyên tử trung hòa thì Z = S − A.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "S = 2Z + N và A = Z + N nên S − A = Z.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M2-06",
+    "type": "truefalse",
+    "module": "m2",
+    "level": 3,
+    "prompt": "Nguyên tử trung hòa có tổng 40 hạt và số khối 27 thì Z = 13.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Z = S − A = 40 − 27 = 13.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M3-01",
+    "type": "truefalse",
+    "module": "m3",
+    "level": 1,
+    "prompt": "Thể tích hình cầu có bán kính r là V = 4πr³/3.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Công thức thể tích hình cầu: V = 4πr³/3.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M3-02",
+    "type": "truefalse",
+    "module": "m3",
+    "level": 2,
+    "prompt": "Nếu bán kính hình cầu tăng gấp đôi thì thể tích tăng gấp đôi.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Thể tích tỉ lệ r³; tăng bán kính 2 lần làm thể tích tăng 8 lần.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M3-03",
+    "type": "truefalse",
+    "module": "m3",
+    "level": 1,
+    "prompt": "1 Å bằng 10⁻¹⁰ m.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Đơn vị ångström: 1 Å = 10⁻¹⁰ m.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M3-04",
+    "type": "truefalse",
+    "module": "m3",
+    "level": 2,
+    "prompt": "Trong mô hình tinh thể có độ đặc khít 74%, tổng thể tích các nguyên tử bằng 74% thể tích tinh thể.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Độ đặc khít là phần thể tích các quả cầu nguyên tử chiếm trong tinh thể.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M3-05",
+    "type": "truefalse",
+    "module": "m3",
+    "level": 3,
+    "prompt": "Khi biết khối lượng mol M và khối lượng riêng D, thể tích một mol tinh thể bằng M/D.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Từ D = m/V, thể tích 1 mol tinh thể bằng M/D.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M3-06",
+    "type": "truefalse",
+    "module": "m3",
+    "level": 4,
+    "prompt": "Ở cùng khối lượng mol và khối lượng riêng, độ đặc khít nhỏ hơn luôn làm bán kính nguyên tử tính được lớn hơn.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Theo mô hình hình cầu, r³ tỉ lệ độ đặc khít × M/D; độ đặc khít nhỏ hơn dẫn tới r nhỏ hơn.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M4-01",
+    "type": "truefalse",
+    "module": "m4",
+    "level": 1,
+    "prompt": "Các đồng vị cùng nguyên tố có cùng số proton.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Các đồng vị có cùng Z và khác số neutron.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M4-02",
+    "type": "truefalse",
+    "module": "m4",
+    "level": 2,
+    "prompt": "Hai nguyên tử có cùng số khối thì chắc chắn là đồng vị.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Đồng vị phải có cùng số proton; cùng A chưa đủ.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M4-03",
+    "type": "truefalse",
+    "module": "m4",
+    "level": 3,
+    "prompt": "Kí hiệu ³⁷₁₇Cl biểu thị nguyên tử chlorine có 17 proton và 20 neutron.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "N = A − Z = 37 − 17 = 20.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M4-04",
+    "type": "truefalse",
+    "module": "m4",
+    "level": 2,
+    "prompt": "Thay đổi số neutron làm đổi tên nguyên tố hóa học.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Tên nguyên tố được quyết định bởi số proton Z.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M4-05",
+    "type": "truefalse",
+    "module": "m4",
+    "level": 2,
+    "prompt": "Hai đồng vị ³⁵Cl và ³⁷Cl có cùng số electron khi đều là nguyên tử trung hòa.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Cả hai có Z = 17 nên đều có 17 electron.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M4-06",
+    "type": "truefalse",
+    "module": "m4",
+    "level": 3,
+    "prompt": "Nguyên tử có Z = 8 và A = 18 có 10 neutron.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "N = 18 − 8 = 10.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M5-01",
+    "type": "truefalse",
+    "module": "m5",
+    "level": 1,
+    "prompt": "Nguyên tử khối trung bình của nguyên tố phụ thuộc vào tỷ lệ các đồng vị.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Nguyên tử khối trung bình là trung bình có trọng số theo độ phổ biến đồng vị.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M5-02",
+    "type": "truefalse",
+    "module": "m5",
+    "level": 2,
+    "prompt": "Trong mô hình phổ khối của các ion đồng vị mang điện tích +1, m/z gần với số khối của đồng vị.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Khi z = +1, m/z gần bằng khối lượng của ion, thường được xấp xỉ theo số khối.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M5-03",
+    "type": "truefalse",
+    "module": "m5",
+    "level": 1,
+    "prompt": "Tổng phần trăm số nguyên tử của các đồng vị một nguyên tố phải bằng 100%.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Các đồng vị xét đầy đủ chiếm toàn bộ mẫu nguyên tố.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M5-04",
+    "type": "truefalse",
+    "module": "m5",
+    "level": 3,
+    "prompt": "Nguyên tố có 50% đồng vị A = 10 và 50% đồng vị A = 11 có số khối trung bình gần đúng bằng 10,5.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "(10×50 + 11×50)/100 = 10,5.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M5-05",
+    "type": "truefalse",
+    "module": "m5",
+    "level": 2,
+    "prompt": "Đỉnh cao nhất trên phổ khối luôn tương ứng đồng vị có số khối lớn nhất.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Đỉnh cao biểu thị độ phổ biến cao nhất, không nhất thiết là số khối lớn nhất.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M5-06",
+    "type": "truefalse",
+    "module": "m5",
+    "level": 3,
+    "prompt": "Nếu hai đồng vị có số khối 63 và 65, tỷ lệ 75% và 25%, giá trị trung bình xấp xỉ 63,5.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "(63×75 + 65×25)/100 = 63,5.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M6-01",
+    "type": "truefalse",
+    "module": "m6",
+    "level": 3,
+    "prompt": "Trong phân tử trung hòa H₂O, số proton tổng cộng bằng 10.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Hai H có 2×1 proton và O có 8 proton, tổng là 10.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M6-02",
+    "type": "truefalse",
+    "module": "m6",
+    "level": 1,
+    "prompt": "Số proton của phân tử trung hòa bằng tổng số proton của các nguyên tử cấu thành.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Số proton bảo toàn khi các nguyên tử tạo phân tử bằng liên kết hóa học.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M6-03",
+    "type": "truefalse",
+    "module": "m6",
+    "level": 3,
+    "prompt": "Trong CO₂ trung hòa, tổng số electron bằng 22.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "C có 6 electron, hai O có 2×8; tổng bằng 22.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M6-04",
+    "type": "truefalse",
+    "module": "m6",
+    "level": 2,
+    "prompt": "Muốn đếm neutron trong phân tử, chỉ cần biết số hiệu nguyên tử các nguyên tố.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Cần biết đồng vị hoặc số khối của các nguyên tử cấu thành.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M6-05",
+    "type": "truefalse",
+    "module": "m6",
+    "level": 2,
+    "prompt": "Phân tử trung hòa có tổng số electron bằng tổng số proton.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Điện tích toàn phân tử bằng 0 nên số electron bằng số proton.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M6-06",
+    "type": "truefalse",
+    "module": "m6",
+    "level": 4,
+    "prompt": "Trong Na₂O trung hòa, nếu các nguyên tử đều dùng ²³Na và ¹⁶O, tổng số neutron là 28.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Mỗi ²³Na có 12 neutron, ¹⁶O có 8; tổng 2×12 + 8 = 32.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M7-01",
+    "type": "truefalse",
+    "module": "m7",
+    "level": 1,
+    "prompt": "Mỗi orbital nguyên tử có thể chứa tối đa 2 electron.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Theo nguyên lí Pauli, hai electron cùng AO có spin ngược chiều.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M7-02",
+    "type": "truefalse",
+    "module": "m7",
+    "level": 1,
+    "prompt": "Phân lớp p có 3 orbital nguyên tử.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Ba orbital p định hướng theo ba trục khác nhau.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M7-03",
+    "type": "truefalse",
+    "module": "m7",
+    "level": 2,
+    "prompt": "Phân lớp d chứa tối đa 8 electron.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Phân lớp d có 5 AO, mỗi AO tối đa 2 electron: 10 electron.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M7-04",
+    "type": "truefalse",
+    "module": "m7",
+    "level": 2,
+    "prompt": "Lớp L có số lượng electron tối đa bằng 8.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Lớp thứ hai n = 2 chứa tối đa 2n² = 8 electron.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M7-05",
+    "type": "truefalse",
+    "module": "m7",
+    "level": 2,
+    "prompt": "Một phân lớp f có 7 orbital nguyên tử.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Phân lớp f chứa 7 AO và tối đa 14 electron.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M7-06",
+    "type": "truefalse",
+    "module": "m7",
+    "level": 3,
+    "prompt": "Số AO tối đa trong lớp n = 3 là 6.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Số AO trong lớp là n² = 9 đối với n = 3.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M8-01",
+    "type": "truefalse",
+    "module": "m8",
+    "level": 1,
+    "prompt": "Nguyên lí vững bền yêu cầu electron điền vào orbital có mức năng lượng thấp trước.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Ở trạng thái cơ bản, electron chiếm các AO theo chiều mức năng lượng tăng dần, có ngoại lệ cấu hình một số nguyên tố.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M8-02",
+    "type": "truefalse",
+    "module": "m8",
+    "level": 2,
+    "prompt": "Theo quy tắc Hund, các electron ghép đôi ngay trong một AO p trước khi điền vào AO p khác.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Ở các AO suy biến, electron phân bố độc thân với spin song song trước khi ghép đôi.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M8-03",
+    "type": "truefalse",
+    "module": "m8",
+    "level": 3,
+    "prompt": "Cấu hình electron trạng thái cơ bản của Na là 1s²2s²2p⁶3s¹.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Na có Z = 11; điền electron theo thứ tự mức năng lượng.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M8-04",
+    "type": "truefalse",
+    "module": "m8",
+    "level": 3,
+    "prompt": "Nguyên tử oxygen có Z = 8 nên cấu hình electron là 1s²2s²2p⁴.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Tổng electron 2 + 2 + 4 = 8.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M8-05",
+    "type": "truefalse",
+    "module": "m8",
+    "level": 4,
+    "prompt": "Hai electron trong cùng một orbital có thể có bốn số lượng tử hoàn toàn giống nhau.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Theo nguyên lí Pauli, không có hai electron trong cùng nguyên tử có cả bốn số lượng tử giống nhau.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M8-06",
+    "type": "truefalse",
+    "module": "m8",
+    "level": 4,
+    "prompt": "Nguyên tử Fe (Z = 26) ở trạng thái cơ bản có cấu hình [Ar]3d⁶4s².",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Cấu hình electron cơ bản của Fe là [Ar]3d⁶4s².",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M9-01",
+    "type": "truefalse",
+    "module": "m9",
+    "level": 1,
+    "prompt": "Khi tạo cation Na⁺, nguyên tử Na mất một electron.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Na nhường electron lớp ngoài cùng để tạo Na⁺.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M9-02",
+    "type": "truefalse",
+    "module": "m9",
+    "level": 2,
+    "prompt": "Ion Cl⁻ có 18 electron.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Cl có Z = 17, nhận thêm 1 electron thành 18.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M9-03",
+    "type": "truefalse",
+    "module": "m9",
+    "level": 2,
+    "prompt": "Ion Mg²⁺ có nhiều electron hơn nguyên tử Mg trung hòa.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Mg²⁺ mất 2 electron nên ít hơn nguyên tử Mg 2 electron.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M9-04",
+    "type": "truefalse",
+    "module": "m9",
+    "level": 4,
+    "prompt": "Ion Fe²⁺ ở trạng thái cơ bản có cấu hình [Ar]3d⁶.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Fe trung hòa [Ar]3d⁶4s²; tạo Fe²⁺ mất hai electron 4s.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M9-05",
+    "type": "truefalse",
+    "module": "m9",
+    "level": 2,
+    "prompt": "Số proton của ion khác số proton của nguyên tử cùng nguyên tố.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Ion hóa chỉ thay đổi electron, không thay đổi hạt nhân.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M9-06",
+    "type": "truefalse",
+    "module": "m9",
+    "level": 3,
+    "prompt": "Ion O²⁻ có 10 electron.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "O có Z = 8, nhận thêm 2 electron.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M10-01",
+    "type": "truefalse",
+    "module": "m10",
+    "level": 4,
+    "prompt": "Kí hiệu ⁵⁶₂₆Fe³⁺ cho biết ion có 26 proton, 30 neutron và 23 electron.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "p = 26; n = 56−26 = 30; e = 26−3 = 23.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M10-02",
+    "type": "truefalse",
+    "module": "m10",
+    "level": 2,
+    "prompt": "Hai nguyên tử khác Z nhưng cùng A là đồng vị của nhau.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Chúng là đồng khối; đồng vị phải cùng Z.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M10-03",
+    "type": "truefalse",
+    "module": "m10",
+    "level": 4,
+    "prompt": "Tổng số hạt p + n + e của ion X²⁺ bằng 2Z + N − 2.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Ion X²⁺ mất 2 electron: p=Z, e=Z−2, n=N.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M10-04",
+    "type": "truefalse",
+    "module": "m10",
+    "level": 3,
+    "prompt": "Với đồng vị ²⁴Mg²⁺, số neutron bằng 12 nếu Mg có Z=12.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "n = A−Z = 24−12 =12; ion hóa không đổi neutron.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M10-05",
+    "type": "truefalse",
+    "module": "m10",
+    "level": 3,
+    "prompt": "Nếu tỉ lệ hai đồng vị lần lượt 40% và 60%, khối lượng trung bình có thể tính bằng (A₁×40 + A₂×60)/100.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Đây là công thức trung bình có trọng số theo phần trăm đồng vị.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  },
+  {
+    "id": "TF-M10-06",
+    "type": "truefalse",
+    "module": "m10",
+    "level": 2,
+    "prompt": "Với nguyên tử trung hòa, Z = A + N.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Đúng là A = Z + N, nên Z = A−N.",
+    "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+  }
+]

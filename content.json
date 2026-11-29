@@ -1,0 +1,6727 @@
+{
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Hạt cơ bản và khối lượng",
+      "subtitle": "Hạt nhân, electron, điện tích và kích thước nguyên tử",
+      "source": "Phần 1"
+    },
+    {
+      "id": "m2",
+      "title": "Bài toán p – n – e",
+      "subtitle": "Số khối, số hiệu nguyên tử, tổng số hạt",
+      "source": "Phần 2"
+    },
+    {
+      "id": "m3",
+      "title": "Bán kính – khối lượng riêng",
+      "subtitle": "Bài toán thể tích hình cầu và độ đặc khít tinh thể",
+      "source": "Phần 3"
+    },
+    {
+      "id": "m4",
+      "title": "Nguyên tố và đồng vị",
+      "subtitle": "Kí hiệu nguyên tử, số proton, neutron, đồng vị",
+      "source": "Phần 4"
+    },
+    {
+      "id": "m5",
+      "title": "Nguyên tử khối trung bình",
+      "subtitle": "Phần trăm đồng vị, phổ khối lượng",
+      "source": "Phần 5"
+    },
+    {
+      "id": "m6",
+      "title": "Hạt của phân tử",
+      "subtitle": "Đếm proton, neutron, electron trong hợp chất",
+      "source": "Phần 6 và 7"
+    },
+    {
+      "id": "m7",
+      "title": "Orbital, lớp và phân lớp",
+      "subtitle": "AO s,p,d,f; số AO, số electron tối đa",
+      "source": "Phần 8"
+    },
+    {
+      "id": "m8",
+      "title": "Cấu hình electron",
+      "subtitle": "Nguyên lí vững bền, Pauli, quy tắc Hund",
+      "source": "Phần 8"
+    },
+    {
+      "id": "m9",
+      "title": "Cấu hình electron của ion",
+      "subtitle": "Cation, anion, electron lớp ngoài cùng",
+      "source": "Phần 9"
+    },
+    {
+      "id": "m10",
+      "title": "Tổng hợp và nâng cao",
+      "subtitle": "Số hạt ion, hỗn hợp đồng vị, cấu hình và ứng dụng",
+      "source": "Phần 10, ôn tập"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m1",
+      "lead": "Từ thí nghiệm Rutherford đến mô hình hạt nhân – vỏ electron.",
+      "formula": "p(+1) • n(0) • e(−1)",
+      "facts": [
+        "Hạt nhân gồm proton và neutron (riêng đồng vị ¹H không có neutron); electron phân bố ngoài hạt nhân.",
+        "mₚ ≈ 1,6726×10⁻²⁷ kg; mₙ ≈ 1,6749×10⁻²⁷ kg; mₑ ≈ 9,109×10⁻³¹ kg.",
+        "|qₚ| = |qₑ| ≈ 1,602×10⁻¹⁹ C. Nguyên tử trung hòa: p=e.",
+        "Kích thước nguyên tử khoảng 10⁻¹⁰ m, hạt nhân khoảng 10⁻¹⁵–10⁻¹⁴ m.",
+        "Hãy học theo trình tự: nắm khái niệm → thuộc quy tắc → xem ví dụ → luyện câu hỏi → đối chiếu lỗi sai.",
+        "Bảng tra cứu nguyên tố có thể dùng để kiểm tra Z, ký hiệu, tên nguyên tố và mô hình electron phù hợp."
+      ],
+      "steps": [
+        "Xác định thành phần được hỏi: hạt nhân hay toàn nguyên tử.",
+        "Đổi đúng đơn vị kg, g, amu khi tính khối lượng.",
+        "Bỏ qua khối lượng electron chỉ khi bài cho phép dùng gần đúng."
+      ],
+      "example": "Nguyên tử Na có 11p và 12n: khối lượng gần đúng ≈23 amu. Khối lượng electron không đáng kể so với hạt nhân.",
+      "mistake": "Không nhầm “electron có khối lượng nhỏ” thành “electron không có khối lượng”.",
+      "knowledge": [
+        {
+          "title": "Cấu trúc nguyên tử",
+          "points": [
+            "Nguyên tử gồm hạt nhân tích điện dương và vùng vỏ electron tích điện âm.",
+            "Hạt nhân có proton và neutron; đồng vị ¹H không có neutron.",
+            "Proton quyết định nguyên tố hóa học; neutron liên quan đến số khối; electron chi phối phần lớn tính chất hóa học.",
+            "Không mô tả electron như hạt chuyển động trên quỹ đạo hành tinh cố định trong mô hình lượng tử."
+          ]
+        },
+        {
+          "title": "Điện tích và khối lượng",
+          "points": [
+            "Proton: qₚ=+1,602×10⁻¹⁹ C; neutron: qₙ=0; electron: qₑ=−1,602×10⁻¹⁹ C.",
+            "Khối lượng xấp xỉ: mₚ=1,673×10⁻²⁷ kg; mₙ=1,675×10⁻²⁷ kg; mₑ=9,11×10⁻³¹ kg.",
+            "1 amu ≈1,6605×10⁻²⁷ kg; 1 amu bằng 1/12 khối lượng của một nguyên tử ¹²C.",
+            "Khối lượng nguyên tử gần bằng khối lượng hạt nhân, nhưng electron không hoàn toàn không có khối lượng."
+          ]
+        },
+        {
+          "title": "Kích thước và đơn vị",
+          "points": [
+            "1 nm=10⁻⁹ m; 1 Å=10⁻¹⁰ m; 1 pm=10⁻¹² m.",
+            "Kích thước nguyên tử đặc trưng cỡ 10⁻¹⁰ m; hạt nhân cỡ 10⁻¹⁵–10⁻¹⁴ m.",
+            "Đường kính hạt nhân nhỏ hơn đường kính nguyên tử khoảng 10⁴–10⁵ lần, tùy loại nguyên tử và quy ước kích thước.",
+            "Phần lớn thể tích của nguyên tử là khoảng không gian mà electron có thể xuất hiện."
+          ]
+        },
+        {
+          "title": "Ví dụ và tự kiểm tra",
+          "points": [
+            "Nguyên tử ²³Na: 11 proton, 12 neutron và 11 electron nếu trung hòa.",
+            "Đổi 1,673×10⁻²⁷ kg = 1,673×10⁻²⁴ g.",
+            "Tự hỏi: vì sao thay đổi neutron không làm thay đổi danh tính nguyên tố?",
+            "Lưu ý: điện tích hạt nhân theo đơn vị điện tích cơ bản là +Z; theo coulomb bằng +Z·e."
+          ]
+        }
+      ],
+      "elementRefs": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        11,
+        12,
+        13,
+        26
+      ]
+    },
+    {
+      "id": "m2",
+      "lead": "Sử dụng các quan hệ đại số để xác định số hạt trong nguyên tử.",
+      "formula": "A = Z + N  |  S = 2Z + N",
+      "facts": [
+        "Z bằng số proton, cũng là số electron của nguyên tử trung hòa.",
+        "Số khối A=Z+N; số neutron N=A−Z.",
+        "Tổng hạt cơ bản trong nguyên tử trung hòa S=p+n+e=2Z+N.",
+        "Hạt mang điện: p+e=2Z; hạt không mang điện: N.",
+        "Hãy học theo trình tự: nắm khái niệm → thuộc quy tắc → xem ví dụ → luyện câu hỏi → đối chiếu lỗi sai.",
+        "Bảng tra cứu nguyên tố có thể dùng để kiểm tra Z, ký hiệu, tên nguyên tố và mô hình electron phù hợp."
+      ],
+      "steps": [
+        "Đặt Z=p=e, N=n khi nguyên tử trung hòa.",
+        "Lập hệ phương trình từ dữ kiện tổng số hạt / chênh lệch.",
+        "Giải hệ, kiểm tra số hạt nguyên không âm rồi tính A."
+      ],
+      "example": "S=82 và (p+e)−n=22 ⇒ 2Z+N=82, 2Z−N=22 ⇒ Z=26, N=30, A=56.",
+      "mistake": "Trong ion, số electron không còn bằng Z. Chỉ dùng S=2Z+N cho nguyên tử trung hòa.",
+      "knowledge": [
+        {
+          "title": "Đại lượng cơ bản",
+          "points": [
+            "Z: số hiệu nguyên tử, bằng số proton.",
+            "N: số neutron trong hạt nhân.",
+            "A: số khối, A=Z+N, là số nguyên không âm.",
+            "Nguyên tử trung hòa: p=e=Z; tổng số hạt cơ bản S=2Z+N."
+          ]
+        },
+        {
+          "title": "Thiết lập hệ phương trình",
+          "points": [
+            "Số hạt mang điện trong nguyên tử trung hòa: C=p+e=2Z.",
+            "Số hạt không mang điện: N.",
+            "Nếu biết tổng S và hiệu D=C−N thì 2Z=(S+D)/2 và N=(S−D)/2.",
+            "Kiểm tra nghiệm Z nguyên dương, N nguyên không âm và đáp ứng mọi dữ kiện."
+          ]
+        },
+        {
+          "title": "Biến thể bài tập",
+          "points": [
+            "Biết A và Z: N=A−Z. Biết A và N: Z=A−N.",
+            "Biết tổng S và A: vì S=Z+A nên Z=S−A, sau đó N=A−Z.",
+            "Đề liên quan ion: đặt số electron là Z−q (q là số điện tích nguyên của ion), tuyệt đối không tự mặc định e=Z.",
+            "Phân biệt số hạt trong hạt nhân p+n với tổng số hạt toàn nguyên tử p+n+e."
+          ]
+        },
+        {
+          "title": "Ví dụ mẫu",
+          "points": [
+            "Nguyên tử có S=82 và C−N=22: 2Z+N=82; 2Z−N=22 ⇒ Z=26, N=30, A=56.",
+            "Nguyên tử ²⁷Al có Z=13 ⇒ p=13, n=14, e=13.",
+            "Cách kiểm: 2×26+30=82 và 52−30=22.",
+            "Không suy từ một dữ kiện S duy nhất ra Z khi chưa có điều kiện bổ sung."
+          ]
+        }
+      ],
+      "elementRefs": [
+        3,
+        6,
+        8,
+        11,
+        13,
+        17,
+        19,
+        20,
+        26,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "m3",
+      "lead": "Bài toán hình học vi mô, thể tích tinh thể và khối lượng riêng.",
+      "formula": "V = (4/3)πr³  |  ρ = m/V",
+      "facts": [
+        "1 nm = 10³ pm = 10 Å; 1 Å = 10⁻¹⁰ m.",
+        "Khối lượng 1 nguyên tử gần đúng bằng M/Nₐ (M tính theo g/mol).",
+        "Nếu nguyên tử chiếm tỉ phần f thể tích tinh thể thì V_nguyên tử=fV_tinh thể.",
+        "Cần quy đổi cm và nm nhất quán trước khi áp dụng công thức ρ=m/V.",
+        "Hãy học theo trình tự: nắm khái niệm → thuộc quy tắc → xem ví dụ → luyện câu hỏi → đối chiếu lỗi sai.",
+        "Bảng tra cứu nguyên tố có thể dùng để kiểm tra Z, ký hiệu, tên nguyên tố và mô hình electron phù hợp."
+      ],
+      "steps": [
+        "Chọn lượng mẫu 1 mol hoặc 1 cm³ tinh thể.",
+        "Tính tổng thể tích phần hạt cầu từ hệ số đặc khít f.",
+        "Chia cho Nₐ để tìm thể tích một nguyên tử, giải r từ V=(4/3)πr³."
+      ],
+      "example": "Thể tích tinh thể 20 cm³, các quả cầu chiếm 74% ⇒ tổng thể tích nguyên tử là 14,8 cm³.",
+      "mistake": "Không lấy 74% khối lượng thay vì 74% thể tích; phải phân biệt bán kính và đường kính.",
+      "knowledge": [
+        {
+          "title": "Hình học nguyên tử",
+          "points": [
+            "Xấp xỉ nguyên tử hoặc hạt nhân bằng hình cầu: V=4πr³/3.",
+            "Đường kính d=2r; thể tích tỷ lệ với lập phương bán kính.",
+            "Nếu bán kính tăng gấp k lần, thể tích tăng gấp k³ lần.",
+            "Đổi đơn vị trước khi tính: 1 Å=10⁻⁸ cm; 1 nm=10⁻⁷ cm."
+          ]
+        },
+        {
+          "title": "Khối lượng và thể tích mol",
+          "points": [
+            "Một mol nguyên tử có Nₐ≈6,022×10²³ hạt.",
+            "Khối lượng một nguyên tử: m=M/Nₐ khi M là khối lượng mol (g/mol).",
+            "V_tinh thể=M/ρ đối với 1 mol chất, ρ tính bằng g/cm³.",
+            "Thể tích một nguyên tử cầu V₁=f·M/(ρ·Nₐ) khi hệ số đặc khít là f."
+          ]
+        },
+        {
+          "title": "Công thức suy bán kính",
+          "points": [
+            "r=[3fM/(4πρNₐ)]^(1/3), dùng hệ đơn vị đồng nhất.",
+            "Nếu 74% thể tích tinh thể là phần nguyên tử, f=0,74, không phải 74.",
+            "Bài cho 68% ⇒ f=0,68. Giá trị f lấy đúng theo giả thiết của đề, không mặc định mọi tinh thể đều 74%.",
+            "Phân biệt khối lượng riêng của tinh thể với khối lượng riêng giả định của hạt nhân."
+          ]
+        },
+        {
+          "title": "Phương pháp tránh sai",
+          "points": [
+            "Ghi rõ r tính bằng cm rồi đổi nm hoặc pm ở bước cuối.",
+            "Dùng π≈3,14159 và tránh làm tròn sớm trong căn bậc ba.",
+            "Ví dụ: thể tích tinh thể 20 cm³, f=0,74 ⇒ phần nguyên tử chiếm 14,8 cm³.",
+            "Kiểm tra r cỡ 10⁻¹⁰ m với nguyên tử, cỡ 10⁻¹⁵ m với hạt nhân."
+          ]
+        }
+      ],
+      "elementRefs": [
+        11,
+        20,
+        26,
+        29,
+        30,
+        56
+      ]
+    },
+    {
+      "id": "m4",
+      "lead": "Mỗi nguyên tố có “chứng minh thư” duy nhất: số proton Z.",
+      "formula": "ᴬZX  |  A = Z + N",
+      "facts": [
+        "Nguyên tố hóa học là tập hợp nguyên tử cùng Z.",
+        "Kí hiệu ᴬ_ZX: A ở trên trái, Z ở dưới trái.",
+        "Các đồng vị cùng Z, khác N nên khác A.",
+        "Đồng vị của cùng nguyên tố có tính chất hóa học gần giống nhau nhưng khối lượng khác nhau.",
+        "Hãy học theo trình tự: nắm khái niệm → thuộc quy tắc → xem ví dụ → luyện câu hỏi → đối chiếu lỗi sai.",
+        "Bảng tra cứu nguyên tố có thể dùng để kiểm tra Z, ký hiệu, tên nguyên tố và mô hình electron phù hợp."
+      ],
+      "steps": [
+        "Đọc Z từ kí hiệu; tìm nguyên tố trong bảng tuần hoàn.",
+        "Tính N=A−Z; nguyên tử trung hòa có e=Z.",
+        "Để phân biệt đồng vị, so Z trước rồi so A."
+      ],
+      "example": "³⁵₁₇Cl và ³⁷₁₇Cl: cùng Z=17 nên là hai đồng vị chlorine, số neutron lần lượt 18 và 20.",
+      "mistake": "Không kết luận các nguyên tử là đồng vị chỉ vì chúng có cùng số khối.",
+      "knowledge": [
+        {
+          "title": "Nguyên tố hóa học",
+          "points": [
+            "Nguyên tố được xác định duy nhất bởi Z, tức số proton trong hạt nhân.",
+            "Hai nguyên tử có Z giống nhau thuộc cùng một nguyên tố dù số neutron khác nhau.",
+            "Không nhận diện nguyên tố chỉ qua số khối A hoặc tổng số hạt.",
+            "Ví dụ ¹²C và ¹⁴C đều có Z=6 nên đều là carbon."
+          ]
+        },
+        {
+          "title": "Kí hiệu nguyên tử",
+          "points": [
+            "Kí hiệu dạng ᴬ_ZX: A là số khối viết ở trên trái, Z ở dưới trái ký hiệu nguyên tố.",
+            "Số proton p=Z; số neutron n=A−Z; nguyên tử trung hòa có e=Z.",
+            "Ví dụ ²³₁₁Na có 11 proton, 12 neutron và 11 electron.",
+            "Khi viết ion, điện tích được ghi ở góc trên bên phải, ví dụ Na⁺ hoặc O²⁻."
+          ]
+        },
+        {
+          "title": "Đồng vị",
+          "points": [
+            "Đồng vị là các nguyên tử cùng Z nhưng khác N (do đó A khác nhau).",
+            "¹H, ²H, ³H là ba đồng vị của hydrogen; ³⁵Cl và ³⁷Cl là đồng vị của chlorine.",
+            "Đồng vị có tính chất hóa học gần tương tự do cấu trúc electron giống nhau khi trung hòa; tính chất hạt nhân có thể khác.",
+            "Số khối A không phải nguyên tử khối chính xác: sai lệch do năng lượng liên kết hạt nhân."
+          ]
+        },
+        {
+          "title": "Ví dụ nhận diện",
+          "points": [
+            "³⁵₁₇Cl: p=17, n=18, e=17; ³⁷₁₇Cl: p=17, n=20, e=17.",
+            "¹⁴₆C và ¹⁴₇N có cùng A nhưng không cùng nguyên tố.",
+            "Không dùng nguyên tử khối trung bình của nguyên tố thay cho A của một đồng vị cụ thể.",
+            "Tra bảng nguyên tố để đối chiếu Z và kí hiệu trước khi kết luận."
+          ]
+        }
+      ],
+      "elementRefs": [
+        1,
+        6,
+        8,
+        11,
+        17,
+        35,
+        79,
+        82,
+        92
+      ]
+    },
+    {
+      "id": "m5",
+      "lead": "Trung bình có trọng số từ thành phần đồng vị tự nhiên.",
+      "formula": "Ā ≈ Σ(Aᵢ × pᵢ) / 100;  Σpᵢ = 100",
+      "facts": [
+        "Dùng khối lượng đồng vị (hoặc số khối gần đúng theo yêu cầu bài) và tỉ lệ nguyên tử của mỗi đồng vị.",
+        "Nếu dùng tỉ lệ phần trăm, tổng phải bằng 100%.",
+        "Trên phổ khối lượng, độ phong phú tương đối thường đọc từ các đỉnh tương ứng đồng vị.",
+        "Trung bình luôn nằm trong khoảng khối lượng các đồng vị thành phần.",
+        "Hãy học theo trình tự: nắm khái niệm → thuộc quy tắc → xem ví dụ → luyện câu hỏi → đối chiếu lỗi sai.",
+        "Bảng tra cứu nguyên tố có thể dùng để kiểm tra Z, ký hiệu, tên nguyên tố và mô hình electron phù hợp."
+      ],
+      "steps": [
+        "Xác định khối lượng/số khối từng đồng vị.",
+        "Đọc hoặc tìm tỉ lệ thành phần của mỗi đồng vị.",
+        "Tính trung bình có trọng số; kiểm tra kết quả nằm giữa các giá trị."
+      ],
+      "example": "X gồm ³⁵X (75%) và ³⁷X (25%) ⇒ Ā≈35×0,75+37×0,25=35,5.",
+      "mistake": "Không dùng trung bình cộng đơn giản khi tỉ lệ đồng vị không bằng nhau. Phổ khối lượng: không nhầm cường độ đỉnh với số khối; không lấy trung bình cộng khi % khác nhau; không khẳng định kết quả theo số khối là khối lượng đo tuyệt đối.",
+      "knowledge": [
+        {
+          "title": "Trung bình có trọng số",
+          "points": [
+            "Nguyên tử khối trung bình phản ánh thành phần đồng vị và khối lượng từng đồng vị.",
+            "Nếu tỉ lệ là phần trăm: Ā=(m₁p₁+m₂p₂+…)/100 với tổng pᵢ=100%.",
+            "Nếu tỉ lệ là số thập phân: Ā=Σmᵢfᵢ với Σfᵢ=1.",
+            "Bài phổ thông có thể thay mᵢ bằng số khối Aᵢ theo yêu cầu gần đúng."
+          ]
+        },
+        {
+          "title": "Phổ khối lượng",
+          "points": [
+            "Các đỉnh của phổ đồng vị cho biết m/z và độ phong phú tương đối của ion được đo.",
+            "Khi các đồng vị tạo ion mang cùng điện tích +1 thì m/z gần với khối lượng đồng vị.",
+            "Đọc chính xác trục tung và trục hoành, không ngầm đồng nhất cường độ và phần trăm nếu đề chưa quy định.",
+            "Tổng tỉ lệ phần trăm các đồng vị phải bằng 100%."
+          ]
+        },
+        {
+          "title": "Tìm phần trăm chưa biết",
+          "points": [
+            "Với hai đồng vị, đặt x là tỉ lệ của đồng vị 1, còn lại 1−x.",
+            "Giải Ā=m₁x+m₂(1−x) rồi kiểm tra 0≤x≤1.",
+            "Ā luôn nằm giữa khối lượng đồng vị nhẹ nhất và nặng nhất.",
+            "Nếu kết quả lệch khoảng, cần kiểm tra dấu, đơn vị hoặc dữ kiện bài."
+          ]
+        },
+        {
+          "title": "Ví dụ vận dụng",
+          "points": [
+            "Hai đồng vị giả định ³⁵X chiếm 75% và ³⁷X chiếm 25% ⇒ Ā≈35,5.",
+            "Với ⁶³Cu và ⁶⁵Cu, nguyên tử khối trung bình khoảng 63,54 theo số liệu bài học.",
+            "Không lấy trung bình cộng (63+65)/2 nếu độ phong phú không bằng nhau.",
+            "Phân biệt thành phần % số nguyên tử với % khối lượng."
+          ]
+        },
+        {
+          "title": "Đọc phổ khối lượng đồng vị",
+          "points": [
+            "Trục ngang thể hiện tỉ số m/z. Với ion đơn điện tích (z = +1), các đỉnh thường gần bằng số khối của đồng vị trong các bài phổ mô phỏng bậc THPT.",
+            "Trục đứng có thể là phần trăm số nguyên tử hoặc cường độ tương đối; cần đọc rõ nhãn trục và chú giải. Với phổ cho % số nguyên tử, tổng các đỉnh phải đạt 100%.",
+            "Đỉnh cao nhất biểu thị đồng vị phổ biến nhất trong mẫu. Một đỉnh cực nhỏ vẫn tương ứng với một đồng vị có mặt.",
+            "Phổ minh họa của WebApp dựng từ bảng số khối và tỉ lệ bài tập, không phải phổ đo chính xác thực nghiệm."
+          ]
+        },
+        {
+          "title": "Giải toán phổ khối lượng và tỉ lệ đồng vị",
+          "points": [
+            "Nguyên tử khối trung bình gần đúng: Ā = (A₁x₁ + A₂x₂ + …)/100, trong đó Aᵢ là số khối và xᵢ là % số nguyên tử.",
+            "Với hai đồng vị A₁, A₂ và phần trăm x, 100−x: Ā = [A₁x + A₂(100−x)]/100; biến đổi để tính x khi biết Ā.",
+            "Bài đếm số nguyên tử: trước hết đổi Nᵢ/Ntổng × 100% để tìm phần trăm của từng đồng vị, rồi mới tính Ā.",
+            "Cảnh báo: số khối là số nguyên gần bằng khối lượng đồng vị; không đồng nhất công thức sử dụng số khối với nguyên tử khối thực nghiệm chính xác.",
+            "Ví dụ neon: ²⁰Ne 90,9%; ²¹Ne 0,3%; ²²Ne 8,8% ⇒ Ā ≈ 20×0,909 + 21×0,003 + 22×0,088 = 20,179 amu.",
+            "Ví dụ gallium: ⁶⁹Ga 60,1%; ⁷¹Ga 39,9% ⇒ Ā ≈ 69×0,601 + 71×0,399 = 69,798 amu."
+          ]
+        }
+      ],
+      "elementRefs": [
+        5,
+        10,
+        17,
+        29,
+        35,
+        54
+      ]
+    },
+    {
+      "id": "m6",
+      "lead": "Tổng hợp số hạt của các nguyên tử trong phân tử, đơn vị công thức.",
+      "formula": "Σp = Σ(nᵢ × Zᵢ)  |  Σe = Σp (trung hòa)",
+      "facts": [
+        "Tổng số proton của phân tử bằng tổng proton thuộc tất cả nguyên tử.",
+        "Phân tử hoặc đơn vị công thức trung hòa: tổng electron = tổng proton.",
+        "Số neutron của mỗi đồng vị = A−Z, cộng theo số nguyên tử.",
+        "Với ion có điện tích +k: e=Σp−k; điện tích −k: e=Σp+k.",
+        "Hãy học theo trình tự: nắm khái niệm → thuộc quy tắc → xem ví dụ → luyện câu hỏi → đối chiếu lỗi sai.",
+        "Bảng tra cứu nguyên tố có thể dùng để kiểm tra Z, ký hiệu, tên nguyên tố và mô hình electron phù hợp."
+      ],
+      "steps": [
+        "Phân tích đúng công thức, chú ý chỉ số nguyên tử.",
+        "Tìm Z và số khối/đồng vị khi được cho.",
+        "Cộng proton, neutron, electron; điều chỉnh electron nếu hệ là ion."
+      ],
+      "example": "CO₂ trung hòa (Z_C=6; Z_O=8) có 6+2×8=22 proton và 22 electron.",
+      "mistake": "Không nhân số hạt của một nguyên tố với hệ số chỉ số trong công thức.",
+      "knowledge": [
+        {
+          "title": "Cộng số hạt theo công thức",
+          "points": [
+            "Trong phân tử AₓBᵧ, tổng proton P=xZ_A+yZ_B.",
+            "Nếu trung hòa, tổng electron E=P.",
+            "Neutron của từng nguyên tử cần biết đồng vị/số khối; N_total=Σnᵢ(Aᵢ−Zᵢ).",
+            "Số nguyên tử trong công thức phải được nhân với số hạt tương ứng."
+          ]
+        },
+        {
+          "title": "Phân tử và ion đa nguyên tử",
+          "points": [
+            "Với ion có điện tích q tính bằng đơn vị điện tích cơ bản: E=P−q.",
+            "Cation q>0 ít electron hơn proton; anion q<0 nhiều electron hơn proton.",
+            "Ion SO₄²⁻ có P=16+4×8=48 và E=48+2=50.",
+            "Ion NH₄⁺ có P=7+4×1=11 và E=10."
+          ]
+        },
+        {
+          "title": "Tính tổng cơ bản",
+          "points": [
+            "Tổng số hạt cơ bản trong một phân tử trung hòa: S=P+N_total+E=2P+N_total.",
+            "Đề cho tổng S và hiệu số hạt mang điện – không mang điện cho phép lập hệ tìm P và N_total.",
+            "Nếu đề không cung cấp đồng vị/số neutron, không thể xác định N_total chính xác chỉ từ kí hiệu nguyên tố.",
+            "Đọc cẩn thận X₂O, XO₂ và các dấu ngoặc trong công thức hợp chất."
+          ]
+        },
+        {
+          "title": "Ví dụ và kiểm tra",
+          "points": [
+            "CO₂ trung hòa: P=6+2×8=22, E=22.",
+            "H₂O trung hòa: P=2×1+8=10, E=10.",
+            "Với ¹²C và ¹⁶O, CO₂ có N_total=6+2×8=22 nên S=66.",
+            "Không nhầm số proton của ion với số electron; ion hóa không thay đổi hạt nhân."
+          ]
+        }
+      ],
+      "elementRefs": [
+        1,
+        6,
+        7,
+        8,
+        11,
+        16,
+        17,
+        20
+      ]
+    },
+    {
+      "id": "m7",
+      "lead": "Orbital là vùng không gian có xác suất tìm thấy electron cao.",
+      "formula": "AO/lớp = n²  |  e tối đa/lớp = 2n²",
+      "facts": [
+        "AO s gần hình cầu; AO p thường có hình số 8 nổi.",
+        "Các phân lớp s, p, d, f lần lượt có 1, 3, 5, 7 AO.",
+        "Mỗi AO chứa tối đa hai electron ngược spin.",
+        "Các lớp K,L,M,N ứng với n=1,2,3,4 và tối đa 2,8,18,32 electron.",
+        "Hãy học theo trình tự: nắm khái niệm → thuộc quy tắc → xem ví dụ → luyện câu hỏi → đối chiếu lỗi sai.",
+        "Bảng tra cứu nguyên tố có thể dùng để kiểm tra Z, ký hiệu, tên nguyên tố và mô hình electron phù hợp."
+      ],
+      "steps": [
+        "Xác định lớp n hoặc phân lớp s,p,d,f.",
+        "Tính số AO; mỗi AO chứa tối đa 2 electron.",
+        "Phân biệt tổng số AO của lớp và số AO của phân lớp."
+      ],
+      "example": "Lớp M (n=3) chứa 1 AO 3s + 3 AO 3p + 5 AO 3d=9 AO; tối đa 18e.",
+      "mistake": "AO là orbital xác suất, không phải quỹ đạo hành tinh cố định của electron.",
+      "knowledge": [
+        {
+          "title": "Orbital nguyên tử",
+          "points": [
+            "Orbital nguyên tử (AO) biểu diễn vùng không gian có xác suất tìm thấy electron lớn, thường quy ước vùng khoảng 90%.",
+            "AO s có đối xứng cầu; AO p thường có hai thùy theo các trục pₓ, pᵧ, p_z.",
+            "AO không phải đường đi hình elip của electron theo mô hình cổ điển.",
+            "Các AO p trong cùng phân lớp của nguyên tử cô lập có mức năng lượng bằng nhau khi không có nhiễu loạn."
+          ]
+        },
+        {
+          "title": "Lớp, phân lớp và AO",
+          "points": [
+            "Các lớp K, L, M, N tương ứng n=1,2,3,4.",
+            "Một lớp n có n phân lớp, n² AO và tối đa 2n² electron.",
+            "Phân lớp s, p, d, f lần lượt có 1,3,5,7 AO; tối đa 2,6,10,14 electron.",
+            "Ví dụ lớp M: n=3 ⇒ 9 AO, tối đa 18 electron."
+          ]
+        },
+        {
+          "title": "Nguyên lí Pauli và Hund",
+          "points": [
+            "Một AO chứa tối đa 2 electron có spin ngược chiều nhau (Pauli).",
+            "Với các AO suy biến cùng phân lớp, electron điền đơn lẻ với spin song song trước khi ghép đôi (Hund).",
+            "Phân lớp p³ có ba electron độc thân phân bố trên ba AO p.",
+            "Phân lớp p⁴ có một AO ghép đôi và hai AO còn electron độc thân."
+          ]
+        },
+        {
+          "title": "Tính nhanh lớp electron",
+          "points": [
+            "n=1: 1 AO, 2 electron tối đa; n=2: 4 AO, 8 electron.",
+            "n=3: 9 AO, 18 electron; n=4: 16 AO, 32 electron.",
+            "Lưu ý số tối đa một lớp khác với số electron thực tế của nguyên tử ở trạng thái cơ bản.",
+            "Không lấy 2n² để suy ra cấu hình của nguyên tử theo thứ tự điền mà bỏ qua năng lượng phân lớp."
+          ]
+        }
+      ],
+      "elementRefs": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        10,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "m8",
+      "lead": "Viết cấu hình electron theo mức năng lượng và các quy tắc sắp xếp.",
+      "formula": "1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p",
+      "facts": [
+        "Nguyên lí vững bền: electron điền orbital mức năng lượng thấp trước.",
+        "Nguyên lí Pauli: mỗi orbital tối đa 2 electron spin đối nhau.",
+        "Quy tắc Hund: ưu tiên electron độc thân trong các orbital đồng năng.",
+        "Ngoại lệ quan trọng: Cr [Ar]3d⁵4s¹; Cu [Ar]3d¹⁰4s¹.",
+        "Hãy học theo trình tự: nắm khái niệm → thuộc quy tắc → xem ví dụ → luyện câu hỏi → đối chiếu lỗi sai.",
+        "Bảng tra cứu nguyên tố có thể dùng để kiểm tra Z, ký hiệu, tên nguyên tố và mô hình electron phù hợp."
+      ],
+      "steps": [
+        "Tính số electron của nguyên tử trung hòa bằng Z.",
+        "Điền electron theo trật tự năng lượng tăng dần.",
+        "Viết lại theo lớp/phân lớp đúng quy ước, đếm tổng electron; kiểm tra các ngoại lệ."
+      ],
+      "example": "P (Z=15): 1s²2s²2p⁶3s²3p³; có 5 electron lớp ngoài và 3 electron độc thân.",
+      "mistake": "Đừng dùng trình tự mức năng lượng để nhầm với thứ tự viết cấu hình, đặc biệt 4s và 3d.",
+      "knowledge": [
+        {
+          "title": "Thứ tự mức năng lượng",
+          "points": [
+            "Thứ tự thường dùng đến 4p: 1s<2s<2p<3s<3p<4s<3d<4p.",
+            "Thứ tự điền theo năng lượng không luôn trùng thứ tự viết cấu hình theo lớp.",
+            "Cần tính tổng số mũ electron bằng Z với nguyên tử trung hòa.",
+            "Khi phân bố vào AO tuân theo nguyên lí vững bền, Pauli và Hund."
+          ]
+        },
+        {
+          "title": "Cấu hình chuẩn và viết tắt",
+          "points": [
+            "Na (Z=11): 1s² 2s² 2p⁶ 3s¹ = [Ne]3s¹.",
+            "Cl (Z=17): 1s² 2s² 2p⁶ 3s² 3p⁵.",
+            "Fe (Z=26): [Ar]3d⁶4s²; Cu (Z=29): [Ar]3d¹⁰4s¹.",
+            "Kí hiệu [Ne], [Ar] biểu thị cấu hình lớp lõi trùng khí hiếm tương ứng."
+          ]
+        },
+        {
+          "title": "Các ngoại lệ quan trọng",
+          "points": [
+            "Cr (Z=24): [Ar]3d⁵4s¹ thay vì [Ar]3d⁴4s².",
+            "Cu (Z=29): [Ar]3d¹⁰4s¹ thay vì [Ar]3d⁹4s².",
+            "Một số nguyên tố d nặng khác cũng có ngoại lệ; không suy cấu hình tự động chỉ bằng phép cộng đơn giản.",
+            "Với ion kim loại chuyển tiếp, electron mất khỏi lớp có số lượng tử chính n lớn hơn trước."
+          ]
+        },
+        {
+          "title": "Electron lớp ngoài cùng",
+          "points": [
+            "Đối với nhiều nguyên tố s, p, số electron ngoài cùng hỗ trợ dự đoán tính kim loại/phi kim/khí hiếm.",
+            "He có lớp ngoài cùng 2 electron; Ne và Ar có 8 electron lớp ngoài.",
+            "Số electron lớp ngoài không đủ để phân loại chính xác mọi nguyên tố d hoặc nguyên tố nặng.",
+            "Ví dụ P (Z=15): lớp ngoài cùng n=3 có 5 electron; 3p³ có ba electron độc thân."
+          ]
+        }
+      ],
+      "elementRefs": [
+        3,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        24,
+        26,
+        29,
+        35
+      ]
+    },
+    {
+      "id": "m9",
+      "lead": "Sự nhường – nhận electron tạo ion, không thay đổi hạt nhân.",
+      "formula": "e(cation +k)=Z−k  |  e(anion −k)=Z+k",
+      "facts": [
+        "Cation mang điện dương khi nguyên tử nhường electron.",
+        "Anion mang điện âm khi nguyên tử nhận electron.",
+        "Cation kim loại chuyển tiếp mất electron thuộc lớp có n lớn nhất trước (Fe mất 4s trước 3d).",
+        "Các ion Na⁺, Mg²⁺, Al³⁺ đều có 10 electron, đẳng electron với Ne.",
+        "Hãy học theo trình tự: nắm khái niệm → thuộc quy tắc → xem ví dụ → luyện câu hỏi → đối chiếu lỗi sai.",
+        "Bảng tra cứu nguyên tố có thể dùng để kiểm tra Z, ký hiệu, tên nguyên tố và mô hình electron phù hợp."
+      ],
+      "steps": [
+        "Viết cấu hình nguyên tử trung hòa.",
+        "Cation: bớt electron ở lớp ngoài; anion: thêm electron phù hợp.",
+        "Kiểm tra tổng số electron và phân bố."
+      ],
+      "example": "Fe: [Ar]3d⁶4s² ⇒ Fe²⁺: [Ar]3d⁶ ⇒ Fe³⁺: [Ar]3d⁵.",
+      "mistake": "Không loại electron 3d trước 4s đối với ion kim loại chuyển tiếp.",
+      "knowledge": [
+        {
+          "title": "Tạo thành ion",
+          "points": [
+            "Nguyên tử nhường electron tạo cation: Na→Na⁺+e⁻; Mg→Mg²⁺+2e⁻.",
+            "Nguyên tử nhận electron tạo anion: Cl+e⁻→Cl⁻; O+2e⁻→O²⁻.",
+            "Proton và neutron trong hạt nhân không đổi khi tạo ion bằng nhường/nhận electron.",
+            "Số electron của ion q: E=Z−q với q có dấu."
+          ]
+        },
+        {
+          "title": "Cấu hình ion nguyên tố s, p",
+          "points": [
+            "Na (Z=11) có 11 electron; Na⁺ có 10 electron = [Ne].",
+            "Mg²⁺ có 10 electron; Al³⁺ có 10 electron; F⁻ và O²⁻ cũng có 10 electron.",
+            "Cl⁻ có 18 electron = [Ar]; K⁺ có 18 electron = [Ar].",
+            "Các loài cùng tổng electron gọi là đẳng electron, nhưng không phải cùng nguyên tố."
+          ]
+        },
+        {
+          "title": "Kim loại chuyển tiếp",
+          "points": [
+            "Fe nguyên tử: [Ar]3d⁶4s².",
+            "Fe²⁺: [Ar]3d⁶ vì mất hai electron 4s.",
+            "Fe³⁺: [Ar]3d⁵ vì sau đó mất tiếp một electron 3d.",
+            "Cu⁺: [Ar]3d¹⁰; Cu²⁺: [Ar]3d⁹."
+          ]
+        },
+        {
+          "title": "Kiểm tra sau khi viết",
+          "points": [
+            "Tổng số electron ở cấu hình cuối phải đúng bằng Z−q.",
+            "Với ion đa nguyên tử, tổng electron bằng tổng Z của các nguyên tử trừ điện tích ion.",
+            "Không dùng quy tắc “cation mất electron ở phân lớp ghi sau cùng” một cách máy móc với kim loại chuyển tiếp.",
+            "Bước giải: viết cấu hình trung hòa → xác định electron cho/nhận → kiểm tra cấu hình ion."
+          ]
+        }
+      ],
+      "elementRefs": [
+        8,
+        9,
+        11,
+        12,
+        13,
+        17,
+        19,
+        20,
+        26,
+        29
+      ]
+    },
+    {
+      "id": "m10",
+      "lead": "Vận dụng tổng hợp số hạt, ion, đồng vị và các quy luật cấu hình.",
+      "formula": "e(ion) = ΣZ − q  (q tính theo đơn vị +e)",
+      "facts": [
+        "Số proton và neutron không đổi khi nguyên tử nhường, nhận electron.",
+        "Tổng e của ion = tổng proton − điện tích ion tính bằng số nguyên có dấu.",
+        "Bài toán tổng số hạt cần kiểm tra tính phù hợp và nghiệm nguyên.",
+        "Khi đáp án nguồn thiếu dữ kiện hoặc mâu thuẫn, không đưa vào chấm tự động.",
+        "Hãy học theo trình tự: nắm khái niệm → thuộc quy tắc → xem ví dụ → luyện câu hỏi → đối chiếu lỗi sai.",
+        "Bảng tra cứu nguyên tố có thể dùng để kiểm tra Z, ký hiệu, tên nguyên tố và mô hình electron phù hợp."
+      ],
+      "steps": [
+        "Đọc kỹ hệ là nguyên tử, phân tử hay ion.",
+        "Viết quan hệ số hạt và điện tích.",
+        "Lập hệ, tính kết quả và kiểm chứng ngược mọi dữ kiện."
+      ],
+      "example": "Ion NH₄⁺: tổng p=7+4×1=11; do điện tích +1 nên có 10 electron.",
+      "mistake": "Không cộng electron tự do vào số hạt nhân; không thay đổi Z khi ion hóa.",
+      "knowledge": [
+        {
+          "title": "Phân loại bài tổng hợp",
+          "points": [
+            "Dạng 1: tính Z, N, A và số hạt của nguyên tử/ion.",
+            "Dạng 2: tìm đồng vị, thành phần phần trăm và nguyên tử khối trung bình.",
+            "Dạng 3: phân bố electron vào lớp/phân lớp/orbital, cấu hình ion.",
+            "Dạng 4: bài toán số hạt phân tử, ion đa nguyên tử và vận dụng nhiều dữ kiện."
+          ]
+        },
+        {
+          "title": "Chiến lược lập hệ",
+          "points": [
+            "Đặt p=Z, n=N và e=Z−q nếu hệ là ion; q tính theo số điện tích nguyên.",
+            "Với hạt trung hòa q=0 ⇒ e=Z.",
+            "Dùng tổng hạt, hiệu hạt mang điện–không mang điện, A=Z+N để lập đủ phương trình.",
+            "Nghiệm số hạt phải là số nguyên, không âm, đồng thời thỏa tất cả dữ kiện đầu bài."
+          ]
+        },
+        {
+          "title": "Các công thức ghi nhớ",
+          "points": [
+            "S=p+n+e; trong nguyên tử trung hòa S=2Z+N.",
+            "A=Z+N; N=A−Z.",
+            "Ā=Σ(mᵢ·tỉ lệᵢ) với tổng tỉ lệ bằng 1.",
+            "Số AO lớp n bằng n²; số electron tối đa bằng 2n²."
+          ]
+        },
+        {
+          "title": "Ví dụ nâng cao",
+          "points": [
+            "Ion ⁵⁶Fe²⁺: p=26, n=56−26=30, e=26−2=24; tổng số hạt=80.",
+            "NH₄⁺: 11 proton, 10 electron; cần biết đồng vị cụ thể để tính chính xác số neutron.",
+            "Phân biệt rõ “số khối” (nguyên) và “nguyên tử khối trung bình” (có thể không nguyên).",
+            "Sau khi giải, thay ngược vào từng điều kiện; nếu mâu thuẫn, đánh dấu cần kiểm định nguồn."
+          ]
+        }
+      ],
+      "elementRefs": [
+        6,
+        8,
+        11,
+        12,
+        17,
+        26,
+        29,
+        30,
+        35,
+        56
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "NT001",
+      "module": "m1",
+      "level": 1,
+      "prompt": "Hạt nào mang điện tích dương trong nguyên tử?",
+      "options": [
+        "Proton",
+        "Neutron",
+        "Electron",
+        "Neutron và electron"
+      ],
+      "answer": 0,
+      "explanation": "Proton có điện tích tương đối +1 và nằm trong hạt nhân.",
+      "source": "Phần 1; Test 1"
+    },
+    {
+      "id": "NT002",
+      "module": "m1",
+      "level": 1,
+      "prompt": "Hạt nào không mang điện?",
+      "options": [
+        "Electron",
+        "Proton",
+        "Neutron",
+        "Ion"
+      ],
+      "answer": 2,
+      "explanation": "Neutron là hạt trung hòa về điện.",
+      "source": "Phần 1; Test 1"
+    },
+    {
+      "id": "NT003",
+      "module": "m1",
+      "level": 1,
+      "prompt": "Hạt nhân của phần lớn các nguyên tử gồm những hạt nào?",
+      "options": [
+        "Electron và proton",
+        "Proton và neutron",
+        "Electron và neutron",
+        "Chỉ electron"
+      ],
+      "answer": 1,
+      "explanation": "Hạt nhân chứa proton và thường có neutron (ngoại lệ: ¹H).",
+      "source": "Phần 1; Test 1"
+    },
+    {
+      "id": "NT004",
+      "module": "m1",
+      "level": 1,
+      "prompt": "Electron có điện tích tương đối bằng bao nhiêu?",
+      "options": [
+        "+1",
+        "0",
+        "+2",
+        "−1"
+      ],
+      "answer": 3,
+      "explanation": "Electron mang điện tích âm, điện tích tương đối −1.",
+      "source": "Phần 1"
+    },
+    {
+      "id": "NT005",
+      "module": "m1",
+      "level": 2,
+      "prompt": "Nguyên tử trung hòa về điện khi nào?",
+      "options": [
+        "Số neutron bằng electron",
+        "Số proton bằng electron",
+        "Số proton bằng neutron",
+        "Không có proton"
+      ],
+      "answer": 1,
+      "explanation": "Điện tích proton và electron triệt tiêu khi p=e.",
+      "source": "Phần 1; Test 1"
+    },
+    {
+      "id": "NT006",
+      "module": "m1",
+      "level": 2,
+      "prompt": "Phần lớn khối lượng nguyên tử tập trung ở đâu?",
+      "options": [
+        "Lớp electron",
+        "Vùng ngoài nguyên tử",
+        "Hạt nhân",
+        "Tất cả các vùng như nhau"
+      ],
+      "answer": 2,
+      "explanation": "Proton và neutron nặng hơn electron hàng nghìn lần, nên khối lượng tập trung ở hạt nhân.",
+      "source": "Phần 1"
+    },
+    {
+      "id": "NT007",
+      "module": "m1",
+      "level": 2,
+      "prompt": "Khối lượng một electron so với proton gần đúng là bao nhiêu?",
+      "options": [
+        "Bằng nhau",
+        "Lớn gấp 1836 lần",
+        "Bằng khoảng 1/1836",
+        "Bằng 1/2"
+      ],
+      "answer": 2,
+      "explanation": "mₑ/mₚ ≈ 1/1836, electron rất nhẹ.",
+      "source": "Phần 1"
+    },
+    {
+      "id": "NT008",
+      "module": "m1",
+      "level": 2,
+      "prompt": "Kích thước hạt nhân so với nguyên tử như thế nào?",
+      "options": [
+        "Gần bằng nhau",
+        "Nhỏ hơn rất nhiều",
+        "Lớn gấp 10 lần",
+        "Bằng một nửa"
+      ],
+      "answer": 1,
+      "explanation": "Đường kính hạt nhân nhỏ hơn đường kính nguyên tử khoảng 10⁴–10⁵ lần.",
+      "source": "Phần 1"
+    },
+    {
+      "id": "NT009",
+      "module": "m1",
+      "level": 3,
+      "prompt": "Nguyên tử có 8 proton và 8 neutron. Khối lượng gần đúng theo amu là bao nhiêu?",
+      "options": [
+        "8 amu",
+        "16 amu",
+        "24 amu",
+        "32 amu"
+      ],
+      "answer": 1,
+      "explanation": "Khối lượng nguyên tử xấp xỉ tổng số nucleon: 8 + 8 = 16 amu.",
+      "source": "Phần 1"
+    },
+    {
+      "id": "NT010",
+      "module": "m1",
+      "level": 3,
+      "prompt": "Một mol electron có khối lượng xấp xỉ bao nhiêu? (mₑ = 9,11×10⁻²⁸ g; Nₐ=6,022×10²³)",
+      "options": [
+        "5,49×10⁻⁴ g",
+        "5,49×10⁻² g",
+        "0,549 g",
+        "54,9 g"
+      ],
+      "answer": 0,
+      "explanation": "m = 9,11×10⁻²⁸ × 6,022×10²³ ≈ 5,49×10⁻⁴ g.",
+      "source": "Phần 1"
+    },
+    {
+      "id": "NT011",
+      "module": "m1",
+      "level": 3,
+      "prompt": "Nguyên tử có 13 proton và 14 neutron. Khối lượng gần đúng của hạt nhân là bao nhiêu amu?",
+      "options": [
+        "13",
+        "14",
+        "27",
+        "40"
+      ],
+      "answer": 2,
+      "explanation": "Khối lượng gần đúng 13 + 14 = 27 amu.",
+      "source": "Phần 1"
+    },
+    {
+      "id": "NT012",
+      "module": "m1",
+      "level": 4,
+      "prompt": "Nếu bán kính nguyên tử lớn gấp 10⁵ lần bán kính hạt nhân, tỉ số thể tích nguyên tử/hạt nhân là bao nhiêu?",
+      "options": [
+        "10⁵",
+        "10¹⁰",
+        "10¹⁵",
+        "10²⁰"
+      ],
+      "answer": 2,
+      "explanation": "Thể tích hình cầu tỉ lệ với lập phương bán kính: (10⁵)³ = 10¹⁵.",
+      "source": "Phần 1; Phần 3"
+    },
+    {
+      "id": "NT013",
+      "module": "m2",
+      "level": 1,
+      "prompt": "Công thức biểu diễn số khối A là gì?",
+      "options": [
+        "A = Z − N",
+        "A = 2Z + N",
+        "A = Z + N",
+        "A = Z/N"
+      ],
+      "answer": 2,
+      "explanation": "Số khối bằng số proton Z cộng số neutron N.",
+      "source": "Phần 2"
+    },
+    {
+      "id": "NT014",
+      "module": "m2",
+      "level": 1,
+      "prompt": "Số hiệu nguyên tử Z bằng số hạt nào?",
+      "options": [
+        "Neutron",
+        "Proton",
+        "Proton + neutron",
+        "Electron + neutron"
+      ],
+      "answer": 1,
+      "explanation": "Z là số proton trong hạt nhân.",
+      "source": "Phần 2"
+    },
+    {
+      "id": "NT015",
+      "module": "m2",
+      "level": 1,
+      "prompt": "Trong một nguyên tử trung hòa có Z=11, số electron bằng bao nhiêu?",
+      "options": [
+        "10",
+        "12",
+        "22",
+        "11"
+      ],
+      "answer": 3,
+      "explanation": "Nguyên tử trung hòa nên số electron = số proton = 11.",
+      "source": "Phần 2"
+    },
+    {
+      "id": "NT016",
+      "module": "m2",
+      "level": 2,
+      "prompt": "Nguyên tử có 17 proton và 18 neutron. Số khối bằng bao nhiêu?",
+      "options": [
+        "17",
+        "18",
+        "35",
+        "36"
+      ],
+      "answer": 2,
+      "explanation": "A = Z + N = 17 + 18 = 35.",
+      "source": "Phần 2"
+    },
+    {
+      "id": "NT017",
+      "module": "m2",
+      "level": 2,
+      "prompt": "Nguyên tử có A=27 và Z=13. Số neutron là bao nhiêu?",
+      "options": [
+        "14",
+        "13",
+        "27",
+        "40"
+      ],
+      "answer": 0,
+      "explanation": "N = A − Z = 27 − 13 = 14.",
+      "source": "Phần 2"
+    },
+    {
+      "id": "NT018",
+      "module": "m2",
+      "level": 2,
+      "prompt": "Số hạt mang điện trong nguyên tử trung hòa có Z=12 là bao nhiêu?",
+      "options": [
+        "12",
+        "24",
+        "36",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Số hạt mang điện = p + e = 2Z = 24.",
+      "source": "Phần 2"
+    },
+    {
+      "id": "NT019",
+      "module": "m2",
+      "level": 3,
+      "prompt": "Nguyên tử có Z=15 và N=16. Tổng số p, n, e bằng bao nhiêu?",
+      "options": [
+        "31",
+        "46",
+        "32",
+        "47"
+      ],
+      "answer": 1,
+      "explanation": "S = 2Z + N = 30 + 16 = 46.",
+      "source": "Phần 2"
+    },
+    {
+      "id": "NT020",
+      "module": "m2",
+      "level": 3,
+      "prompt": "Một nguyên tử có tổng 40 hạt cơ bản và 14 neutron. Z bằng bao nhiêu?",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "26"
+      ],
+      "answer": 1,
+      "explanation": "2Z + N = 40 ⇒ 2Z=26 ⇒ Z=13.",
+      "source": "Phần 2"
+    },
+    {
+      "id": "NT021",
+      "module": "m2",
+      "level": 3,
+      "prompt": "Nguyên tử X có 30 hạt mang điện và 16 neutron. Số khối X là bao nhiêu?",
+      "options": [
+        "30",
+        "31",
+        "46",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "2Z = 30 ⇒ Z=15; A=15+16=31.",
+      "source": "Phần 2"
+    },
+    {
+      "id": "NT022",
+      "module": "m2",
+      "level": 3,
+      "prompt": "Nguyên tử có A=23 và N=12. Số hạt mang điện của nguyên tử là bao nhiêu?",
+      "options": [
+        "11",
+        "12",
+        "22",
+        "23"
+      ],
+      "answer": 2,
+      "explanation": "Z=23−12=11, p+e=2Z=22.",
+      "source": "Phần 2"
+    },
+    {
+      "id": "NT023",
+      "module": "m2",
+      "level": 4,
+      "prompt": "Tổng số hạt của nguyên tử X là 82, số hạt mang điện nhiều hơn không mang điện 22. A bằng bao nhiêu?",
+      "options": [
+        "26",
+        "30",
+        "56",
+        "82"
+      ],
+      "answer": 2,
+      "explanation": "2Z + N=82 và 2Z−N=22 ⇒ 2Z=52 ⇒ Z=26; N=30; A=56.",
+      "source": "Phần 2; Test 1"
+    },
+    {
+      "id": "NT024",
+      "module": "m2",
+      "level": 4,
+      "prompt": "Tổng p,n,e = 58, số neutron nhiều hơn proton 1 hạt. Số khối là bao nhiêu?",
+      "options": [
+        "39",
+        "38",
+        "40",
+        "57"
+      ],
+      "answer": 0,
+      "explanation": "N=Z+1; 2Z+(Z+1)=58 ⇒ Z=19, N=20 ⇒ A=39.",
+      "source": "Phần 2"
+    },
+    {
+      "id": "NT025",
+      "module": "m2",
+      "level": 4,
+      "prompt": "Một nguyên tử trung hòa có số hạt mang điện chiếm 2/3 tổng số hạt. Tỉ số N/Z là bao nhiêu?",
+      "options": [
+        "2",
+        "1",
+        "1/2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "2Z/(2Z+N)=2/3 ⇒ 6Z=4Z+2N ⇒ N=Z.",
+      "source": "Phần 2"
+    },
+    {
+      "id": "NT026",
+      "module": "m3",
+      "level": 1,
+      "prompt": "Đơn vị nào thường dùng để biểu diễn bán kính nguyên tử?",
+      "options": [
+        "Kilômét",
+        "Nanômét",
+        "Kilôgam",
+        "Mol"
+      ],
+      "answer": 1,
+      "explanation": "Nanômét (nm), picômét (pm), ångström (Å) đều dùng trong kích thước nguyên tử.",
+      "source": "Phần 3"
+    },
+    {
+      "id": "NT027",
+      "module": "m3",
+      "level": 2,
+      "prompt": "Tính thể tích nguyên tử gần đúng theo mô hình hình cầu bằng công thức nào?",
+      "options": [
+        "V=πr²",
+        "V=4πr²",
+        "V=(4/3)πr³",
+        "V=2πr"
+      ],
+      "answer": 2,
+      "explanation": "Thể tích hình cầu bán kính r: V=(4/3)πr³.",
+      "source": "Phần 3"
+    },
+    {
+      "id": "NT028",
+      "module": "m3",
+      "level": 2,
+      "prompt": "Nếu bán kính hình cầu tăng gấp đôi, thể tích tăng bao nhiêu lần?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "V tỉ lệ r³ nên gấp đôi bán kính làm thể tích tăng 2³=8 lần.",
+      "source": "Phần 3"
+    },
+    {
+      "id": "NT029",
+      "module": "m3",
+      "level": 3,
+      "prompt": "Đổi 0,128 nm sang pm được bao nhiêu?",
+      "options": [
+        "1,28 pm",
+        "12,8 pm",
+        "128 pm",
+        "1280 pm"
+      ],
+      "answer": 2,
+      "explanation": "1 nm=1000 pm ⇒ 0,128 nm=128 pm.",
+      "source": "Phần 3"
+    },
+    {
+      "id": "NT030",
+      "module": "m3",
+      "level": 3,
+      "prompt": "Đổi 1,28 Å sang nm được bao nhiêu?",
+      "options": [
+        "0,128 nm",
+        "1,28 nm",
+        "12,8 nm",
+        "0,0128 nm"
+      ],
+      "answer": 0,
+      "explanation": "1 Å=0,1 nm ⇒ 1,28 Å=0,128 nm.",
+      "source": "Phần 3"
+    },
+    {
+      "id": "NT031",
+      "module": "m3",
+      "level": 4,
+      "prompt": "Với cùng khối lượng mỗi nguyên tử, nếu bán kính tăng gấp đôi thì khối lượng riêng mô hình hình cầu biến đổi thế nào?",
+      "options": [
+        "Tăng 8 lần",
+        "Giảm 8 lần",
+        "Tăng 2 lần",
+        "Không đổi"
+      ],
+      "answer": 1,
+      "explanation": "ρ=m/V và V tỉ lệ r³, nên khi r tăng đôi, ρ giảm 8 lần.",
+      "source": "Phần 3"
+    },
+    {
+      "id": "NT032",
+      "module": "m3",
+      "level": 4,
+      "prompt": "Một tinh thể có 74% thể tích do các nguyên tử dạng cầu chiếm. Nếu thể tích tinh thể là 20 cm³ thì thể tích các nguyên tử là bao nhiêu?",
+      "options": [
+        "5,2 cm³",
+        "14,8 cm³",
+        "20 cm³",
+        "27,0 cm³"
+      ],
+      "answer": 1,
+      "explanation": "V_nguyên tử=0,74×20=14,8 cm³.",
+      "source": "Phần 3"
+    },
+    {
+      "id": "NT033",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Các nguyên tử thuộc cùng một nguyên tố hóa học luôn có cùng gì?",
+      "options": [
+        "Số neutron",
+        "Số khối",
+        "Số proton",
+        "Khối lượng nguyên tử"
+      ],
+      "answer": 2,
+      "explanation": "Nguyên tố được xác định bởi Z, tức số proton trong hạt nhân.",
+      "source": "Phần 4"
+    },
+    {
+      "id": "NT034",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Trong kí hiệu ²³₁₁Na, chỉ số 11 biểu thị gì?",
+      "options": [
+        "Số neutron",
+        "Số hiệu nguyên tử",
+        "Số khối",
+        "Số đồng vị"
+      ],
+      "answer": 1,
+      "explanation": "Chỉ số dưới trái là số hiệu nguyên tử Z=11.",
+      "source": "Phần 4"
+    },
+    {
+      "id": "NT035",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Hai đồng vị của cùng nguyên tố khác nhau ở điều nào?",
+      "options": [
+        "Số proton",
+        "Số electron của nguyên tử trung hòa",
+        "Số neutron",
+        "Điện tích hạt nhân"
+      ],
+      "answer": 2,
+      "explanation": "Các đồng vị cùng Z nhưng khác số neutron, do đó khác số khối.",
+      "source": "Phần 4; Test 2"
+    },
+    {
+      "id": "NT036",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Cặp nào là hai đồng vị của một nguyên tố?",
+      "options": [
+        "¹²₆C và ¹³₆C",
+        "¹²₆C và ¹⁴₇N",
+        "¹⁶₈O và ¹⁶₇N",
+        "²³₁₁Na và ²⁴₁₂Mg"
+      ],
+      "answer": 0,
+      "explanation": "¹²₆C và ¹³₆C cùng Z=6 nhưng khác A.",
+      "source": "Phần 4"
+    },
+    {
+      "id": "NT037",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử ²⁷₁₃Al có bao nhiêu neutron?",
+      "options": [
+        "13",
+        "27",
+        "14",
+        "40"
+      ],
+      "answer": 2,
+      "explanation": "N=A−Z=27−13=14.",
+      "source": "Phần 4"
+    },
+    {
+      "id": "NT038",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Các đồng vị ³⁵Cl và ³⁷Cl của chlorine trung hòa có cùng số electron là bao nhiêu?",
+      "options": [
+        "18",
+        "17",
+        "35",
+        "37"
+      ],
+      "answer": 1,
+      "explanation": "Chlorine có Z=17; nguyên tử trung hòa của mọi đồng vị có 17 electron.",
+      "source": "Phần 4"
+    },
+    {
+      "id": "NT039",
+      "module": "m4",
+      "level": 3,
+      "prompt": "Nguyên tử X có 19 proton và 20 neutron. Kí hiệu nguyên tử đúng là gì?",
+      "options": [
+        "²⁰₁₉K",
+        "³⁹₂₀K",
+        "³⁹₁₉K",
+        "¹⁹₃₉K"
+      ],
+      "answer": 2,
+      "explanation": "Z=19 (K), A=19+20=39 ⇒ ³⁹₁₉K.",
+      "source": "Phần 4"
+    },
+    {
+      "id": "NT040",
+      "module": "m4",
+      "level": 3,
+      "prompt": "Nguyên tử Y có 7 proton và A=15. Số neutron của Y là bao nhiêu?",
+      "options": [
+        "7",
+        "8",
+        "15",
+        "22"
+      ],
+      "answer": 1,
+      "explanation": "N=15−7=8.",
+      "source": "Phần 4"
+    },
+    {
+      "id": "NT041",
+      "module": "m4",
+      "level": 3,
+      "prompt": "Carbon có 2 đồng vị, oxygen có 3 đồng vị. Có bao nhiêu loại phân tử CO (xét tổ hợp đồng vị)?",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Mỗi đồng vị carbon ghép với mỗi đồng vị oxygen: 2×3=6.",
+      "source": "Phần 4; Test 2"
+    },
+    {
+      "id": "NT042",
+      "module": "m4",
+      "level": 4,
+      "prompt": "Nguyên tố X có các đồng vị A=24,25,26 (cùng Z=12). Tổng số neutron của ba đồng vị là bao nhiêu?",
+      "options": [
+        "36",
+        "39",
+        "42",
+        "75"
+      ],
+      "answer": 1,
+      "explanation": "N lần lượt 12,13,14; tổng =39.",
+      "source": "Phần 4"
+    },
+    {
+      "id": "NT043",
+      "module": "m4",
+      "level": 4,
+      "prompt": "Có 2 đồng vị hydrogen và 3 đồng vị oxygen. Có tối đa bao nhiêu phân tử H₂O khác nhau theo thành phần đồng vị, không phân biệt vị trí H?",
+      "options": [
+        "6",
+        "9",
+        "12",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "Chọn 2 H không kể thứ tự từ 2 loại: C(3,2)=3; kết hợp 3 O ⇒ 3×3=9.",
+      "source": "Phần 4"
+    },
+    {
+      "id": "NT044",
+      "module": "m5",
+      "level": 1,
+      "prompt": "Nguyên tử khối trung bình của một nguyên tố phụ thuộc vào yếu tố nào?",
+      "options": [
+        "Chỉ số proton",
+        "Khối lượng và tỉ lệ số nguyên tử của các đồng vị",
+        "Số phân tử nước",
+        "Chỉ số neutron của đồng vị nhẹ nhất"
+      ],
+      "answer": 1,
+      "explanation": "Lấy trung bình có trọng số theo độ phổ biến của đồng vị.",
+      "source": "Phần 5"
+    },
+    {
+      "id": "NT045",
+      "module": "m5",
+      "level": 1,
+      "prompt": "Phổ khối lượng của các đồng vị thường giúp xác định gì?",
+      "options": [
+        "Nhiệt độ sôi",
+        "Hàm lượng đồng vị và khối lượng tương ứng",
+        "Số orbital 3d",
+        "Liên kết cộng hóa trị"
+      ],
+      "answer": 1,
+      "explanation": "Phổ khối lượng cho biết các tín hiệu tương ứng đồng vị và độ phong phú tương đối.",
+      "source": "Phần 5"
+    },
+    {
+      "id": "NT046",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Nếu chỉ có hai đồng vị, nguyên tử khối trung bình thường nằm ở đâu?",
+      "options": [
+        "Nhỏ hơn cả hai",
+        "Lớn hơn cả hai",
+        "Giữa hai giá trị (kể cả biên)",
+        "Bằng tổng của hai"
+      ],
+      "answer": 2,
+      "explanation": "Trung bình có trọng số không vượt ra ngoài khoảng giá trị hai đồng vị.",
+      "source": "Phần 5"
+    },
+    {
+      "id": "NT047",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Hai đồng vị có số khối 10 và 11 với tỉ lệ 50%–50%. Nguyên tử khối trung bình gần đúng là bao nhiêu?",
+      "options": [
+        "10,0",
+        "10,5",
+        "11,0",
+        "21,0"
+      ],
+      "answer": 1,
+      "explanation": "Ā≈(10×50+11×50)/100=10,5.",
+      "source": "Phần 5"
+    },
+    {
+      "id": "NT048",
+      "module": "m5",
+      "level": 3,
+      "prompt": "Hai đồng vị của X có số khối 35 (75%) và 37 (25%). Nguyên tử khối trung bình gần đúng là bao nhiêu?",
+      "options": [
+        "35,0",
+        "35,5",
+        "36,0",
+        "36,5"
+      ],
+      "answer": 1,
+      "explanation": "Ā=(35×0,75)+(37×0,25)=35,5.",
+      "source": "Phần 5"
+    },
+    {
+      "id": "NT049",
+      "module": "m5",
+      "level": 3,
+      "prompt": "Một nguyên tố gồm ²⁰X (90%) và ²²X (10%). Nguyên tử khối trung bình xấp xỉ bằng bao nhiêu?",
+      "options": [
+        "20,0",
+        "20,2",
+        "21,0",
+        "22,0"
+      ],
+      "answer": 1,
+      "explanation": "Ā=(20×90+22×10)/100=20,2.",
+      "source": "Phần 5"
+    },
+    {
+      "id": "NT050",
+      "module": "m5",
+      "level": 3,
+      "prompt": "X có hai đồng vị ⁶³X và ⁶⁵X, tỉ lệ số nguyên tử lần lượt 70% và 30%. Ā gần đúng bằng bao nhiêu?",
+      "options": [
+        "63,3",
+        "63,6",
+        "64,0",
+        "64,4"
+      ],
+      "answer": 1,
+      "explanation": "Ā=63×0,70+65×0,30=63,6.",
+      "source": "Phần 5"
+    },
+    {
+      "id": "NT051",
+      "module": "m5",
+      "level": 3,
+      "prompt": "Nếu Ā=10,8 từ hai đồng vị số khối 10 và 11, phần trăm đồng vị ¹¹X là bao nhiêu?",
+      "options": [
+        "20%",
+        "50%",
+        "80%",
+        "90%"
+      ],
+      "answer": 2,
+      "explanation": "Gọi x tỉ phần ¹¹X: 10(1−x)+11x=10,8 ⇒ x=0,8.",
+      "source": "Phần 5"
+    },
+    {
+      "id": "NT052",
+      "module": "m5",
+      "level": 4,
+      "prompt": "Một nguyên tố có ba đồng vị A=20,21,22 với tỉ lệ lần lượt 90%, 1%, 9%. Ā gần đúng bằng bao nhiêu?",
+      "options": [
+        "20,09",
+        "20,19",
+        "20,90",
+        "21,09"
+      ],
+      "answer": 1,
+      "explanation": "Ā=20×0,90 +21×0,01+22×0,09=20,19.",
+      "source": "Phần 5"
+    },
+    {
+      "id": "NT053",
+      "module": "m5",
+      "level": 4,
+      "prompt": "Hai đồng vị A=63 và 65 có nguyên tử khối trung bình 63,54. Tỉ lệ đồng vị A=65 là bao nhiêu?",
+      "options": [
+        "27%",
+        "46%",
+        "54%",
+        "73%"
+      ],
+      "answer": 0,
+      "explanation": "63(1−x)+65x=63,54 ⇒ 2x=0,54 ⇒ x=27%.",
+      "source": "Phần 5"
+    },
+    {
+      "id": "NT054",
+      "module": "m5",
+      "level": 4,
+      "prompt": "Nếu Ā=35,6 từ hai đồng vị ³⁵X và ³⁷X, phần trăm đồng vị ³⁵X là bao nhiêu?",
+      "options": [
+        "30%",
+        "40%",
+        "60%",
+        "70%"
+      ],
+      "answer": 3,
+      "explanation": "35x+37(1−x)=35,6 ⇒ 2x=1,4 ⇒ x=70%.",
+      "source": "Phần 5"
+    },
+    {
+      "id": "NT055",
+      "module": "m6",
+      "level": 1,
+      "prompt": "Tổng số proton trong phân tử H₂O là bao nhiêu? (Z_H=1, Z_O=8)",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "18"
+      ],
+      "answer": 2,
+      "explanation": "2×1+8=10 proton.",
+      "source": "Phần 6–7"
+    },
+    {
+      "id": "NT056",
+      "module": "m6",
+      "level": 1,
+      "prompt": "Trong phân tử CO₂ trung hòa, tổng electron bằng tổng hạt nào?",
+      "options": [
+        "Tổng proton",
+        "Tổng neutron",
+        "Tổng nguyên tử",
+        "Tổng số khối"
+      ],
+      "answer": 0,
+      "explanation": "Phân tử trung hòa có tổng điện tích bằng 0 nên tổng electron bằng tổng proton.",
+      "source": "Phần 6–7"
+    },
+    {
+      "id": "NT057",
+      "module": "m6",
+      "level": 2,
+      "prompt": "Phân tử NH₃ có bao nhiêu nguyên tử?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Một N và ba H, tổng 4 nguyên tử.",
+      "source": "Phần 6–7"
+    },
+    {
+      "id": "NT058",
+      "module": "m6",
+      "level": 2,
+      "prompt": "Với Z_N=7 và Z_H=1, phân tử NH₃ có bao nhiêu proton?",
+      "options": [
+        "7",
+        "8",
+        "10",
+        "11"
+      ],
+      "answer": 2,
+      "explanation": "Tổng proton=7+3×1=10.",
+      "source": "Phần 6–7"
+    },
+    {
+      "id": "NT059",
+      "module": "m6",
+      "level": 3,
+      "prompt": "Với Z_C=6 và Z_O=8, phân tử CO₂ có tổng bao nhiêu electron?",
+      "options": [
+        "14",
+        "16",
+        "22",
+        "28"
+      ],
+      "answer": 2,
+      "explanation": "CO₂ trung hòa: e=6+2×8=22.",
+      "source": "Phần 6–7"
+    },
+    {
+      "id": "NT060",
+      "module": "m6",
+      "level": 3,
+      "prompt": "Trong phân tử H₂SO₄, tổng số nguyên tử bằng bao nhiêu?",
+      "options": [
+        "7",
+        "6",
+        "9",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "2H+1S+4O=7 nguyên tử.",
+      "source": "Phần 6–7"
+    },
+    {
+      "id": "NT061",
+      "module": "m6",
+      "level": 3,
+      "prompt": "Với Z_Na=11, Z_Cl=17, một đơn vị công thức NaCl có tổng bao nhiêu proton?",
+      "options": [
+        "17",
+        "28",
+        "34",
+        "11"
+      ],
+      "answer": 1,
+      "explanation": "Số proton=11+17=28.",
+      "source": "Phần 6–7"
+    },
+    {
+      "id": "NT062",
+      "module": "m6",
+      "level": 4,
+      "prompt": "Hợp chất trung hòa M₂X gồm các nguyên tử Z_M=11 và Z_X=8. Tổng số hạt mang điện là bao nhiêu?",
+      "options": [
+        "30",
+        "52",
+        "60",
+        "66"
+      ],
+      "answer": 2,
+      "explanation": "Tổng proton=2×11+8=30; tổng electron=30; hạt mang điện=60.",
+      "source": "Phần 6–7"
+    },
+    {
+      "id": "NT063",
+      "module": "m6",
+      "level": 4,
+      "prompt": "Phân tử CO₂ có ¹⁶O và ¹²C (Z_C=6, Z_O=8). Tổng số neutron là bao nhiêu?",
+      "options": [
+        "16",
+        "20",
+        "22",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "Neutron ¹²C=6; mỗi ¹⁶O=8 ⇒ N=6+2×8=22.",
+      "source": "Phần 6–7"
+    },
+    {
+      "id": "NT064",
+      "module": "m7",
+      "level": 1,
+      "prompt": "Orbital nguyên tử s có hình dạng gần đúng như thế nào?",
+      "options": [
+        "Hình cầu",
+        "Hình số 8 nổi",
+        "Hình phẳng tam giác",
+        "Hình lập phương"
+      ],
+      "answer": 0,
+      "explanation": "AO s có dạng gần hình cầu quanh hạt nhân.",
+      "source": "Phần 8; Test 3"
+    },
+    {
+      "id": "NT065",
+      "module": "m7",
+      "level": 1,
+      "prompt": "Một orbital chứa tối đa bao nhiêu electron?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Theo nguyên lí Pauli, mỗi AO có tối đa 2 electron với spin đối nhau.",
+      "source": "Phần 8; Test 3"
+    },
+    {
+      "id": "NT066",
+      "module": "m7",
+      "level": 1,
+      "prompt": "Một phân lớp p có bao nhiêu AO?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Phân lớp p gồm 3 AO: pₓ, pᵧ, p_z.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT067",
+      "module": "m7",
+      "level": 1,
+      "prompt": "Các lớp K, L, M lần lượt có n bằng bao nhiêu?",
+      "options": [
+        "1,2,3",
+        "2,3,4",
+        "0,1,2",
+        "3,2,1"
+      ],
+      "answer": 0,
+      "explanation": "Lớp K: n=1; L: n=2; M: n=3.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT068",
+      "module": "m7",
+      "level": 2,
+      "prompt": "Số electron tối đa trong phân lớp d là bao nhiêu?",
+      "options": [
+        "2",
+        "6",
+        "10",
+        "14"
+      ],
+      "answer": 2,
+      "explanation": "d có 5 AO, mỗi AO tối đa 2 electron ⇒ 10.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT069",
+      "module": "m7",
+      "level": 2,
+      "prompt": "Số AO tối đa trong lớp n=3 là bao nhiêu?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "18"
+      ],
+      "answer": 2,
+      "explanation": "Tổng AO của lớp n là n²=9.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT070",
+      "module": "m7",
+      "level": 2,
+      "prompt": "Một phân lớp f có bao nhiêu AO?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "14"
+      ],
+      "answer": 2,
+      "explanation": "Phân lớp f có 7 AO, chứa tối đa 14 electron.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT071",
+      "module": "m7",
+      "level": 2,
+      "prompt": "Lớp N (n=4) có tối đa bao nhiêu electron?",
+      "options": [
+        "8",
+        "18",
+        "24",
+        "32"
+      ],
+      "answer": 3,
+      "explanation": "Số electron tối đa trong lớp n là 2n²=2×4²=32.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT072",
+      "module": "m7",
+      "level": 3,
+      "prompt": "Lớp M có các phân lớp 3s, 3p, 3d. Tổng số AO của lớp này bằng bao nhiêu?",
+      "options": [
+        "3",
+        "5",
+        "9",
+        "18"
+      ],
+      "answer": 2,
+      "explanation": "Số AO=1+3+5=9.",
+      "source": "Phần 8; Test 3"
+    },
+    {
+      "id": "NT073",
+      "module": "m7",
+      "level": 3,
+      "prompt": "Phân lớp 3p chứa tối đa bao nhiêu electron?",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "3p có 3 AO, chứa tối đa 6 electron.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT074",
+      "module": "m7",
+      "level": 3,
+      "prompt": "Tổng số electron tối đa ở lớp K và lớp L là bao nhiêu?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "K chứa 2; L chứa 8 ⇒ tổng 10.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT075",
+      "module": "m7",
+      "level": 4,
+      "prompt": "Nếu tất cả các AO thuộc lớp n=4 đều được lấp đầy, có bao nhiêu electron trong lớp này?",
+      "options": [
+        "16",
+        "18",
+        "28",
+        "32"
+      ],
+      "answer": 3,
+      "explanation": "Có n²=16 AO, mỗi AO tối đa 2e ⇒ 32e.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT076",
+      "module": "m8",
+      "level": 1,
+      "prompt": "Nguyên lí nào quy định mỗi AO có nhiều nhất 2 electron với spin đối nhau?",
+      "options": [
+        "Nguyên lí Pauli",
+        "Quy tắc Hund",
+        "Định luật Avogadro",
+        "Định luật Hess"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên lí loại trừ Pauli giới hạn hai electron trên mỗi orbital.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT077",
+      "module": "m8",
+      "level": 1,
+      "prompt": "Quy tắc Hund áp dụng để phân bố electron vào đâu?",
+      "options": [
+        "Các nguyên tử khác nhau",
+        "Các orbital cùng phân lớp",
+        "Hạt nhân",
+        "Các đồng vị"
+      ],
+      "answer": 1,
+      "explanation": "Trong một phân lớp, electron phân bố độc thân vào các AO trước khi ghép đôi.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT078",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron của nguyên tử Na (Z=11) ở trạng thái cơ bản là gì?",
+      "options": [
+        "1s²2s²2p⁶3s¹",
+        "1s²2s²2p⁵3s²",
+        "1s²2s²3s²3p⁵",
+        "1s²2s²2p⁷"
+      ],
+      "answer": 0,
+      "explanation": "Phân bố 11e: 1s² 2s² 2p⁶ 3s¹.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT079",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Nguyên tử Mg (Z=12) có cấu hình ngoài cùng là gì?",
+      "options": [
+        "3s¹",
+        "3s²",
+        "3p¹",
+        "2p⁶"
+      ],
+      "answer": 1,
+      "explanation": "Mg: 1s²2s²2p⁶3s² nên ngoài cùng 3s².",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT080",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Nguyên tử Cl (Z=17) có bao nhiêu electron lớp ngoài cùng?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Cl: [Ne]3s²3p⁵ nên lớp n=3 có 7e.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT081",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Khi phân bố 3 electron vào 3 AO p đồng năng, cấu hình đúng là gì?",
+      "options": [
+        "↑↓, ↑, trống",
+        "↑, ↑, ↑",
+        "↑↓, ↑↓, trống",
+        "↑↓, trống, trống"
+      ],
+      "answer": 1,
+      "explanation": "Quy tắc Hund: ba electron chiếm ba AO riêng biệt, spin song song.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT082",
+      "module": "m8",
+      "level": 3,
+      "prompt": "Nguyên tử K (Z=19) có electron cuối cùng điền vào phân lớp nào?",
+      "options": [
+        "3d",
+        "4s",
+        "4p",
+        "3p"
+      ],
+      "answer": 1,
+      "explanation": "Sau [Ar] có 19e, electron thứ 19 vào 4s¹.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT083",
+      "module": "m8",
+      "level": 3,
+      "prompt": "Nguyên tử P (Z=15) có bao nhiêu electron độc thân ở trạng thái cơ bản?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "P có [Ne]3s²3p³: ba AO p chứa mỗi AO một electron.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT084",
+      "module": "m8",
+      "level": 3,
+      "prompt": "Nguyên tử O (Z=8) có bao nhiêu electron độc thân?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "O: 1s²2s²2p⁴; sơ đồ p là ↑↓, ↑, ↑ ⇒ 2 electron độc thân.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT085",
+      "module": "m8",
+      "level": 3,
+      "prompt": "Nguyên tử Si (Z=14) có số electron lớp ngoài cùng là bao nhiêu?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Si: [Ne]3s²3p², có 4 electron ở lớp n=3.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT086",
+      "module": "m8",
+      "level": 3,
+      "prompt": "Cấu hình nguyên tử Al (Z=13) có electron cuối cùng ở phân lớp nào?",
+      "options": [
+        "2p",
+        "3s",
+        "3p",
+        "3d"
+      ],
+      "answer": 2,
+      "explanation": "Al: [Ne]3s²3p¹.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT087",
+      "module": "m8",
+      "level": 4,
+      "prompt": "Nguyên tử Fe (Z=26) ở trạng thái cơ bản có bao nhiêu electron độc thân?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Fe: [Ar]3d⁶4s²; d⁶ có 4e độc thân theo Hund.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT088",
+      "module": "m8",
+      "level": 4,
+      "prompt": "Nguyên tử Cr (Z=24) có cấu hình cơ bản rút gọn nào?",
+      "options": [
+        "[Ar]3d⁴4s²",
+        "[Ar]3d⁵4s¹",
+        "[Ar]3d⁶",
+        "[Ar]3d³4s³"
+      ],
+      "answer": 1,
+      "explanation": "Cr là ngoại lệ bền: [Ar]3d⁵4s¹.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT089",
+      "module": "m8",
+      "level": 4,
+      "prompt": "Nguyên tử Cu (Z=29) có cấu hình cơ bản rút gọn nào?",
+      "options": [
+        "[Ar]3d⁹4s²",
+        "[Ar]3d⁸4s³",
+        "[Ar]3d¹⁰4s¹",
+        "[Ar]3d¹⁰4s²"
+      ],
+      "answer": 2,
+      "explanation": "Cu là ngoại lệ bền: [Ar]3d¹⁰4s¹.",
+      "source": "Phần 8"
+    },
+    {
+      "id": "NT090",
+      "module": "m9",
+      "level": 1,
+      "prompt": "Cation hình thành khi nguyên tử xảy ra quá trình nào?",
+      "options": [
+        "Nhận proton",
+        "Mất neutron",
+        "Nhường electron",
+        "Nhận electron"
+      ],
+      "answer": 2,
+      "explanation": "Nhường electron làm nguyên tử mang điện dương, trở thành cation.",
+      "source": "Phần 9"
+    },
+    {
+      "id": "NT091",
+      "module": "m9",
+      "level": 1,
+      "prompt": "Anion hình thành khi nguyên tử xảy ra quá trình nào?",
+      "options": [
+        "Nhận electron",
+        "Nhường proton",
+        "Nhường neutron",
+        "Nhường electron"
+      ],
+      "answer": 0,
+      "explanation": "Nhận electron làm phần tử mang điện âm.",
+      "source": "Phần 9"
+    },
+    {
+      "id": "NT092",
+      "module": "m9",
+      "level": 2,
+      "prompt": "Nguyên tử Na có 11 electron. Ion Na⁺ có bao nhiêu electron?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "22"
+      ],
+      "answer": 0,
+      "explanation": "Na⁺ hình thành khi Na nhường 1e: 11−1=10 electron.",
+      "source": "Phần 9"
+    },
+    {
+      "id": "NT093",
+      "module": "m9",
+      "level": 2,
+      "prompt": "Ion O²⁻ (Z=8) có bao nhiêu electron?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "Ion O²⁻ nhận thêm 2e: 8+2=10 electron.",
+      "source": "Phần 9"
+    },
+    {
+      "id": "NT094",
+      "module": "m9",
+      "level": 2,
+      "prompt": "Ion Al³⁺ (Z=13) có cấu hình electron nào?",
+      "options": [
+        "1s²2s²2p⁶",
+        "1s²2s²2p⁶3s²3p¹",
+        "1s²2s²2p⁶3s²",
+        "1s²2s²2p³"
+      ],
+      "answer": 0,
+      "explanation": "Al mất 3 electron ngoài cùng ⇒ còn 10 electron như Ne.",
+      "source": "Phần 9"
+    },
+    {
+      "id": "NT095",
+      "module": "m9",
+      "level": 3,
+      "prompt": "Ion Mg²⁺ (Z=12) có bao nhiêu lớp electron đã chiếm?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Mg²⁺: 1s²2s²2p⁶ nên có 2 lớp electron.",
+      "source": "Phần 9"
+    },
+    {
+      "id": "NT096",
+      "module": "m9",
+      "level": 3,
+      "prompt": "Ion Cl⁻ (Z=17) có cấu hình electron rút gọn tương ứng khí hiếm nào?",
+      "options": [
+        "Ne",
+        "Ar",
+        "Kr",
+        "He"
+      ],
+      "answer": 1,
+      "explanation": "Cl⁻ có 18e, cấu hình giống Ar.",
+      "source": "Phần 9"
+    },
+    {
+      "id": "NT097",
+      "module": "m9",
+      "level": 3,
+      "prompt": "Ion Fe²⁺ (Z=26) có cấu hình rút gọn nào?",
+      "options": [
+        "[Ar]3d⁶",
+        "[Ar]3d⁴4s²",
+        "[Ar]3d⁶4s²",
+        "[Ar]3d⁵"
+      ],
+      "answer": 0,
+      "explanation": "Fe: [Ar]3d⁶4s²; mất hai electron 4s trước ⇒ Fe²⁺: [Ar]3d⁶.",
+      "source": "Phần 9; Test 3"
+    },
+    {
+      "id": "NT098",
+      "module": "m9",
+      "level": 3,
+      "prompt": "Ion Fe³⁺ (Z=26) có cấu hình rút gọn nào?",
+      "options": [
+        "[Ar]3d⁶",
+        "[Ar]3d⁴",
+        "[Ar]3d⁵",
+        "[Ar]3d³4s²"
+      ],
+      "answer": 2,
+      "explanation": "Fe³⁺ từ Fe mất 2e của 4s và 1e của 3d ⇒ [Ar]3d⁵.",
+      "source": "Phần 9"
+    },
+    {
+      "id": "NT099",
+      "module": "m9",
+      "level": 4,
+      "prompt": "Ion X²⁺ có 18 electron. Số hiệu nguyên tử của X là bao nhiêu?",
+      "options": [
+        "16",
+        "18",
+        "20",
+        "22"
+      ],
+      "answer": 2,
+      "explanation": "X²⁺ đã nhường 2e ⇒ nguyên tử X có 20e, Z=20.",
+      "source": "Phần 9"
+    },
+    {
+      "id": "NT100",
+      "module": "m9",
+      "level": 4,
+      "prompt": "Ion Y³⁻ có 18 electron. Số hiệu nguyên tử Y bằng bao nhiêu?",
+      "options": [
+        "15",
+        "18",
+        "21",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "Y nhận 3e ⇒ nguyên tử trung hòa có 18−3=15e, Z=15.",
+      "source": "Phần 9"
+    },
+    {
+      "id": "NT101",
+      "module": "m10",
+      "level": 1,
+      "prompt": "Đại lượng nào không thay đổi khi nguyên tử tạo ion thông thường?",
+      "options": [
+        "Số electron",
+        "Số proton",
+        "Điện tích toàn phần",
+        "Số electron lớp ngoài cùng"
+      ],
+      "answer": 1,
+      "explanation": "Quá trình tạo ion trao đổi electron, không thay đổi số proton trong hạt nhân.",
+      "source": "Phần 9–10"
+    },
+    {
+      "id": "NT102",
+      "module": "m10",
+      "level": 2,
+      "prompt": "Một nguyên tử có Z=8, N=8. Ion O²⁻ có số proton, neutron lần lượt là gì?",
+      "options": [
+        "8 và 8",
+        "8 và 10",
+        "10 và 8",
+        "10 và 10"
+      ],
+      "answer": 0,
+      "explanation": "Tạo ion chỉ thay đổi electron; p=8 và N=8 không đổi.",
+      "source": "Phần 9–10"
+    },
+    {
+      "id": "NT103",
+      "module": "m10",
+      "level": 2,
+      "prompt": "Cation M²⁺ có 10 electron. Nguyên tử M trung hòa có Z bằng bao nhiêu?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "answer": 2,
+      "explanation": "M nhường 2 electron nên Z=10+2=12.",
+      "source": "Phần 9–10"
+    },
+    {
+      "id": "NT104",
+      "module": "m10",
+      "level": 3,
+      "prompt": "Ion ²⁴₁₂Mg²⁺ có tổng số proton, neutron và electron bằng bao nhiêu?",
+      "options": [
+        "22",
+        "32",
+        "34",
+        "36"
+      ],
+      "answer": 2,
+      "explanation": "p=12, n=24−12=12, e=12−2=10 ⇒ tổng 34.",
+      "source": "Phần 9–10"
+    },
+    {
+      "id": "NT105",
+      "module": "m10",
+      "level": 3,
+      "prompt": "Trong ion NH₄⁺, tổng electron bằng bao nhiêu? (Z_N=7, Z_H=1)",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": 0,
+      "explanation": "Tổng proton=7+4=11; điện tích +1 nên e=11−1=10.",
+      "source": "Phần 9–10"
+    },
+    {
+      "id": "NT106",
+      "module": "m10",
+      "level": 3,
+      "prompt": "Trong ion SO₄²⁻, tổng electron bằng bao nhiêu? (Z_S=16, Z_O=8)",
+      "options": [
+        "46",
+        "48",
+        "50",
+        "52"
+      ],
+      "answer": 2,
+      "explanation": "Tổng proton=16+4×8=48; ion 2− nhận thêm 2e nên có 50e.",
+      "source": "Phần 9–10"
+    },
+    {
+      "id": "NT107",
+      "module": "m10",
+      "level": 4,
+      "prompt": "Một ion X³⁺ có 23 electron và 30 neutron. Số khối của X bằng bao nhiêu?",
+      "options": [
+        "50",
+        "53",
+        "56",
+        "60"
+      ],
+      "answer": 2,
+      "explanation": "Z=23+3=26, A=26+30=56.",
+      "source": "Phần 9–10"
+    },
+    {
+      "id": "NT108",
+      "module": "m10",
+      "level": 4,
+      "prompt": "Hợp chất MgCl₂ gồm Mg²⁺ và 2Cl⁻. Tổng số electron của ba ion là bao nhiêu? (Z_Mg=12, Z_Cl=17)",
+      "options": [
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
+      "answer": 2,
+      "explanation": "Mg²⁺ có 10e, mỗi Cl⁻ có 18e ⇒ 10+2×18=46e.",
+      "source": "Phần 9–10"
+    },
+    {
+      "id": "NT109",
+      "module": "m10",
+      "level": 4,
+      "prompt": "Ion X²⁻ có 36 electron và 45 neutron. Kí hiệu số khối của X là bao nhiêu?",
+      "options": [
+        "79",
+        "81",
+        "83",
+        "85"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên tử X có Z=36−2=34; A=34+45=79.",
+      "source": "Phần 9–10"
+    },
+    {
+      "id": "NTM001",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố H (Hiđro) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explanation": "H có Z=1, nghĩa là nguyên tử luôn có 1 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM002",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố He (Heli) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "He có Z=2, nghĩa là nguyên tử luôn có 2 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM003",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Li (Liti) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Li có Z=3, nghĩa là nguyên tử luôn có 3 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM004",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Be (Beri) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Be có Z=4, nghĩa là nguyên tử luôn có 4 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM005",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố B (Bo) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "B có Z=5, nghĩa là nguyên tử luôn có 5 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM006",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố C (Cacbon) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "7",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "C có Z=6, nghĩa là nguyên tử luôn có 6 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM007",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố N (Nitơ) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "6",
+        "5",
+        "8",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "N có Z=7, nghĩa là nguyên tử luôn có 7 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM008",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố O (Oxi) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "6",
+        "7",
+        "9",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "O có Z=8, nghĩa là nguyên tử luôn có 8 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM009",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố F (Flo) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "F có Z=9, nghĩa là nguyên tử luôn có 9 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM010",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Ne (Neon) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "11",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 3,
+      "explanation": "Ne có Z=10, nghĩa là nguyên tử luôn có 10 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM011",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Na (Natri) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "9",
+        "12",
+        "11",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "Na có Z=11, nghĩa là nguyên tử luôn có 11 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM012",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Mg (Magiê) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "10",
+        "12",
+        "13",
+        "11"
+      ],
+      "answer": 1,
+      "explanation": "Mg có Z=12, nghĩa là nguyên tử luôn có 12 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM013",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Al (Nhôm) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "13",
+        "11",
+        "14",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Al có Z=13, nghĩa là nguyên tử luôn có 13 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM014",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Si (Silic) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "12",
+        "13",
+        "15",
+        "14"
+      ],
+      "answer": 3,
+      "explanation": "Si có Z=14, nghĩa là nguyên tử luôn có 14 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM015",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố P (Photpho) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "14",
+        "13",
+        "16",
+        "15"
+      ],
+      "answer": 3,
+      "explanation": "P có Z=15, nghĩa là nguyên tử luôn có 15 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM016",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố S (Lưu huỳnh) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "17",
+        "16",
+        "14",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "S có Z=16, nghĩa là nguyên tử luôn có 16 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM017",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Cl (Clo) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "15",
+        "18",
+        "16",
+        "17"
+      ],
+      "answer": 3,
+      "explanation": "Cl có Z=17, nghĩa là nguyên tử luôn có 17 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM018",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Ar (Argon) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "19",
+        "18",
+        "16",
+        "17"
+      ],
+      "answer": 1,
+      "explanation": "Ar có Z=18, nghĩa là nguyên tử luôn có 18 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM019",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố K (Kali) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "19",
+        "17",
+        "20",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "K có Z=19, nghĩa là nguyên tử luôn có 19 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM020",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Ca (Canxi) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "19",
+        "20",
+        "18",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "Ca có Z=20, nghĩa là nguyên tử luôn có 20 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM021",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Cr (Crom) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "23",
+        "25",
+        "22",
+        "24"
+      ],
+      "answer": 3,
+      "explanation": "Cr có Z=24, nghĩa là nguyên tử luôn có 24 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM022",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Fe (Sắt) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "25",
+        "27",
+        "26",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "Fe có Z=26, nghĩa là nguyên tử luôn có 26 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM023",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Cu (Đồng) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "29",
+        "27",
+        "30",
+        "28"
+      ],
+      "answer": 0,
+      "explanation": "Cu có Z=29, nghĩa là nguyên tử luôn có 29 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM024",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Nguyên tố Zn (Kẽm) có số hiệu nguyên tử Z bằng bao nhiêu?",
+      "options": [
+        "31",
+        "28",
+        "30",
+        "29"
+      ],
+      "answer": 2,
+      "explanation": "Zn có Z=30, nghĩa là nguyên tử luôn có 30 proton trong hạt nhân.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM025",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử Li có số khối A=7 và Z=3. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Áp dụng N=A−Z=7−3=4. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM026",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử Be có số khối A=9 và Z=4. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "7",
+        "6",
+        "9",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Áp dụng N=A−Z=9−4=5. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM027",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử B có số khối A=11 và Z=5. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "5",
+        "7",
+        "8",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "Áp dụng N=A−Z=11−5=6. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM028",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử C có số khối A=12 và Z=6. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "Áp dụng N=A−Z=12−6=6. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM029",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử N có số khối A=14 và Z=7. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "8",
+        "14",
+        "9",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "Áp dụng N=A−Z=14−7=7. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM030",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử O có số khối A=16 và Z=8. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "8",
+        "16",
+        "9",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng N=A−Z=16−8=8. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM031",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử F có số khối A=19 và Z=9. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "12",
+        "11",
+        "10",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Áp dụng N=A−Z=19−9=10. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM032",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử Na có số khối A=23 và Z=11. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "12",
+        "23",
+        "11",
+        "13"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng N=A−Z=23−11=12. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM033",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử Mg có số khối A=24 và Z=12. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "14",
+        "13",
+        "12",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "Áp dụng N=A−Z=24−12=12. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM034",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử Al có số khối A=27 và Z=13. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "13",
+        "14",
+        "27",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "Áp dụng N=A−Z=27−13=14. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM035",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử Si có số khối A=28 và Z=14. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "14",
+        "16",
+        "15",
+        "28"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng N=A−Z=28−14=14. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM036",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử P có số khối A=31 và Z=15. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "16",
+        "15",
+        "17",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng N=A−Z=31−15=16. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM037",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử S có số khối A=32 và Z=16. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "32",
+        "18",
+        "17",
+        "16"
+      ],
+      "answer": 3,
+      "explanation": "Áp dụng N=A−Z=32−16=16. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM038",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử Cl có số khối A=35 và Z=17. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "18",
+        "19",
+        "35",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng N=A−Z=35−17=18. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM039",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử K có số khối A=39 và Z=19. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "20",
+        "22",
+        "39",
+        "19"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng N=A−Z=39−19=20. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM040",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử Ca có số khối A=40 và Z=20. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "20",
+        "21",
+        "40",
+        "22"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng N=A−Z=40−20=20. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM041",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử Cr có số khối A=52 và Z=24. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "28",
+        "52",
+        "29",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng N=A−Z=52−24=28. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM042",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử Fe có số khối A=56 và Z=26. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "31",
+        "26",
+        "30",
+        "56"
+      ],
+      "answer": 2,
+      "explanation": "Áp dụng N=A−Z=56−26=30. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM043",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử Cu có số khối A=63 và Z=29. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "34",
+        "29",
+        "36",
+        "35"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng N=A−Z=63−29=34. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM044",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Nguyên tử Zn có số khối A=64 và Z=30. Số neutron của nguyên tử là bao nhiêu?",
+      "options": [
+        "34",
+        "30",
+        "35",
+        "64"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng N=A−Z=64−30=34. Số khối được cho cho nguyên tử cụ thể, không phải giá trị nguyên tử khối trung bình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM045",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử H (Z=1) là phương án nào?",
+      "options": [
+        "1s² 2s¹",
+        "1s²",
+        "1s¹",
+        "1s² 2s²"
+      ],
+      "answer": 2,
+      "explanation": "Nguyên tử H trung hòa có 1 electron; cấu hình đúng: 1s¹. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM046",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử Li (Z=3) là phương án nào?",
+      "options": [
+        "1s² 2s¹",
+        "1s² 2s²",
+        "1s²",
+        "1s² 2s² 2p¹"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên tử Li trung hòa có 3 electron; cấu hình đúng: 1s² 2s¹. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM047",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử C (Z=6) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p²",
+        "1s² 2s² 2p¹",
+        "1s² 2s² 2p³",
+        "1s² 2s² 2p⁴"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên tử C trung hòa có 6 electron; cấu hình đúng: 1s² 2s² 2p². Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM048",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử O (Z=8) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶",
+        "1s² 2s² 2p³",
+        "1s² 2s² 2p⁴",
+        "1s² 2s² 2p⁵"
+      ],
+      "answer": 2,
+      "explanation": "Nguyên tử O trung hòa có 8 electron; cấu hình đúng: 1s² 2s² 2p⁴. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM049",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử Ne (Z=10) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁵",
+        "1s² 2s² 2p⁶",
+        "1s² 2s² 2p⁶ 3s²",
+        "1s² 2s² 2p⁶ 3s¹"
+      ],
+      "answer": 1,
+      "explanation": "Nguyên tử Ne trung hòa có 10 electron; cấu hình đúng: 1s² 2s² 2p⁶. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM050",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử Na (Z=11) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s²",
+        "1s² 2s² 2p⁶",
+        "1s² 2s² 2p⁶ 3s¹",
+        "1s² 2s² 2p⁶ 3s² 3p¹"
+      ],
+      "answer": 2,
+      "explanation": "Nguyên tử Na trung hòa có 11 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s¹. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM051",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử Mg (Z=12) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s²",
+        "1s² 2s² 2p⁶ 3s¹",
+        "1s² 2s² 2p⁶ 3s² 3p¹",
+        "1s² 2s² 2p⁶ 3s² 3p²"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên tử Mg trung hòa có 12 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s². Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM052",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử Al (Z=13) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s²",
+        "1s² 2s² 2p⁶ 3s² 3p¹",
+        "1s² 2s² 2p⁶ 3s² 3p³",
+        "1s² 2s² 2p⁶ 3s² 3p²"
+      ],
+      "answer": 1,
+      "explanation": "Nguyên tử Al trung hòa có 13 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s² 3p¹. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM053",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử Si (Z=14) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s² 3p³",
+        "1s² 2s² 2p⁶ 3s² 3p²",
+        "1s² 2s² 2p⁶ 3s² 3p¹",
+        "1s² 2s² 2p⁶ 3s² 3p⁴"
+      ],
+      "answer": 1,
+      "explanation": "Nguyên tử Si trung hòa có 14 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s² 3p². Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM054",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử P (Z=15) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s² 3p⁵",
+        "1s² 2s² 2p⁶ 3s² 3p³",
+        "1s² 2s² 2p⁶ 3s² 3p⁴",
+        "1s² 2s² 2p⁶ 3s² 3p²"
+      ],
+      "answer": 1,
+      "explanation": "Nguyên tử P trung hòa có 15 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s² 3p³. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM055",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử S (Z=16) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s² 3p³",
+        "1s² 2s² 2p⁶ 3s² 3p⁶",
+        "1s² 2s² 2p⁶ 3s² 3p⁵",
+        "1s² 2s² 2p⁶ 3s² 3p⁴"
+      ],
+      "answer": 3,
+      "explanation": "Nguyên tử S trung hòa có 16 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s² 3p⁴. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM056",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử Cl (Z=17) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+        "1s² 2s² 2p⁶ 3s² 3p⁵",
+        "1s² 2s² 2p⁶ 3s² 3p⁴",
+        "1s² 2s² 2p⁶ 3s² 3p⁶"
+      ],
+      "answer": 1,
+      "explanation": "Nguyên tử Cl trung hòa có 17 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s² 3p⁵. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM057",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử Ar (Z=18) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s² 3p⁶",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
+        "1s² 2s² 2p⁶ 3s² 3p⁵",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên tử Ar trung hòa có 18 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s² 3p⁶. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM058",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử K (Z=19) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹ 4s²",
+        "1s² 2s² 2p⁶ 3s² 3p⁶",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên tử K trung hòa có 19 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM059",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử Ca (Z=20) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d² 4s²",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹ 4s²"
+      ],
+      "answer": 1,
+      "explanation": "Nguyên tử Ca trung hòa có 20 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s². Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM060",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử Cr (Z=24) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s²",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s²",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²"
+      ],
+      "answer": 1,
+      "explanation": "Nguyên tử Cr trung hòa có 24 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM061",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử Fe (Z=26) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸ 4s²",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s²",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁷ 4s²"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên tử Fe trung hòa có 26 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s². Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "NTM062",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Cấu hình electron trạng thái cơ bản của nguyên tử Cu (Z=29) là phương án nào?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p¹",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s²",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸ 4s²"
+      ],
+      "answer": 1,
+      "explanation": "Nguyên tử Cu trung hòa có 29 electron; cấu hình đúng: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹. Đối với Cr, Cu cần lưu ý ngoại lệ cấu hình.",
+      "source": "Bổ sung nguyên tố từ bảng tra cứu; công thức Chuyên đề 1"
+    },
+    {
+      "id": "SP5-1-1",
+      "module": "m5",
+      "level": 1,
+      "prompt": "Từ phổ khối lượng của Neon, đồng vị nào có tỉ lệ số nguyên tử lớn nhất?",
+      "options": [
+        "²⁰Ne",
+        "²¹Ne",
+        "²²Ne",
+        "Không có đồng vị nổi trội"
+      ],
+      "answer": 0,
+      "explanation": "Đỉnh cao nhất biểu thị đồng vị ²⁰Ne chiếm 90.9% tổng số nguyên tử theo bộ dữ liệu phổ.",
+      "source": "Phần 5, Câu 6 (Ne: 90,9%; 0,3%; 8,8%)."
+    },
+    {
+      "id": "SP5-1-2",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Đỉnh ²¹Ne trên phổ của Neon chiếm bao nhiêu phần trăm số nguyên tử?",
+      "options": [
+        "90,9%",
+        "100%",
+        "0%",
+        "0,3%"
+      ],
+      "answer": 3,
+      "explanation": "Chiều cao đỉnh tại m/z ≈ 21 ứng với 0.3%. Đọc trục tung là % số nguyên tử đồng vị.",
+      "source": "Phần 5, Câu 6 (Ne: 90,9%; 0,3%; 8,8%)."
+    },
+    {
+      "id": "SP5-1-3",
+      "module": "m5",
+      "level": 3,
+      "prompt": "Dựa vào số khối và phần trăm trên phổ của Neon, nguyên tử khối trung bình gần đúng bằng bao nhiêu amu?",
+      "options": [
+        "20,179",
+        "19,679",
+        "21,179",
+        "20,679"
+      ],
+      "answer": 0,
+      "explanation": "Ā ≈ 20×90.9% + 21×0.3% + 22×8.8% = 20,179 amu. Dùng số khối làm khối lượng gần đúng của đồng vị nên kết quả khác nguyên tử khối đo chính xác.",
+      "source": "Phần 5, Câu 6 (Ne: 90,9%; 0,3%; 8,8%)."
+    },
+    {
+      "id": "SP5-2-1",
+      "module": "m5",
+      "level": 1,
+      "prompt": "Từ phổ khối lượng của Chlorine, đồng vị nào có tỉ lệ số nguyên tử lớn nhất?",
+      "options": [
+        "³⁵Cl",
+        "³⁷Cl",
+        "Không có đồng vị nổi trội",
+        "Không xác định từ phổ"
+      ],
+      "answer": 0,
+      "explanation": "Đỉnh cao nhất biểu thị đồng vị ³⁵Cl chiếm 75.77% tổng số nguyên tử theo bộ dữ liệu phổ.",
+      "source": "Phần 5: ví dụ hai đồng vị chlorine, Ā = 35,4846. % tính ngược từ số khối 35/37, đã làm tròn."
+    },
+    {
+      "id": "SP5-2-2",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Đỉnh ³⁷Cl trên phổ của Chlorine chiếm bao nhiêu phần trăm số nguyên tử?",
+      "options": [
+        "100%",
+        "0%",
+        "24,23%",
+        "75,77%"
+      ],
+      "answer": 2,
+      "explanation": "Chiều cao đỉnh tại m/z ≈ 37 ứng với 24.23%. Đọc trục tung là % số nguyên tử đồng vị.",
+      "source": "Phần 5: ví dụ hai đồng vị chlorine, Ā = 35,4846. % tính ngược từ số khối 35/37, đã làm tròn."
+    },
+    {
+      "id": "SP5-2-3",
+      "module": "m5",
+      "level": 3,
+      "prompt": "Dựa vào số khối và phần trăm trên phổ của Chlorine, nguyên tử khối trung bình gần đúng bằng bao nhiêu amu?",
+      "options": [
+        "34,985",
+        "36,485",
+        "35,985",
+        "35,485"
+      ],
+      "answer": 3,
+      "explanation": "Ā ≈ 35×75.77% + 37×24.23% = 35,485 amu. Dùng số khối làm khối lượng gần đúng của đồng vị nên kết quả khác nguyên tử khối đo chính xác.",
+      "source": "Phần 5: ví dụ hai đồng vị chlorine, Ā = 35,4846. % tính ngược từ số khối 35/37, đã làm tròn."
+    },
+    {
+      "id": "SP5-3-1",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Từ phổ khối lượng của Boron, đồng vị nào có tỉ lệ số nguyên tử lớn nhất?",
+      "options": [
+        "¹⁰B",
+        "¹¹B",
+        "Không có đồng vị nổi trội",
+        "Không xác định từ phổ"
+      ],
+      "answer": 1,
+      "explanation": "Đỉnh cao nhất biểu thị đồng vị ¹¹B chiếm 81% tổng số nguyên tử theo bộ dữ liệu phổ.",
+      "source": "Phần 5, Câu 8: ¹⁰B và ¹¹B; tỉ lệ 19% và 81% (từ đáp án lời giải)."
+    },
+    {
+      "id": "SP5-3-2",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Đỉnh ¹⁰B trên phổ của Boron chiếm bao nhiêu phần trăm số nguyên tử?",
+      "options": [
+        "0%",
+        "19%",
+        "81%",
+        "100%"
+      ],
+      "answer": 1,
+      "explanation": "Chiều cao đỉnh tại m/z ≈ 10 ứng với 19%. Đọc trục tung là % số nguyên tử đồng vị.",
+      "source": "Phần 5, Câu 8: ¹⁰B và ¹¹B; tỉ lệ 19% và 81% (từ đáp án lời giải)."
+    },
+    {
+      "id": "SP5-3-3",
+      "module": "m5",
+      "level": 3,
+      "prompt": "Dựa vào số khối và phần trăm trên phổ của Boron, nguyên tử khối trung bình gần đúng bằng bao nhiêu amu?",
+      "options": [
+        "11,81",
+        "11,31",
+        "10,81",
+        "10,31"
+      ],
+      "answer": 2,
+      "explanation": "Ā ≈ 10×19% + 11×81% = 10,81 amu. Dùng số khối làm khối lượng gần đúng của đồng vị nên kết quả khác nguyên tử khối đo chính xác.",
+      "source": "Phần 5, Câu 8: ¹⁰B và ¹¹B; tỉ lệ 19% và 81% (từ đáp án lời giải)."
+    },
+    {
+      "id": "SP5-4-1",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Từ phổ khối lượng của Magnesium, đồng vị nào có tỉ lệ số nguyên tử lớn nhất?",
+      "options": [
+        "²⁴Mg",
+        "²⁵Mg",
+        "²⁶Mg",
+        "Không có đồng vị nổi trội"
+      ],
+      "answer": 0,
+      "explanation": "Đỉnh cao nhất biểu thị đồng vị ²⁴Mg chiếm 78.6% tổng số nguyên tử theo bộ dữ liệu phổ.",
+      "source": "Phần 5, Câu 20: trong 5000 nguyên tử có 3930 ²⁴Mg, 505 ²⁵Mg, 565 ²⁶Mg."
+    },
+    {
+      "id": "SP5-4-2",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Đỉnh ²⁵Mg trên phổ của Magnesium chiếm bao nhiêu phần trăm số nguyên tử?",
+      "options": [
+        "10,1%",
+        "78,6%",
+        "100%",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "Chiều cao đỉnh tại m/z ≈ 25 ứng với 10.1%. Đọc trục tung là % số nguyên tử đồng vị.",
+      "source": "Phần 5, Câu 20: trong 5000 nguyên tử có 3930 ²⁴Mg, 505 ²⁵Mg, 565 ²⁶Mg."
+    },
+    {
+      "id": "SP5-4-3",
+      "module": "m5",
+      "level": 4,
+      "prompt": "Dựa vào số khối và phần trăm trên phổ của Magnesium, nguyên tử khối trung bình gần đúng bằng bao nhiêu amu?",
+      "options": [
+        "24,827",
+        "24,327",
+        "23,827",
+        "25,327"
+      ],
+      "answer": 1,
+      "explanation": "Ā ≈ 24×78.6% + 25×10.1% + 26×11.3% = 24,327 amu. Dùng số khối làm khối lượng gần đúng của đồng vị nên kết quả khác nguyên tử khối đo chính xác.",
+      "source": "Phần 5, Câu 20: trong 5000 nguyên tử có 3930 ²⁴Mg, 505 ²⁵Mg, 565 ²⁶Mg."
+    },
+    {
+      "id": "SP5-5-1",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Từ phổ khối lượng của Gallium, đồng vị nào có tỉ lệ số nguyên tử lớn nhất?",
+      "options": [
+        "⁶⁹Ga",
+        "⁷¹Ga",
+        "Không có đồng vị nổi trội",
+        "Không xác định từ phổ"
+      ],
+      "answer": 0,
+      "explanation": "Đỉnh cao nhất biểu thị đồng vị ⁶⁹Ga chiếm 60.1% tổng số nguyên tử theo bộ dữ liệu phổ.",
+      "source": "Phần 5, Câu 14: ⁶⁹Ga 60,1% và ⁷¹Ga 39,9%."
+    },
+    {
+      "id": "SP5-5-2",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Đỉnh ⁷¹Ga trên phổ của Gallium chiếm bao nhiêu phần trăm số nguyên tử?",
+      "options": [
+        "60,1%",
+        "100%",
+        "0%",
+        "39,9%"
+      ],
+      "answer": 3,
+      "explanation": "Chiều cao đỉnh tại m/z ≈ 71 ứng với 39.9%. Đọc trục tung là % số nguyên tử đồng vị.",
+      "source": "Phần 5, Câu 14: ⁶⁹Ga 60,1% và ⁷¹Ga 39,9%."
+    },
+    {
+      "id": "SP5-5-3",
+      "module": "m5",
+      "level": 4,
+      "prompt": "Dựa vào số khối và phần trăm trên phổ của Gallium, nguyên tử khối trung bình gần đúng bằng bao nhiêu amu?",
+      "options": [
+        "69,798",
+        "69,298",
+        "70,798",
+        "70,298"
+      ],
+      "answer": 0,
+      "explanation": "Ā ≈ 69×60.1% + 71×39.9% = 69,798 amu. Dùng số khối làm khối lượng gần đúng của đồng vị nên kết quả khác nguyên tử khối đo chính xác.",
+      "source": "Phần 5, Câu 14: ⁶⁹Ga 60,1% và ⁷¹Ga 39,9%."
+    },
+    {
+      "id": "SP5-X01",
+      "module": "m5",
+      "level": 1,
+      "prompt": "Phổ khối lượng của nguyên tố có 2 đỉnh tại ⁶⁹Ga (60,1%) và ⁷¹Ga (39,9%) tương ứng với số đồng vị là bao nhiêu?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Có hai đỉnh của hai đồng vị ⁶⁹Ga và ⁷¹Ga nên xét hai đồng vị.",
+      "source": "Bộ tài liệu Chuyên đề 1 – Phần 5 (nguyên tử khối trung bình, phổ khối lượng), biên soạn/kiểm tra lại để chấm tự động."
+    },
+    {
+      "id": "SP5-X02",
+      "module": "m5",
+      "level": 3,
+      "prompt": "Trong 5000 nguyên tử Mg có 3930 nguyên tử ²⁴Mg và 505 nguyên tử ²⁵Mg. Số nguyên tử ²⁶Mg là bao nhiêu?",
+      "options": [
+        "505",
+        "565",
+        "575",
+        "3930"
+      ],
+      "answer": 1,
+      "explanation": "5000 − 3930 − 505 = 565 nguyên tử ²⁶Mg.",
+      "source": "Bộ tài liệu Chuyên đề 1 – Phần 5 (nguyên tử khối trung bình, phổ khối lượng), biên soạn/kiểm tra lại để chấm tự động."
+    },
+    {
+      "id": "SP5-X03",
+      "module": "m5",
+      "level": 3,
+      "prompt": "Boron có đồng vị số khối 10 (19%) và 11 (81%). Nguyên tử khối trung bình xấp xỉ bao nhiêu?",
+      "options": [
+        "10,19",
+        "10,81",
+        "11,19",
+        "10,50"
+      ],
+      "answer": 1,
+      "explanation": "(10×19 + 11×81)/100 = 10,81 amu.",
+      "source": "Bộ tài liệu Chuyên đề 1 – Phần 5 (nguyên tử khối trung bình, phổ khối lượng), biên soạn/kiểm tra lại để chấm tự động."
+    },
+    {
+      "id": "SP5-X04",
+      "module": "m5",
+      "level": 3,
+      "prompt": "Hai đồng vị có số khối 35 và 37, phần trăm lần lượt 75% và 25%. Số khối trung bình là bao nhiêu?",
+      "options": [
+        "35,25",
+        "35,5",
+        "36",
+        "36,5"
+      ],
+      "answer": 1,
+      "explanation": "35×0,75 + 37×0,25 = 35,5.",
+      "source": "Bộ tài liệu Chuyên đề 1 – Phần 5 (nguyên tử khối trung bình, phổ khối lượng), biên soạn/kiểm tra lại để chấm tự động."
+    },
+    {
+      "id": "SP5-X05",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Khi phổ có 90,9% ²⁰Ne, 0,3% ²¹Ne và 8,8% ²²Ne, tổng phần trăm là bao nhiêu?",
+      "options": [
+        "99%",
+        "99,9%",
+        "100%",
+        "101%"
+      ],
+      "answer": 2,
+      "explanation": "90,9 + 0,3 + 8,8 = 100%.",
+      "source": "Bộ tài liệu Chuyên đề 1 – Phần 5 (nguyên tử khối trung bình, phổ khối lượng), biên soạn/kiểm tra lại để chấm tự động."
+    },
+    {
+      "id": "SP5-X06",
+      "module": "m5",
+      "level": 3,
+      "prompt": "Đồng vị ¹³C chiếm 1,11% và ¹²C chiếm 98,89%. Số khối trung bình gần đúng của carbon là bao nhiêu?",
+      "options": [
+        "12,0111",
+        "12,111",
+        "12,9889",
+        "13,0111"
+      ],
+      "answer": 0,
+      "explanation": "12×0,9889 + 13×0,0111 = 12,0111.",
+      "source": "Bộ tài liệu Chuyên đề 1 – Phần 5 (nguyên tử khối trung bình, phổ khối lượng), biên soạn/kiểm tra lại để chấm tự động."
+    },
+    {
+      "id": "SP5-X07",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Khi tính trung bình có trọng số từ phổ khối lượng, công thức đúng là gì?",
+      "options": [
+        "Tổng các số khối chia số đồng vị",
+        "Tổng (số khối × %)/100",
+        "Lấy đồng vị nặng nhất",
+        "Tổng các % trừ 100"
+      ],
+      "answer": 1,
+      "explanation": "Công thức gần đúng Ā = Σ(Aᵢ × xᵢ)/100 với xᵢ là % số nguyên tử.",
+      "source": "Bộ tài liệu Chuyên đề 1 – Phần 5 (nguyên tử khối trung bình, phổ khối lượng), biên soạn/kiểm tra lại để chấm tự động."
+    },
+    {
+      "id": "SP5-X08",
+      "module": "m5",
+      "level": 4,
+      "prompt": "Nếu chỉ biết hai đồng vị ⁶³Cu, ⁶⁵Cu và nguyên tử khối trung bình gần đúng bằng 63,54, % của ⁶⁵Cu là bao nhiêu?",
+      "options": [
+        "27%",
+        "54%",
+        "63%",
+        "73%"
+      ],
+      "answer": 0,
+      "explanation": "(63(100−x)+65x)/100=63,54 ⇒ x=27%.",
+      "source": "Bộ tài liệu Chuyên đề 1 – Phần 5 (nguyên tử khối trung bình, phổ khối lượng), biên soạn/kiểm tra lại để chấm tự động."
+    }
+  ],
+  "flashcards": [
+    {
+      "module": "m1",
+      "front": "Công thức trọng tâm của Hạt cơ bản và khối lượng?",
+      "back": "p(+1) • n(0) • e(−1)"
+    },
+    {
+      "module": "m1",
+      "front": "Sai lầm thường gặp ở chủ đề này?",
+      "back": "Không nhầm “electron có khối lượng nhỏ” thành “electron không có khối lượng”."
+    },
+    {
+      "module": "m2",
+      "front": "Công thức trọng tâm của Bài toán p – n – e?",
+      "back": "A = Z + N  |  S = 2Z + N"
+    },
+    {
+      "module": "m2",
+      "front": "Sai lầm thường gặp ở chủ đề này?",
+      "back": "Trong ion, số electron không còn bằng Z. Chỉ dùng S=2Z+N cho nguyên tử trung hòa."
+    },
+    {
+      "module": "m3",
+      "front": "Công thức trọng tâm của Bán kính – khối lượng riêng?",
+      "back": "V = (4/3)πr³  |  ρ = m/V"
+    },
+    {
+      "module": "m3",
+      "front": "Sai lầm thường gặp ở chủ đề này?",
+      "back": "Không lấy 74% khối lượng thay vì 74% thể tích; phải phân biệt bán kính và đường kính."
+    },
+    {
+      "module": "m4",
+      "front": "Công thức trọng tâm của Nguyên tố và đồng vị?",
+      "back": "ᴬZX  |  A = Z + N"
+    },
+    {
+      "module": "m4",
+      "front": "Sai lầm thường gặp ở chủ đề này?",
+      "back": "Không kết luận các nguyên tử là đồng vị chỉ vì chúng có cùng số khối."
+    },
+    {
+      "module": "m5",
+      "front": "Công thức trọng tâm của Nguyên tử khối trung bình?",
+      "back": "Ā ≈ Σ(Aᵢ × pᵢ) / 100;  Σpᵢ = 100"
+    },
+    {
+      "module": "m5",
+      "front": "Sai lầm thường gặp ở chủ đề này?",
+      "back": "Không dùng trung bình cộng đơn giản khi tỉ lệ đồng vị không bằng nhau."
+    },
+    {
+      "module": "m6",
+      "front": "Công thức trọng tâm của Hạt của phân tử?",
+      "back": "Σp = Σ(nᵢ × Zᵢ)  |  Σe = Σp (trung hòa)"
+    },
+    {
+      "module": "m6",
+      "front": "Sai lầm thường gặp ở chủ đề này?",
+      "back": "Không nhân số hạt của một nguyên tố với hệ số chỉ số trong công thức."
+    },
+    {
+      "module": "m7",
+      "front": "Công thức trọng tâm của Orbital, lớp và phân lớp?",
+      "back": "AO/lớp = n²  |  e tối đa/lớp = 2n²"
+    },
+    {
+      "module": "m7",
+      "front": "Sai lầm thường gặp ở chủ đề này?",
+      "back": "AO là orbital xác suất, không phải quỹ đạo hành tinh cố định của electron."
+    },
+    {
+      "module": "m8",
+      "front": "Công thức trọng tâm của Cấu hình electron?",
+      "back": "1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p"
+    },
+    {
+      "module": "m8",
+      "front": "Sai lầm thường gặp ở chủ đề này?",
+      "back": "Đừng dùng trình tự mức năng lượng để nhầm với thứ tự viết cấu hình, đặc biệt 4s và 3d."
+    },
+    {
+      "module": "m9",
+      "front": "Công thức trọng tâm của Cấu hình electron của ion?",
+      "back": "e(cation +k)=Z−k  |  e(anion −k)=Z+k"
+    },
+    {
+      "module": "m9",
+      "front": "Sai lầm thường gặp ở chủ đề này?",
+      "back": "Không loại electron 3d trước 4s đối với ion kim loại chuyển tiếp."
+    },
+    {
+      "module": "m10",
+      "front": "Công thức trọng tâm của Tổng hợp và nâng cao?",
+      "back": "e(ion) = ΣZ − q  (q tính theo đơn vị +e)"
+    },
+    {
+      "module": "m10",
+      "front": "Sai lầm thường gặp ở chủ đề này?",
+      "back": "Không cộng electron tự do vào số hạt nhân; không thay đổi Z khi ion hóa."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 1: tên và ký hiệu nguyên tố?",
+      "back": "H – Hiđro (Hydrogen)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 2: tên và ký hiệu nguyên tố?",
+      "back": "He – Heli (Helium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 3: tên và ký hiệu nguyên tố?",
+      "back": "Li – Liti (Lithium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 4: tên và ký hiệu nguyên tố?",
+      "back": "Be – Beri (Beryllium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 5: tên và ký hiệu nguyên tố?",
+      "back": "B – Bo (Boron)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 6: tên và ký hiệu nguyên tố?",
+      "back": "C – Cacbon (Carbon)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 7: tên và ký hiệu nguyên tố?",
+      "back": "N – Nitơ (Nitrogen)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 8: tên và ký hiệu nguyên tố?",
+      "back": "O – Oxi (Oxygen)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 9: tên và ký hiệu nguyên tố?",
+      "back": "F – Flo (Fluorine)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 10: tên và ký hiệu nguyên tố?",
+      "back": "Ne – Neon (Neon)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 11: tên và ký hiệu nguyên tố?",
+      "back": "Na – Natri (Sodium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 12: tên và ký hiệu nguyên tố?",
+      "back": "Mg – Magiê (Magnesium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 13: tên và ký hiệu nguyên tố?",
+      "back": "Al – Nhôm (Aluminium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 14: tên và ký hiệu nguyên tố?",
+      "back": "Si – Silic (Silicon)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 15: tên và ký hiệu nguyên tố?",
+      "back": "P – Photpho (Phosphorus)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 16: tên và ký hiệu nguyên tố?",
+      "back": "S – Lưu huỳnh (Sulfur)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 17: tên và ký hiệu nguyên tố?",
+      "back": "Cl – Clo (Chlorine)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 18: tên và ký hiệu nguyên tố?",
+      "back": "Ar – Argon (Argon)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 19: tên và ký hiệu nguyên tố?",
+      "back": "K – Kali (Potassium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 20: tên và ký hiệu nguyên tố?",
+      "back": "Ca – Canxi (Calcium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 21: tên và ký hiệu nguyên tố?",
+      "back": "Sc – Scandi (Scandium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 22: tên và ký hiệu nguyên tố?",
+      "back": "Ti – Titan (Titanium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 23: tên và ký hiệu nguyên tố?",
+      "back": "V – Vanadi (Vanadium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 24: tên và ký hiệu nguyên tố?",
+      "back": "Cr – Crom (Chromium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 25: tên và ký hiệu nguyên tố?",
+      "back": "Mn – Mangan (Manganese)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 26: tên và ký hiệu nguyên tố?",
+      "back": "Fe – Sắt (Iron)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 27: tên và ký hiệu nguyên tố?",
+      "back": "Co – Coban (Cobalt)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 28: tên và ký hiệu nguyên tố?",
+      "back": "Ni – Niken (Nickel)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 29: tên và ký hiệu nguyên tố?",
+      "back": "Cu – Đồng (Copper)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 30: tên và ký hiệu nguyên tố?",
+      "back": "Zn – Kẽm (Zinc)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 31: tên và ký hiệu nguyên tố?",
+      "back": "Ga – Gali (Gallium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 32: tên và ký hiệu nguyên tố?",
+      "back": "Ge – Gecmani (Germanium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 33: tên và ký hiệu nguyên tố?",
+      "back": "As – Asen (Arsenic)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 34: tên và ký hiệu nguyên tố?",
+      "back": "Se – Selen (Selenium)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 35: tên và ký hiệu nguyên tố?",
+      "back": "Br – Brom (Bromine)."
+    },
+    {
+      "module": "m4",
+      "front": "Z = 36: tên và ký hiệu nguyên tố?",
+      "back": "Kr – Krypton (Krypton)."
+    }
+  ],
+  "elements": [
+    {
+      "z": 1,
+      "symbol": "H",
+      "name": "Hydrogen",
+      "nameVi": "Hiđro",
+      "mass": 1.008,
+      "period": 1,
+      "group": 1,
+      "family": "nonmetal",
+      "familyName": "Phi kim",
+      "referenceA": 1,
+      "config": "1s¹",
+      "shells": [
+        1
+      ]
+    },
+    {
+      "z": 2,
+      "symbol": "He",
+      "name": "Helium",
+      "nameVi": "Heli",
+      "mass": 4.003,
+      "period": 1,
+      "group": 18,
+      "family": "noble",
+      "familyName": "Khí hiếm",
+      "referenceA": 4,
+      "config": "1s²",
+      "shells": [
+        2
+      ]
+    },
+    {
+      "z": 3,
+      "symbol": "Li",
+      "name": "Lithium",
+      "nameVi": "Liti",
+      "mass": 6.941,
+      "period": 2,
+      "group": 1,
+      "family": "alkali",
+      "familyName": "Kim loại kiềm",
+      "referenceA": 7,
+      "config": "1s² 2s¹",
+      "shells": [
+        2,
+        1
+      ]
+    },
+    {
+      "z": 4,
+      "symbol": "Be",
+      "name": "Beryllium",
+      "nameVi": "Beri",
+      "mass": 9.012,
+      "period": 2,
+      "group": 2,
+      "family": "alkaline",
+      "familyName": "Kim loại kiềm thổ",
+      "referenceA": 9,
+      "config": "1s² 2s²",
+      "shells": [
+        2,
+        2
+      ]
+    },
+    {
+      "z": 5,
+      "symbol": "B",
+      "name": "Boron",
+      "nameVi": "Bo",
+      "mass": 10.812,
+      "period": 2,
+      "group": 13,
+      "family": "metalloid",
+      "familyName": "Á kim",
+      "referenceA": 11,
+      "config": "1s² 2s² 2p¹",
+      "shells": [
+        2,
+        3
+      ]
+    },
+    {
+      "z": 6,
+      "symbol": "C",
+      "name": "Carbon",
+      "nameVi": "Cacbon",
+      "mass": 12.011,
+      "period": 2,
+      "group": 14,
+      "family": "nonmetal",
+      "familyName": "Phi kim",
+      "referenceA": 12,
+      "config": "1s² 2s² 2p²",
+      "shells": [
+        2,
+        4
+      ]
+    },
+    {
+      "z": 7,
+      "symbol": "N",
+      "name": "Nitrogen",
+      "nameVi": "Nitơ",
+      "mass": 14.007,
+      "period": 2,
+      "group": 15,
+      "family": "nonmetal",
+      "familyName": "Phi kim",
+      "referenceA": 14,
+      "config": "1s² 2s² 2p³",
+      "shells": [
+        2,
+        5
+      ]
+    },
+    {
+      "z": 8,
+      "symbol": "O",
+      "name": "Oxygen",
+      "nameVi": "Oxi",
+      "mass": 15.999,
+      "period": 2,
+      "group": 16,
+      "family": "nonmetal",
+      "familyName": "Phi kim",
+      "referenceA": 16,
+      "config": "1s² 2s² 2p⁴",
+      "shells": [
+        2,
+        6
+      ]
+    },
+    {
+      "z": 9,
+      "symbol": "F",
+      "name": "Fluorine",
+      "nameVi": "Flo",
+      "mass": 18.998,
+      "period": 2,
+      "group": 17,
+      "family": "halogen",
+      "familyName": "Halogen",
+      "referenceA": 19,
+      "config": "1s² 2s² 2p⁵",
+      "shells": [
+        2,
+        7
+      ]
+    },
+    {
+      "z": 10,
+      "symbol": "Ne",
+      "name": "Neon",
+      "nameVi": "Neon",
+      "mass": 20.18,
+      "period": 2,
+      "group": 18,
+      "family": "noble",
+      "familyName": "Khí hiếm",
+      "referenceA": 20,
+      "config": "1s² 2s² 2p⁶",
+      "shells": [
+        2,
+        8
+      ]
+    },
+    {
+      "z": 11,
+      "symbol": "Na",
+      "name": "Sodium",
+      "nameVi": "Natri",
+      "mass": 22.99,
+      "period": 3,
+      "group": 1,
+      "family": "alkali",
+      "familyName": "Kim loại kiềm",
+      "referenceA": 23,
+      "config": "1s² 2s² 2p⁶ 3s¹",
+      "shells": [
+        2,
+        8,
+        1
+      ]
+    },
+    {
+      "z": 12,
+      "symbol": "Mg",
+      "name": "Magnesium",
+      "nameVi": "Magiê",
+      "mass": 24.305,
+      "period": 3,
+      "group": 2,
+      "family": "alkaline",
+      "familyName": "Kim loại kiềm thổ",
+      "referenceA": 24,
+      "config": "1s² 2s² 2p⁶ 3s²",
+      "shells": [
+        2,
+        8,
+        2
+      ]
+    },
+    {
+      "z": 13,
+      "symbol": "Al",
+      "name": "Aluminium",
+      "nameVi": "Nhôm",
+      "mass": 26.982,
+      "period": 3,
+      "group": 13,
+      "family": "post",
+      "familyName": "Kim loại sau chuyển tiếp",
+      "referenceA": 27,
+      "config": "1s² 2s² 2p⁶ 3s² 3p¹",
+      "shells": [
+        2,
+        8,
+        3
+      ]
+    },
+    {
+      "z": 14,
+      "symbol": "Si",
+      "name": "Silicon",
+      "nameVi": "Silic",
+      "mass": 28.086,
+      "period": 3,
+      "group": 14,
+      "family": "metalloid",
+      "familyName": "Á kim",
+      "referenceA": 28,
+      "config": "1s² 2s² 2p⁶ 3s² 3p²",
+      "shells": [
+        2,
+        8,
+        4
+      ]
+    },
+    {
+      "z": 15,
+      "symbol": "P",
+      "name": "Phosphorus",
+      "nameVi": "Photpho",
+      "mass": 30.974,
+      "period": 3,
+      "group": 15,
+      "family": "nonmetal",
+      "familyName": "Phi kim",
+      "referenceA": 31,
+      "config": "1s² 2s² 2p⁶ 3s² 3p³",
+      "shells": [
+        2,
+        8,
+        5
+      ]
+    },
+    {
+      "z": 16,
+      "symbol": "S",
+      "name": "Sulfur",
+      "nameVi": "Lưu huỳnh",
+      "mass": 32.067,
+      "period": 3,
+      "group": 16,
+      "family": "nonmetal",
+      "familyName": "Phi kim",
+      "referenceA": 32,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁴",
+      "shells": [
+        2,
+        8,
+        6
+      ]
+    },
+    {
+      "z": 17,
+      "symbol": "Cl",
+      "name": "Chlorine",
+      "nameVi": "Clo",
+      "mass": 35.453,
+      "period": 3,
+      "group": 17,
+      "family": "halogen",
+      "familyName": "Halogen",
+      "referenceA": 35,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁵",
+      "shells": [
+        2,
+        8,
+        7
+      ]
+    },
+    {
+      "z": 18,
+      "symbol": "Ar",
+      "name": "Argon",
+      "nameVi": "Argon",
+      "mass": 39.948,
+      "period": 3,
+      "group": 18,
+      "family": "noble",
+      "familyName": "Khí hiếm",
+      "referenceA": 40,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶",
+      "shells": [
+        2,
+        8,
+        8
+      ]
+    },
+    {
+      "z": 19,
+      "symbol": "K",
+      "name": "Potassium",
+      "nameVi": "Kali",
+      "mass": 39.098,
+      "period": 4,
+      "group": 1,
+      "family": "alkali",
+      "familyName": "Kim loại kiềm",
+      "referenceA": 39,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+      "shells": [
+        2,
+        8,
+        8,
+        1
+      ]
+    },
+    {
+      "z": 20,
+      "symbol": "Ca",
+      "name": "Calcium",
+      "nameVi": "Canxi",
+      "mass": 40.078,
+      "period": 4,
+      "group": 2,
+      "family": "alkaline",
+      "familyName": "Kim loại kiềm thổ",
+      "referenceA": 40,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²",
+      "shells": [
+        2,
+        8,
+        8,
+        2
+      ]
+    },
+    {
+      "z": 21,
+      "symbol": "Sc",
+      "name": "Scandium",
+      "nameVi": "Scandi",
+      "mass": 44.956,
+      "period": 4,
+      "group": 3,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 45,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹ 4s²",
+      "shells": [
+        2,
+        8,
+        9,
+        2
+      ]
+    },
+    {
+      "z": 22,
+      "symbol": "Ti",
+      "name": "Titanium",
+      "nameVi": "Titan",
+      "mass": 47.867,
+      "period": 4,
+      "group": 4,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 48,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d² 4s²",
+      "shells": [
+        2,
+        8,
+        10,
+        2
+      ]
+    },
+    {
+      "z": 23,
+      "symbol": "V",
+      "name": "Vanadium",
+      "nameVi": "Vanadi",
+      "mass": 50.944,
+      "period": 4,
+      "group": 5,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 51,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s²",
+      "shells": [
+        2,
+        8,
+        11,
+        2
+      ]
+    },
+    {
+      "z": 24,
+      "symbol": "Cr",
+      "name": "Chromium",
+      "nameVi": "Crom",
+      "mass": 51.996,
+      "period": 4,
+      "group": 6,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 52,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹",
+      "shells": [
+        2,
+        8,
+        13,
+        1
+      ]
+    },
+    {
+      "z": 25,
+      "symbol": "Mn",
+      "name": "Manganese",
+      "nameVi": "Mangan",
+      "mass": 54.938,
+      "period": 4,
+      "group": 7,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 55,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s²",
+      "shells": [
+        2,
+        8,
+        13,
+        2
+      ]
+    },
+    {
+      "z": 26,
+      "symbol": "Fe",
+      "name": "Iron",
+      "nameVi": "Sắt",
+      "mass": 55.845,
+      "period": 4,
+      "group": 8,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 56,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²",
+      "shells": [
+        2,
+        8,
+        14,
+        2
+      ]
+    },
+    {
+      "z": 27,
+      "symbol": "Co",
+      "name": "Cobalt",
+      "nameVi": "Coban",
+      "mass": 58.933,
+      "period": 4,
+      "group": 9,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 59,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁷ 4s²",
+      "shells": [
+        2,
+        8,
+        15,
+        2
+      ]
+    },
+    {
+      "z": 28,
+      "symbol": "Ni",
+      "name": "Nickel",
+      "nameVi": "Niken",
+      "mass": 58.693,
+      "period": 4,
+      "group": 10,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 58,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸ 4s²",
+      "shells": [
+        2,
+        8,
+        16,
+        2
+      ]
+    },
+    {
+      "z": 29,
+      "symbol": "Cu",
+      "name": "Copper",
+      "nameVi": "Đồng",
+      "mass": 63.546,
+      "period": 4,
+      "group": 11,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 63,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹",
+      "shells": [
+        2,
+        8,
+        18,
+        1
+      ]
+    },
+    {
+      "z": 30,
+      "symbol": "Zn",
+      "name": "Zinc",
+      "nameVi": "Kẽm",
+      "mass": 65.39,
+      "period": 4,
+      "group": 12,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 64,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s²",
+      "shells": [
+        2,
+        8,
+        18,
+        2
+      ]
+    },
+    {
+      "z": 31,
+      "symbol": "Ga",
+      "name": "Gallium",
+      "nameVi": "Gali",
+      "mass": 69.723,
+      "period": 4,
+      "group": 13,
+      "family": "post",
+      "familyName": "Kim loại sau chuyển tiếp",
+      "referenceA": 69,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p¹",
+      "shells": [
+        2,
+        8,
+        18,
+        3
+      ]
+    },
+    {
+      "z": 32,
+      "symbol": "Ge",
+      "name": "Germanium",
+      "nameVi": "Gecmani",
+      "mass": 72.61,
+      "period": 4,
+      "group": 14,
+      "family": "metalloid",
+      "familyName": "Á kim",
+      "referenceA": 74,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p²",
+      "shells": [
+        2,
+        8,
+        18,
+        4
+      ]
+    },
+    {
+      "z": 33,
+      "symbol": "As",
+      "name": "Arsenic",
+      "nameVi": "Asen",
+      "mass": 74.922,
+      "period": 4,
+      "group": 15,
+      "family": "metalloid",
+      "familyName": "Á kim",
+      "referenceA": 75,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p³",
+      "shells": [
+        2,
+        8,
+        18,
+        5
+      ]
+    },
+    {
+      "z": 34,
+      "symbol": "Se",
+      "name": "Selenium",
+      "nameVi": "Selen",
+      "mass": 78.96,
+      "period": 4,
+      "group": 16,
+      "family": "nonmetal",
+      "familyName": "Phi kim",
+      "referenceA": 80,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁴",
+      "shells": [
+        2,
+        8,
+        18,
+        6
+      ]
+    },
+    {
+      "z": 35,
+      "symbol": "Br",
+      "name": "Bromine",
+      "nameVi": "Brom",
+      "mass": 79.904,
+      "period": 4,
+      "group": 17,
+      "family": "halogen",
+      "familyName": "Halogen",
+      "referenceA": 79,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁵",
+      "shells": [
+        2,
+        8,
+        18,
+        7
+      ]
+    },
+    {
+      "z": 36,
+      "symbol": "Kr",
+      "name": "Krypton",
+      "nameVi": "Krypton",
+      "mass": 83.8,
+      "period": 4,
+      "group": 18,
+      "family": "noble",
+      "familyName": "Khí hiếm",
+      "referenceA": 84,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶",
+      "shells": [
+        2,
+        8,
+        18,
+        8
+      ]
+    },
+    {
+      "z": 37,
+      "symbol": "Rb",
+      "name": "Rubidium",
+      "nameVi": "Rubidi",
+      "mass": 85.468,
+      "period": 5,
+      "group": 1,
+      "family": "alkali",
+      "familyName": "Kim loại kiềm",
+      "referenceA": 85,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 5s¹",
+      "shells": [
+        2,
+        8,
+        18,
+        8,
+        1
+      ]
+    },
+    {
+      "z": 38,
+      "symbol": "Sr",
+      "name": "Strontium",
+      "nameVi": "Stronti",
+      "mass": 87.62,
+      "period": 5,
+      "group": 2,
+      "family": "alkaline",
+      "familyName": "Kim loại kiềm thổ",
+      "referenceA": 88,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 5s²",
+      "shells": [
+        2,
+        8,
+        18,
+        8,
+        2
+      ]
+    },
+    {
+      "z": 39,
+      "symbol": "Y",
+      "name": "Yttrium",
+      "nameVi": "Ytri",
+      "mass": 88.906,
+      "period": 5,
+      "group": 3,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 89,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹ 5s²",
+      "shells": [
+        2,
+        8,
+        18,
+        9,
+        2
+      ]
+    },
+    {
+      "z": 40,
+      "symbol": "Zr",
+      "name": "Zirconium",
+      "nameVi": "Zirconi",
+      "mass": 91.224,
+      "period": 5,
+      "group": 4,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 90,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d² 5s²",
+      "shells": [
+        2,
+        8,
+        18,
+        10,
+        2
+      ]
+    },
+    {
+      "z": 41,
+      "symbol": "Nb",
+      "name": "Niobium",
+      "nameVi": "Niobi",
+      "mass": 92.906,
+      "period": 5,
+      "group": 5,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 93,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d⁴ 5s¹",
+      "shells": [
+        2,
+        8,
+        18,
+        12,
+        1
+      ]
+    },
+    {
+      "z": 42,
+      "symbol": "Mo",
+      "name": "Molybdenum",
+      "nameVi": "Molypden",
+      "mass": 95.94,
+      "period": 5,
+      "group": 6,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 98,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d⁵ 5s¹",
+      "shells": [
+        2,
+        8,
+        18,
+        13,
+        1
+      ]
+    },
+    {
+      "z": 43,
+      "symbol": "Tc",
+      "name": "Technetium",
+      "nameVi": "Tecneti",
+      "mass": 98.0,
+      "period": 5,
+      "group": 7,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 97,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d⁵ 5s²",
+      "shells": [
+        2,
+        8,
+        18,
+        13,
+        2
+      ]
+    },
+    {
+      "z": 44,
+      "symbol": "Ru",
+      "name": "Ruthenium",
+      "nameVi": "Ruteni",
+      "mass": 101.07,
+      "period": 5,
+      "group": 8,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 102,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d⁷ 5s¹",
+      "shells": [
+        2,
+        8,
+        18,
+        15,
+        1
+      ]
+    },
+    {
+      "z": 45,
+      "symbol": "Rh",
+      "name": "Rhodium",
+      "nameVi": "Rodi",
+      "mass": 102.906,
+      "period": 5,
+      "group": 9,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 103,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d⁸ 5s¹",
+      "shells": [
+        2,
+        8,
+        18,
+        16,
+        1
+      ]
+    },
+    {
+      "z": 46,
+      "symbol": "Pd",
+      "name": "Palladium",
+      "nameVi": "Paladi",
+      "mass": 106.42,
+      "period": 5,
+      "group": 10,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 106,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰",
+      "shells": [
+        2,
+        8,
+        18,
+        18
+      ]
+    },
+    {
+      "z": 47,
+      "symbol": "Ag",
+      "name": "Silver",
+      "nameVi": "Bạc",
+      "mass": 107.868,
+      "period": 5,
+      "group": 11,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 107,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰ 5s¹",
+      "shells": [
+        2,
+        8,
+        18,
+        18,
+        1
+      ]
+    },
+    {
+      "z": 48,
+      "symbol": "Cd",
+      "name": "Cadmium",
+      "nameVi": "Cadimi",
+      "mass": 112.412,
+      "period": 5,
+      "group": 12,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 114,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰ 5s²",
+      "shells": [
+        2,
+        8,
+        18,
+        18,
+        2
+      ]
+    },
+    {
+      "z": 49,
+      "symbol": "In",
+      "name": "Indium",
+      "nameVi": "Indi",
+      "mass": 114.818,
+      "period": 5,
+      "group": 13,
+      "family": "post",
+      "familyName": "Kim loại sau chuyển tiếp",
+      "referenceA": 115,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰ 5s² 5p¹",
+      "shells": [
+        2,
+        8,
+        18,
+        18,
+        3
+      ]
+    },
+    {
+      "z": 50,
+      "symbol": "Sn",
+      "name": "Tin",
+      "nameVi": "Thiếc",
+      "mass": 118.711,
+      "period": 5,
+      "group": 14,
+      "family": "post",
+      "familyName": "Kim loại sau chuyển tiếp",
+      "referenceA": 120,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰ 5s² 5p²",
+      "shells": [
+        2,
+        8,
+        18,
+        18,
+        4
+      ]
+    },
+    {
+      "z": 51,
+      "symbol": "Sb",
+      "name": "Antimony",
+      "nameVi": "Antimon",
+      "mass": 121.76,
+      "period": 5,
+      "group": 15,
+      "family": "metalloid",
+      "familyName": "Á kim",
+      "referenceA": 121,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰ 5s² 5p³",
+      "shells": [
+        2,
+        8,
+        18,
+        18,
+        5
+      ]
+    },
+    {
+      "z": 52,
+      "symbol": "Te",
+      "name": "Tellurium",
+      "nameVi": "Telu",
+      "mass": 127.6,
+      "period": 5,
+      "group": 16,
+      "family": "metalloid",
+      "familyName": "Á kim",
+      "referenceA": 130,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰ 5s² 5p⁴",
+      "shells": [
+        2,
+        8,
+        18,
+        18,
+        6
+      ]
+    },
+    {
+      "z": 53,
+      "symbol": "I",
+      "name": "Iodine",
+      "nameVi": "Iot",
+      "mass": 126.904,
+      "period": 5,
+      "group": 17,
+      "family": "halogen",
+      "familyName": "Halogen",
+      "referenceA": 127,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰ 5s² 5p⁵",
+      "shells": [
+        2,
+        8,
+        18,
+        18,
+        7
+      ]
+    },
+    {
+      "z": 54,
+      "symbol": "Xe",
+      "name": "Xenon",
+      "nameVi": "Xenon",
+      "mass": 131.29,
+      "period": 5,
+      "group": 18,
+      "family": "noble",
+      "familyName": "Khí hiếm",
+      "referenceA": 132,
+      "config": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 4d¹⁰ 5s² 5p⁶",
+      "shells": [
+        2,
+        8,
+        18,
+        18,
+        8
+      ]
+    },
+    {
+      "z": 55,
+      "symbol": "Cs",
+      "name": "Caesium",
+      "nameVi": "Xesi",
+      "mass": 132.905,
+      "period": 6,
+      "group": 1,
+      "family": "alkali",
+      "familyName": "Kim loại kiềm",
+      "referenceA": 133,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 56,
+      "symbol": "Ba",
+      "name": "Barium",
+      "nameVi": "Bari",
+      "mass": 137.328,
+      "period": 6,
+      "group": 2,
+      "family": "alkaline",
+      "familyName": "Kim loại kiềm thổ",
+      "referenceA": 138,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 57,
+      "symbol": "La",
+      "name": "Lanthanum",
+      "nameVi": "Lantan",
+      "mass": 138.906,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 139,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 58,
+      "symbol": "Ce",
+      "name": "Cerium",
+      "nameVi": "Xeri",
+      "mass": 140.116,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 140,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 59,
+      "symbol": "Pr",
+      "name": "Praseodymium",
+      "nameVi": "Prazeodymi",
+      "mass": 140.908,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 141,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 60,
+      "symbol": "Nd",
+      "name": "Neodymium",
+      "nameVi": "Neodymi",
+      "mass": 144.24,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 142,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 61,
+      "symbol": "Pm",
+      "name": "Promethium",
+      "nameVi": "Prometi",
+      "mass": 145.0,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 145,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 62,
+      "symbol": "Sm",
+      "name": "Samarium",
+      "nameVi": "Samari",
+      "mass": 150.36,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 152,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 63,
+      "symbol": "Eu",
+      "name": "Europium",
+      "nameVi": "Europi",
+      "mass": 151.964,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 153,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 64,
+      "symbol": "Gd",
+      "name": "Gadolinium",
+      "nameVi": "Gadolini",
+      "mass": 157.25,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 158,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 65,
+      "symbol": "Tb",
+      "name": "Terbium",
+      "nameVi": "Terbi",
+      "mass": 158.925,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 159,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 66,
+      "symbol": "Dy",
+      "name": "Dysprosium",
+      "nameVi": "Dysprosi",
+      "mass": 162.5,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 164,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 67,
+      "symbol": "Ho",
+      "name": "Holmium",
+      "nameVi": "Holmi",
+      "mass": 164.93,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 165,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 68,
+      "symbol": "Er",
+      "name": "Erbium",
+      "nameVi": "Erbi",
+      "mass": 167.26,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 166,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 69,
+      "symbol": "Tm",
+      "name": "Thulium",
+      "nameVi": "Tuli",
+      "mass": 168.934,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 169,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 70,
+      "symbol": "Yb",
+      "name": "Ytterbium",
+      "nameVi": "Yterbi",
+      "mass": 173.04,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 174,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 71,
+      "symbol": "Lu",
+      "name": "Lutetium",
+      "nameVi": "Luteti",
+      "mass": 174.967,
+      "period": 6,
+      "group": null,
+      "family": "lanthanoid",
+      "familyName": "Họ lanthanoid",
+      "referenceA": 175,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 72,
+      "symbol": "Hf",
+      "name": "Hafnium",
+      "nameVi": "Hafni",
+      "mass": 178.49,
+      "period": 6,
+      "group": 4,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 180,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 73,
+      "symbol": "Ta",
+      "name": "Tantalum",
+      "nameVi": "Tantan",
+      "mass": 180.948,
+      "period": 6,
+      "group": 5,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 181,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 74,
+      "symbol": "W",
+      "name": "Tungsten",
+      "nameVi": "Vonfram",
+      "mass": 183.84,
+      "period": 6,
+      "group": 6,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 184,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 75,
+      "symbol": "Re",
+      "name": "Rhenium",
+      "nameVi": "Rheni",
+      "mass": 186.207,
+      "period": 6,
+      "group": 7,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 187,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 76,
+      "symbol": "Os",
+      "name": "Osmium",
+      "nameVi": "Osmi",
+      "mass": 190.23,
+      "period": 6,
+      "group": 8,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 192,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 77,
+      "symbol": "Ir",
+      "name": "Iridium",
+      "nameVi": "Iridi",
+      "mass": 192.217,
+      "period": 6,
+      "group": 9,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 193,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 78,
+      "symbol": "Pt",
+      "name": "Platinum",
+      "nameVi": "Platin",
+      "mass": 195.078,
+      "period": 6,
+      "group": 10,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 195,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 79,
+      "symbol": "Au",
+      "name": "Gold",
+      "nameVi": "Vàng",
+      "mass": 196.967,
+      "period": 6,
+      "group": 11,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 197,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 80,
+      "symbol": "Hg",
+      "name": "Mercury",
+      "nameVi": "Thủy ngân",
+      "mass": 200.59,
+      "period": 6,
+      "group": 12,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 202,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 81,
+      "symbol": "Tl",
+      "name": "Thallium",
+      "nameVi": "Tali",
+      "mass": 204.383,
+      "period": 6,
+      "group": 13,
+      "family": "post",
+      "familyName": "Kim loại sau chuyển tiếp",
+      "referenceA": 205,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 82,
+      "symbol": "Pb",
+      "name": "Lead",
+      "nameVi": "Chì",
+      "mass": 207.2,
+      "period": 6,
+      "group": 14,
+      "family": "post",
+      "familyName": "Kim loại sau chuyển tiếp",
+      "referenceA": 208,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 83,
+      "symbol": "Bi",
+      "name": "Bismuth",
+      "nameVi": "Bitmut",
+      "mass": 208.98,
+      "period": 6,
+      "group": 15,
+      "family": "post",
+      "familyName": "Kim loại sau chuyển tiếp",
+      "referenceA": 209,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 84,
+      "symbol": "Po",
+      "name": "Polonium",
+      "nameVi": "Poloni",
+      "mass": 209.0,
+      "period": 6,
+      "group": 16,
+      "family": "post",
+      "familyName": "Kim loại sau chuyển tiếp",
+      "referenceA": 209,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 85,
+      "symbol": "At",
+      "name": "Astatine",
+      "nameVi": "Astatin",
+      "mass": 210.0,
+      "period": 6,
+      "group": 17,
+      "family": "halogen",
+      "familyName": "Halogen",
+      "referenceA": 210,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 86,
+      "symbol": "Rn",
+      "name": "Radon",
+      "nameVi": "Radon",
+      "mass": 222.0,
+      "period": 6,
+      "group": 18,
+      "family": "noble",
+      "familyName": "Khí hiếm",
+      "referenceA": 222,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 87,
+      "symbol": "Fr",
+      "name": "Francium",
+      "nameVi": "Franci",
+      "mass": 223.0,
+      "period": 7,
+      "group": 1,
+      "family": "alkali",
+      "familyName": "Kim loại kiềm",
+      "referenceA": 223,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 88,
+      "symbol": "Ra",
+      "name": "Radium",
+      "nameVi": "Radi",
+      "mass": 226.0,
+      "period": 7,
+      "group": 2,
+      "family": "alkaline",
+      "familyName": "Kim loại kiềm thổ",
+      "referenceA": 226,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 89,
+      "symbol": "Ac",
+      "name": "Actinium",
+      "nameVi": "Actini",
+      "mass": 227.0,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 227,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 90,
+      "symbol": "Th",
+      "name": "Thorium",
+      "nameVi": "Thori",
+      "mass": 232.038,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 232,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 91,
+      "symbol": "Pa",
+      "name": "Protactinium",
+      "nameVi": "Protactini",
+      "mass": 231.036,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 231,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 92,
+      "symbol": "U",
+      "name": "Uranium",
+      "nameVi": "Urani",
+      "mass": 238.029,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 238,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 93,
+      "symbol": "Np",
+      "name": "Neptunium",
+      "nameVi": "Neptuni",
+      "mass": 237.0,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 236,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 94,
+      "symbol": "Pu",
+      "name": "Plutonium",
+      "nameVi": "Plutoni",
+      "mass": 244.0,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 238,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 95,
+      "symbol": "Am",
+      "name": "Americium",
+      "nameVi": "Americi",
+      "mass": 243.0,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 241,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 96,
+      "symbol": "Cm",
+      "name": "Curium",
+      "nameVi": "Curi",
+      "mass": 247.0,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 243,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 97,
+      "symbol": "Bk",
+      "name": "Berkelium",
+      "nameVi": "Berkeli",
+      "mass": 247.0,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 247,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 98,
+      "symbol": "Cf",
+      "name": "Californium",
+      "nameVi": "Californi",
+      "mass": 251.0,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 249,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 99,
+      "symbol": "Es",
+      "name": "Einsteinium",
+      "nameVi": "Einsteini",
+      "mass": 252.0,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 252,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 100,
+      "symbol": "Fm",
+      "name": "Fermium",
+      "nameVi": "Fermi",
+      "mass": 257.0,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 257,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 101,
+      "symbol": "Md",
+      "name": "Mendelevium",
+      "nameVi": "Mendelevi",
+      "mass": 258.0,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 258,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 102,
+      "symbol": "No",
+      "name": "Nobelium",
+      "nameVi": "Nobeli",
+      "mass": 259.0,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 259,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 103,
+      "symbol": "Lr",
+      "name": "Lawrencium",
+      "nameVi": "Lawrenci",
+      "mass": 262.0,
+      "period": 7,
+      "group": null,
+      "family": "actinoid",
+      "familyName": "Họ actinoid",
+      "referenceA": 262,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 104,
+      "symbol": "Rf",
+      "name": "Rutherfordium",
+      "nameVi": "Rutherfordi",
+      "mass": 267.0,
+      "period": 7,
+      "group": 4,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 267,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 105,
+      "symbol": "Db",
+      "name": "Dubnium",
+      "nameVi": "Dubni",
+      "mass": 268.0,
+      "period": 7,
+      "group": 5,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 268,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 106,
+      "symbol": "Sg",
+      "name": "Seaborgium",
+      "nameVi": "Seaborgi",
+      "mass": 269.0,
+      "period": 7,
+      "group": 6,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 271,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 107,
+      "symbol": "Bh",
+      "name": "Bohrium",
+      "nameVi": "Bohri",
+      "mass": 270.0,
+      "period": 7,
+      "group": 7,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 270,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 108,
+      "symbol": "Hs",
+      "name": "Hassium",
+      "nameVi": "Hassi",
+      "mass": 269.0,
+      "period": 7,
+      "group": 8,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 269,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 109,
+      "symbol": "Mt",
+      "name": "Meitnerium",
+      "nameVi": "Meitneri",
+      "mass": 278.0,
+      "period": 7,
+      "group": 9,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 278,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 110,
+      "symbol": "Ds",
+      "name": "Darmstadtium",
+      "nameVi": "Darmstadti",
+      "mass": 281.0,
+      "period": 7,
+      "group": 10,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 281,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 111,
+      "symbol": "Rg",
+      "name": "Roentgenium",
+      "nameVi": "Roentgeni",
+      "mass": 281.0,
+      "period": 7,
+      "group": 11,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 281,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 112,
+      "symbol": "Cn",
+      "name": "Copernicium",
+      "nameVi": "Copernici",
+      "mass": 285.0,
+      "period": 7,
+      "group": 12,
+      "family": "transition",
+      "familyName": "Kim loại chuyển tiếp",
+      "referenceA": 285,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 113,
+      "symbol": "Nh",
+      "name": "Nihonium",
+      "nameVi": "Nihoni",
+      "mass": 284.0,
+      "period": 7,
+      "group": 13,
+      "family": "post",
+      "familyName": "Kim loại sau chuyển tiếp",
+      "referenceA": 284,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 114,
+      "symbol": "Fl",
+      "name": "Flerovium",
+      "nameVi": "Flerovi",
+      "mass": 289.0,
+      "period": 7,
+      "group": 14,
+      "family": "post",
+      "familyName": "Kim loại sau chuyển tiếp",
+      "referenceA": 289,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 115,
+      "symbol": "Mc",
+      "name": "Moscovium",
+      "nameVi": "Moscovi",
+      "mass": 288.0,
+      "period": 7,
+      "group": 15,
+      "family": "post",
+      "familyName": "Kim loại sau chuyển tiếp",
+      "referenceA": 288,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 116,
+      "symbol": "Lv",
+      "name": "Livermorium",
+      "nameVi": "Livermori",
+      "mass": 293.0,
+      "period": 7,
+      "group": 16,
+      "family": "post",
+      "familyName": "Kim loại sau chuyển tiếp",
+      "referenceA": 293,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 117,
+      "symbol": "Ts",
+      "name": "Tennessine",
+      "nameVi": "Tennessine",
+      "mass": 292.0,
+      "period": 7,
+      "group": 17,
+      "family": "halogen",
+      "familyName": "Halogen",
+      "referenceA": 292,
+      "config": "",
+      "shells": []
+    },
+    {
+      "z": 118,
+      "symbol": "Og",
+      "name": "Oganesson",
+      "nameVi": "Oganesson",
+      "mass": 294.0,
+      "period": 7,
+      "group": 18,
+      "family": "noble",
+      "familyName": "Khí hiếm",
+      "referenceA": 294,
+      "config": "",
+      "shells": []
+    }
+  ],
+  "trueFalse": [
+    {
+      "id": "TF-M1-01",
+      "type": "truefalse",
+      "module": "m1",
+      "level": 1,
+      "prompt": "Trong nguyên tử trung hòa, số proton bằng số electron.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên tử trung hòa có tổng điện tích bằng 0 nên p = e.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M1-02",
+      "type": "truefalse",
+      "module": "m1",
+      "level": 1,
+      "prompt": "Neutron mang điện tích dương bằng điện tích proton.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Neutron không mang điện; proton mang điện tích +1e.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M1-03",
+      "type": "truefalse",
+      "module": "m1",
+      "level": 2,
+      "prompt": "Hầu hết khối lượng nguyên tử tập trung ở hạt nhân.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Proton và neutron có khối lượng lớn hơn electron rất nhiều.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M1-04",
+      "type": "truefalse",
+      "module": "m1",
+      "level": 2,
+      "prompt": "Mọi đồng vị của hydrogen đều có ít nhất một neutron.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Đồng vị ¹H (protium) không có neutron.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M1-05",
+      "type": "truefalse",
+      "module": "m1",
+      "level": 2,
+      "prompt": "Khối lượng một electron xấp xỉ khối lượng một proton.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Khối lượng proton lớn hơn electron xấp xỉ 1836 lần.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M1-06",
+      "type": "truefalse",
+      "module": "m1",
+      "level": 3,
+      "prompt": "Kích thước hạt nhân nhỏ hơn rất nhiều so với kích thước nguyên tử.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Bán kính hạt nhân vào cỡ 10⁻¹⁵ m, còn bán kính nguyên tử vào cỡ 10⁻¹⁰ m.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M2-01",
+      "type": "truefalse",
+      "module": "m2",
+      "level": 1,
+      "prompt": "Số khối A được tính theo công thức A = Z + N.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Z là số proton, N là số neutron.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M2-02",
+      "type": "truefalse",
+      "module": "m2",
+      "level": 2,
+      "prompt": "Trong nguyên tử trung hòa, tổng số hạt p, n, e bằng 2Z + N.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Vì p = e = Z, tổng p + n + e = 2Z + N.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M2-03",
+      "type": "truefalse",
+      "module": "m2",
+      "level": 3,
+      "prompt": "Nguyên tử có 11 proton và 12 neutron có số khối bằng 12.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Số khối A = 11 + 12 = 23.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M2-04",
+      "type": "truefalse",
+      "module": "m2",
+      "level": 2,
+      "prompt": "Nguyên tử có 17 electron thì nhất thiết có 17 neutron.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Số electron của nguyên tử trung hòa bằng số proton, không quyết định số neutron.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M2-05",
+      "type": "truefalse",
+      "module": "m2",
+      "level": 4,
+      "prompt": "Biết tổng số hạt S và số khối A của nguyên tử trung hòa thì Z = S − A.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "S = 2Z + N và A = Z + N nên S − A = Z.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M2-06",
+      "type": "truefalse",
+      "module": "m2",
+      "level": 3,
+      "prompt": "Nguyên tử trung hòa có tổng 40 hạt và số khối 27 thì Z = 13.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Z = S − A = 40 − 27 = 13.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M3-01",
+      "type": "truefalse",
+      "module": "m3",
+      "level": 1,
+      "prompt": "Thể tích hình cầu có bán kính r là V = 4πr³/3.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Công thức thể tích hình cầu: V = 4πr³/3.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M3-02",
+      "type": "truefalse",
+      "module": "m3",
+      "level": 2,
+      "prompt": "Nếu bán kính hình cầu tăng gấp đôi thì thể tích tăng gấp đôi.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Thể tích tỉ lệ r³; tăng bán kính 2 lần làm thể tích tăng 8 lần.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M3-03",
+      "type": "truefalse",
+      "module": "m3",
+      "level": 1,
+      "prompt": "1 Å bằng 10⁻¹⁰ m.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Đơn vị ångström: 1 Å = 10⁻¹⁰ m.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M3-04",
+      "type": "truefalse",
+      "module": "m3",
+      "level": 2,
+      "prompt": "Trong mô hình tinh thể có độ đặc khít 74%, tổng thể tích các nguyên tử bằng 74% thể tích tinh thể.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Độ đặc khít là phần thể tích các quả cầu nguyên tử chiếm trong tinh thể.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M3-05",
+      "type": "truefalse",
+      "module": "m3",
+      "level": 3,
+      "prompt": "Khi biết khối lượng mol M và khối lượng riêng D, thể tích một mol tinh thể bằng M/D.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Từ D = m/V, thể tích 1 mol tinh thể bằng M/D.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M3-06",
+      "type": "truefalse",
+      "module": "m3",
+      "level": 4,
+      "prompt": "Ở cùng khối lượng mol và khối lượng riêng, độ đặc khít nhỏ hơn luôn làm bán kính nguyên tử tính được lớn hơn.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Theo mô hình hình cầu, r³ tỉ lệ độ đặc khít × M/D; độ đặc khít nhỏ hơn dẫn tới r nhỏ hơn.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M4-01",
+      "type": "truefalse",
+      "module": "m4",
+      "level": 1,
+      "prompt": "Các đồng vị cùng nguyên tố có cùng số proton.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Các đồng vị có cùng Z và khác số neutron.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M4-02",
+      "type": "truefalse",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Hai nguyên tử có cùng số khối thì chắc chắn là đồng vị.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Đồng vị phải có cùng số proton; cùng A chưa đủ.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M4-03",
+      "type": "truefalse",
+      "module": "m4",
+      "level": 3,
+      "prompt": "Kí hiệu ³⁷₁₇Cl biểu thị nguyên tử chlorine có 17 proton và 20 neutron.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "N = A − Z = 37 − 17 = 20.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M4-04",
+      "type": "truefalse",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Thay đổi số neutron làm đổi tên nguyên tố hóa học.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Tên nguyên tố được quyết định bởi số proton Z.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M4-05",
+      "type": "truefalse",
+      "module": "m4",
+      "level": 2,
+      "prompt": "Hai đồng vị ³⁵Cl và ³⁷Cl có cùng số electron khi đều là nguyên tử trung hòa.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Cả hai có Z = 17 nên đều có 17 electron.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M4-06",
+      "type": "truefalse",
+      "module": "m4",
+      "level": 3,
+      "prompt": "Nguyên tử có Z = 8 và A = 18 có 10 neutron.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "N = 18 − 8 = 10.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M5-01",
+      "type": "truefalse",
+      "module": "m5",
+      "level": 1,
+      "prompt": "Nguyên tử khối trung bình của nguyên tố phụ thuộc vào tỷ lệ các đồng vị.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên tử khối trung bình là trung bình có trọng số theo độ phổ biến đồng vị.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M5-02",
+      "type": "truefalse",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Trong mô hình phổ khối của các ion đồng vị mang điện tích +1, m/z gần với số khối của đồng vị.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Khi z = +1, m/z gần bằng khối lượng của ion, thường được xấp xỉ theo số khối.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M5-03",
+      "type": "truefalse",
+      "module": "m5",
+      "level": 1,
+      "prompt": "Tổng phần trăm số nguyên tử của các đồng vị một nguyên tố phải bằng 100%.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Các đồng vị xét đầy đủ chiếm toàn bộ mẫu nguyên tố.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M5-04",
+      "type": "truefalse",
+      "module": "m5",
+      "level": 3,
+      "prompt": "Nguyên tố có 50% đồng vị A = 10 và 50% đồng vị A = 11 có số khối trung bình gần đúng bằng 10,5.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "(10×50 + 11×50)/100 = 10,5.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M5-05",
+      "type": "truefalse",
+      "module": "m5",
+      "level": 2,
+      "prompt": "Đỉnh cao nhất trên phổ khối luôn tương ứng đồng vị có số khối lớn nhất.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Đỉnh cao biểu thị độ phổ biến cao nhất, không nhất thiết là số khối lớn nhất.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M5-06",
+      "type": "truefalse",
+      "module": "m5",
+      "level": 3,
+      "prompt": "Nếu hai đồng vị có số khối 63 và 65, tỷ lệ 75% và 25%, giá trị trung bình xấp xỉ 63,5.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "(63×75 + 65×25)/100 = 63,5.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M6-01",
+      "type": "truefalse",
+      "module": "m6",
+      "level": 3,
+      "prompt": "Trong phân tử trung hòa H₂O, số proton tổng cộng bằng 10.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Hai H có 2×1 proton và O có 8 proton, tổng là 10.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M6-02",
+      "type": "truefalse",
+      "module": "m6",
+      "level": 1,
+      "prompt": "Số proton của phân tử trung hòa bằng tổng số proton của các nguyên tử cấu thành.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Số proton bảo toàn khi các nguyên tử tạo phân tử bằng liên kết hóa học.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M6-03",
+      "type": "truefalse",
+      "module": "m6",
+      "level": 3,
+      "prompt": "Trong CO₂ trung hòa, tổng số electron bằng 22.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "C có 6 electron, hai O có 2×8; tổng bằng 22.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M6-04",
+      "type": "truefalse",
+      "module": "m6",
+      "level": 2,
+      "prompt": "Muốn đếm neutron trong phân tử, chỉ cần biết số hiệu nguyên tử các nguyên tố.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Cần biết đồng vị hoặc số khối của các nguyên tử cấu thành.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M6-05",
+      "type": "truefalse",
+      "module": "m6",
+      "level": 2,
+      "prompt": "Phân tử trung hòa có tổng số electron bằng tổng số proton.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Điện tích toàn phân tử bằng 0 nên số electron bằng số proton.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M6-06",
+      "type": "truefalse",
+      "module": "m6",
+      "level": 4,
+      "prompt": "Trong Na₂O trung hòa, nếu các nguyên tử đều dùng ²³Na và ¹⁶O, tổng số neutron là 28.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Mỗi ²³Na có 12 neutron, ¹⁶O có 8; tổng 2×12 + 8 = 32.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M7-01",
+      "type": "truefalse",
+      "module": "m7",
+      "level": 1,
+      "prompt": "Mỗi orbital nguyên tử có thể chứa tối đa 2 electron.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Theo nguyên lí Pauli, hai electron cùng AO có spin ngược chiều.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M7-02",
+      "type": "truefalse",
+      "module": "m7",
+      "level": 1,
+      "prompt": "Phân lớp p có 3 orbital nguyên tử.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Ba orbital p định hướng theo ba trục khác nhau.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M7-03",
+      "type": "truefalse",
+      "module": "m7",
+      "level": 2,
+      "prompt": "Phân lớp d chứa tối đa 8 electron.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Phân lớp d có 5 AO, mỗi AO tối đa 2 electron: 10 electron.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M7-04",
+      "type": "truefalse",
+      "module": "m7",
+      "level": 2,
+      "prompt": "Lớp L có số lượng electron tối đa bằng 8.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Lớp thứ hai n = 2 chứa tối đa 2n² = 8 electron.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M7-05",
+      "type": "truefalse",
+      "module": "m7",
+      "level": 2,
+      "prompt": "Một phân lớp f có 7 orbital nguyên tử.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Phân lớp f chứa 7 AO và tối đa 14 electron.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M7-06",
+      "type": "truefalse",
+      "module": "m7",
+      "level": 3,
+      "prompt": "Số AO tối đa trong lớp n = 3 là 6.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Số AO trong lớp là n² = 9 đối với n = 3.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M8-01",
+      "type": "truefalse",
+      "module": "m8",
+      "level": 1,
+      "prompt": "Nguyên lí vững bền yêu cầu electron điền vào orbital có mức năng lượng thấp trước.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Ở trạng thái cơ bản, electron chiếm các AO theo chiều mức năng lượng tăng dần, có ngoại lệ cấu hình một số nguyên tố.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M8-02",
+      "type": "truefalse",
+      "module": "m8",
+      "level": 2,
+      "prompt": "Theo quy tắc Hund, các electron ghép đôi ngay trong một AO p trước khi điền vào AO p khác.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Ở các AO suy biến, electron phân bố độc thân với spin song song trước khi ghép đôi.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M8-03",
+      "type": "truefalse",
+      "module": "m8",
+      "level": 3,
+      "prompt": "Cấu hình electron trạng thái cơ bản của Na là 1s²2s²2p⁶3s¹.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Na có Z = 11; điền electron theo thứ tự mức năng lượng.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M8-04",
+      "type": "truefalse",
+      "module": "m8",
+      "level": 3,
+      "prompt": "Nguyên tử oxygen có Z = 8 nên cấu hình electron là 1s²2s²2p⁴.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Tổng electron 2 + 2 + 4 = 8.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M8-05",
+      "type": "truefalse",
+      "module": "m8",
+      "level": 4,
+      "prompt": "Hai electron trong cùng một orbital có thể có bốn số lượng tử hoàn toàn giống nhau.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Theo nguyên lí Pauli, không có hai electron trong cùng nguyên tử có cả bốn số lượng tử giống nhau.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M8-06",
+      "type": "truefalse",
+      "module": "m8",
+      "level": 4,
+      "prompt": "Nguyên tử Fe (Z = 26) ở trạng thái cơ bản có cấu hình [Ar]3d⁶4s².",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Cấu hình electron cơ bản của Fe là [Ar]3d⁶4s².",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M9-01",
+      "type": "truefalse",
+      "module": "m9",
+      "level": 1,
+      "prompt": "Khi tạo cation Na⁺, nguyên tử Na mất một electron.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Na nhường electron lớp ngoài cùng để tạo Na⁺.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M9-02",
+      "type": "truefalse",
+      "module": "m9",
+      "level": 2,
+      "prompt": "Ion Cl⁻ có 18 electron.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Cl có Z = 17, nhận thêm 1 electron thành 18.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M9-03",
+      "type": "truefalse",
+      "module": "m9",
+      "level": 2,
+      "prompt": "Ion Mg²⁺ có nhiều electron hơn nguyên tử Mg trung hòa.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Mg²⁺ mất 2 electron nên ít hơn nguyên tử Mg 2 electron.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M9-04",
+      "type": "truefalse",
+      "module": "m9",
+      "level": 4,
+      "prompt": "Ion Fe²⁺ ở trạng thái cơ bản có cấu hình [Ar]3d⁶.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Fe trung hòa [Ar]3d⁶4s²; tạo Fe²⁺ mất hai electron 4s.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M9-05",
+      "type": "truefalse",
+      "module": "m9",
+      "level": 2,
+      "prompt": "Số proton của ion khác số proton của nguyên tử cùng nguyên tố.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Ion hóa chỉ thay đổi electron, không thay đổi hạt nhân.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M9-06",
+      "type": "truefalse",
+      "module": "m9",
+      "level": 3,
+      "prompt": "Ion O²⁻ có 10 electron.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "O có Z = 8, nhận thêm 2 electron.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M10-01",
+      "type": "truefalse",
+      "module": "m10",
+      "level": 4,
+      "prompt": "Kí hiệu ⁵⁶₂₆Fe³⁺ cho biết ion có 26 proton, 30 neutron và 23 electron.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "p = 26; n = 56−26 = 30; e = 26−3 = 23.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M10-02",
+      "type": "truefalse",
+      "module": "m10",
+      "level": 2,
+      "prompt": "Hai nguyên tử khác Z nhưng cùng A là đồng vị của nhau.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Chúng là đồng khối; đồng vị phải cùng Z.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M10-03",
+      "type": "truefalse",
+      "module": "m10",
+      "level": 4,
+      "prompt": "Tổng số hạt p + n + e của ion X²⁺ bằng 2Z + N − 2.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Ion X²⁺ mất 2 electron: p=Z, e=Z−2, n=N.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M10-04",
+      "type": "truefalse",
+      "module": "m10",
+      "level": 3,
+      "prompt": "Với đồng vị ²⁴Mg²⁺, số neutron bằng 12 nếu Mg có Z=12.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "n = A−Z = 24−12 =12; ion hóa không đổi neutron.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M10-05",
+      "type": "truefalse",
+      "module": "m10",
+      "level": 3,
+      "prompt": "Nếu tỉ lệ hai đồng vị lần lượt 40% và 60%, khối lượng trung bình có thể tính bằng (A₁×40 + A₂×60)/100.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Đây là công thức trung bình có trọng số theo phần trăm đồng vị.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    },
+    {
+      "id": "TF-M10-06",
+      "type": "truefalse",
+      "module": "m10",
+      "level": 2,
+      "prompt": "Với nguyên tử trung hòa, Z = A + N.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Đúng là A = Z + N, nên Z = A−N.",
+      "source": "Biên soạn Đúng/Sai từ kiến thức trong bộ 14 tài liệu gốc; đã kiểm tra logic độc lập"
+    }
+  ]
+}
