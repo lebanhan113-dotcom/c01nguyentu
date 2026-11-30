@@ -1,0 +1,839 @@
+[
+  {
+    "id": "de1",
+    "title": "Đề ôn tập chương 1 – Đề số 1",
+    "minutes": 50,
+    "questions": [
+      {
+        "id": "de1-p1-q1",
+        "part": 1,
+        "num": 1,
+        "html": "<p>Câu\n1: Hạt\nnhân của hầu hết các nguyên tử đều tạo bởi hạt\nnào sau đây?</p><p>\nA.\nElectron và neutron.\t\tB.\nElectron và proton.</p><p>\nC.\nNeutron và proton.\t\tD.\nNeutron, proton và electron.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tC.\n\n</p><p>\nHạt\nnhân của hầu hết các nguyên tử đều được cấu tạo\nbởi hai loại hạt cơ bản là proton (mang điện tích\ndương) và neutron (không mang điện). Hạt electron tồn tại\nở lớp vỏ nguyên tử.</p>",
+        "answer": "C",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q2",
+        "part": 1,
+        "num": 2,
+        "html": "<p>Câu\n2: Nguyên\ntử nguyên tố F có 9 proton, 9 electron và 10 neutron. Điện\ntích hạt nhân nguyên tử F là bao nhiêu?</p><p>\nA.\n+9.\tB.\n–9.\tC.\n+10.\tD.\n–10.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng: A. \n</p><p>\nNguyên\ntử fluorine (F) có 9 hạt proton trong hạt nhân. Mỗi hạt\nproton mang điện tích \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_4c6d3ee3.gif\"/>\n.\nDo đó, điện tích hạt nhân của nguyên tử fluorine là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_8da8b0cb.gif\"/>\n.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q3",
+        "part": 1,
+        "num": 3,
+        "html": "<p><span>Câu\n3: </span><span>Trong\nnguyên tử, hạt </span><span>không\n</span><span>mang\nđiện </span><span>là</span></p><p>\n<span>A.</span><span>\n</span><span>electron.</span><span>\t\tB.</span><span>\n</span><span>proton\nvà electron.</span></p><p>\n<span>C</span><span>.</span><span>\nneutron.</span><span>\t\tD.</span><span>\n</span><span>proton.</span></p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tC.\n\n</p><p>\nTrong\nnguyên tử, proton mang điện dương, electron mang điện âm,\ncòn hạt neutron không mang điện.</p>",
+        "answer": "C",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q4",
+        "part": 1,
+        "num": 4,
+        "html": "<p><span><span>Câu\n4: </span></span><span><span>Miêu\ntả nào sau đây là đúng đối với proton?</span></span></p><p>\n<span><span>A.</span></span><span><span>\nProton mang điện âm và được tìm thấy trong hạt nhân.</span></span></p><p>\n<span><span>B.</span></span><span><span>\nProton mang điện dương và tìm thấy ở ngoài hạt nhân.</span></span></p><p>\n<span><span>C.</span></span><span><span>\nProton không mang điện tích và được tìm thấy bên ngoài\nhạt nhân.</span></span></p><p>\n<span><span>D</span></span><span><span>.</span></span><span><span>\nProton mang điện dương và tìm thấy trong hạt nhân.</span></span></p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tD.\n\n</p><p>\nProton\nlà hạt mang điện tích dương và là thành phần cấu tạo\nnên hạt nhân nằm ở tâm của nguyên tử.</p>",
+        "answer": "D",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q5",
+        "part": 1,
+        "num": 5,
+        "html": "<table>\n\n\n<tr>\n<td><p>\n<span>Câu\n\t\t\t5: </span><span>Mô\n\t\t\thình cấu tạo của nguyên tử sodium được biểu diễn\n\t\t\tnhư hình bên. Số hạt proton trong hạt nhân nguyên tử\n\t\t\tNa là</span></p>\n<p>\n<span>A.</span><span>\n\t\t\t10. </span>\n</p>\n<p>\n<span>B</span><span>.</span><span>\n\t\t\t11.</span></p>\n<p>\n<span>C.</span><span>\n\t\t\t12.</span></p>\n<p><span>D</span><span>.</span><span>\n\t\t\t13.</span></p>\n</td>\n<td><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_24d571df.png\"/>\n</p>\n</td>\n</tr>\n</table>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nDựa\nvào mô hình nguyên tử sodium (Na), ta đếm được tổng số\nhạt electron ở lớp vỏ là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_a07ee197.gif\"/>\n\nhạt. Vì nguyên tử trung hòa về điện nên số hạt\nproton trong hạt nhân đúng bằng số hạt electron và bằng\n11.</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q6",
+        "part": 1,
+        "num": 6,
+        "html": "<p><span>Câu\n6: </span><span>Nguyên\ntử A có 12 electron, 12 neutron, </span><span>kí\nhiệu</span><span>\nnguyên tử của nguyên tố A là</span></p><p>\n<span>A.</span><span>\n</span>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_47f394bc.gif\"/>\n<span>.</span><span>\tB.</span><span>\n</span>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_d88ede70.gif\"/>\n<span>.</span><span>\tC.</span><span>\n</span>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_c6780e8e.gif\"/>\n<span>.</span><span> </span><span>D.</span><span>\n</span>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_3682d7b2.gif\"/>\n<span>.</span></p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tD.\n\n</p><p>\nNguyên\ntử nguyên tố A có số hạt electron bằng 12, suy ra số\nhạt proton bằng 12 (số hiệu nguyên tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_b6cf9ca1.gif\"/>\n).\nSố khối \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_26750219.gif\"/>\n.\nKí hiệu nguyên tử là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_3f14684d.gif\"/>\n.</p>",
+        "answer": "D",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q7",
+        "part": 1,
+        "num": 7,
+        "html": "<p><span>Câu\n7: </span><span><img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_74bbbf9f.gif\"/>\n</span><span>Hình\nbên mô hình nguyên tử các đồng vị của nguyên tử\nhydrogen được cho dưới đây. Các đồng vị này khác\nnhau về số</span></p><p>\n<span>A.</span><span>\nproton.</span><span> </span><span>B</span><span>.</span><span>\nneutron.</span></p><p>\n<span>C.</span><span>\nelectron.</span><span>\tD.</span><span>\nhiệu nguyên tử. </span>\n</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nCác\nđồng vị của cùng một nguyên tố hóa học là các\nnguyên tử có cùng số hạt proton nhưng khác nhau về số\nhạt neutron, dẫn đến số khối khác nhau. Hình vẽ mô tả\n3 đồng vị của hydrogen (Protium, Deuterium, Tritium) có số\nneutron lần lượt là 0, 1 và 2.</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q8",
+        "part": 1,
+        "num": 8,
+        "html": "<p><span>Câu\n8: </span><span>Cho\ncác nguyên tử sau: </span>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_1a42e2eb.gif\"/>\n<span>.\n</span><span>Các\nnguyên tử nào </span><span>thuộc\n</span><span>cùng\nmột nguyên tố hóa học</span><span>?</span></p><p>\n<span>A.</span><span>\n</span><span>A\nvà B, C và</span>\n<span>D.</span><span>\n</span>B.<span>\nA và C, B và</span>\n<span>D.</span><span>\n</span>C.\n<span>B\nvà E, C và F</span><span>.</span><span>\n</span><span>D.</span>\n<span>A\nvà D, B và E</span><span>.</span></p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tD.\n\n</p><p>\nCác\nnguyên tử thuộc cùng một nguyên tố hóa học phải có\ncùng số hiệu nguyên tử (số proton). Xét chỉ số dưới\ncủa các kí hiệu: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_bfb111ba.gif\"/>\n\n(7), \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_8491596d.gif\"/>\n\n(8), \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_a0fa14ab.gif\"/>\n\n(10), \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_5b5643a6.gif\"/>\n\n(7), \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_37b0518c.gif\"/>\n\n(8), \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_d8df6f54.gif\"/>\n\n(11). Ta thấy nguyên tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_b8d04590.gif\"/>\n\nvà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_294a9b26.gif\"/>\n\ncùng có 7 proton (đều là nguyên tố nitrogen); nguyên tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_d7917daf.gif\"/>\n\nvà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_37b0518c.gif\"/>\n\ncùng có 8 proton (đều là nguyên tố oxygen).</p>",
+        "answer": "D",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q9",
+        "part": 1,
+        "num": 9,
+        "html": "<p>Câu\n9: Kí\nhiệu và số electron tối đa có trên lớp electron ứng với\ngiá trị n = 2 tương ứng là</p><p>\nA.\nLớp L và 2e. B.\nLớp L và 8e. C.\nLớp K và 8e. D.\nLớp K và 6e.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nLớp\nelectron ứng với giá trị \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_94daebb4.gif\"/>\n\nđược kí hiệu là lớp L. Số hạt electron tối đa trên\nlớp thứ \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_e1dbfe13.gif\"/>\n\nđược tính bằng công thức \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_2d0529d8.gif\"/>\n.\nDo đó, số hạt electron tối đa trên lớp L là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_66b47dd0.gif\"/>\n\nelectron.</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q10",
+        "part": 1,
+        "num": 10,
+        "html": "<p>Câu\n10: Sự\nphân bố electron vào các orbital và lớp electron dựa vào\nnguyên lý</p><p>\nA.\nvững\nbền và nguyên lý Pauli.\tB.\nvững\nbền và qui tắc Hund.</p><p>\nC.\nvững\nbền, qui tắc Hund và nguyên lý Pauli.\tD.\nPauli\nvà qui tắc Hund.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tC.\n\n</p><p>\nSự\nphân bố electron vào các lớp, phân lớp và các orbital\nnguyên tử phải tuân thủ đồng thời 3 nguyên tắc:\nnguyên lý vững bền, quy tắc Hund và nguyên lý Pauli.</p>",
+        "answer": "C",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q11",
+        "part": 1,
+        "num": 11,
+        "html": "<p>Câu\n11: Số\nelectron tối đa trên orbital 2s là bao nhiêu? \n</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_dab41317.jpg\"/>\n</p><p>\nA.\n8. \tB.\n6. \tC.\n3. D.\n2.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tD.\n\n</p><p>\nMỗi\nmột orbital nguyên tử (kể cả orbital s, p, d hay f) đều\nchỉ chứa tối đa 2 hạt electron có chiều tự quay ngược\nnhau. Do đó, orbital 2s chứa tối đa 2 electron.</p>",
+        "answer": "D",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q12",
+        "part": 1,
+        "num": 12,
+        "html": "<p><span>Câu\n12: </span><span>Cho\ncác kí hiệu nguyên tử sau: </span>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_78510da6.gif\"/>\n<span>và\n</span>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_372821c4.gif\"/>\n<span>.\nNhận xét nào sau đây </span><span>không</span><span>\nđúng?</span></p><p>\n<span>A.</span><span>\nX và Y là 2 nguyên tử đồng vị.</span><span> </span><span>B</span><span>.</span><span>\nX và Y đều có 19 neutron</span></p><p>\n<span>C.</span><span>\n</span><span>X\nvà Y có cùng số electron.</span><span>\tD.</span><span>\nX và Y có số khối khác nhau.</span></p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nKí\nhiệu \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_250ad32c.gif\"/>\n<i>\nvà </i>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_5b30d214.gif\"/>\n\ncho thấy hai nguyên tử có cùng số proton (19) nên chúng là\nđồng vị (phát biểu A đúng), có cùng số electron bằng\n19 (phát biểu C đúng), số khối khác nhau là 39 và 40\n(phát biểu D đúng). Số hạt neutron của \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_464faa1.gif\"/>\n\nlà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_97895d55.gif\"/>\n;\ncủa \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_bafbd2da.gif\"/>\n\nlà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_3008dc26.gif\"/>\n.\nPhát biểu B không đúng.</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q13",
+        "part": 1,
+        "num": 13,
+        "html": "<p>\nCâu\n13: Nguyên\ntử O có 8 electron. Theo mô hình Rutherford – Bohr, nguyên tử\nO có số electron có cùng năng lượng ở lớp thứ nhất\nlà</p><p>\nA.\n2.\tB.\n4.\tC.\n6.\tD.\n8.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tA.\n\n</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q14",
+        "part": 1,
+        "num": 14,
+        "html": "<p><span>Câu\n14: </span><span>Cấu\nhình electron của nguyên tử nitrogen (Z=7) có cấu hình là</span></p><p>\nA.<span>\n</span>1s<sup>2</sup>2s<sup>2</sup>2p<sup>3</sup><span>.</span>\tB.\n1s<sup>2</sup>2s<sup>3</sup>2p<sup>4</sup><span>.</span>\tC.<sup>\n</sup>1s<sup>2</sup>2s<sup>2</sup>2p<sup>4</sup>.\tD.\n1s<sup>1</sup>2s<sup>1</sup>2p<sup>5</sup></p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng: A. \n</p><p>\nNguyên\ntử nitrogen có số hiệu nguyên tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_31ad0bd0.gif\"/>\n.\nCác electron được điền theo thứ tự mức năng lượng\ntăng dần: lớp thứ nhất chứa tối đa 2 electron (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_c4d6e374.gif\"/>\n),\nlớp thứ hai chứa 5 electron còn lại phân bố vào phân\nlớp s và phân lớp p (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_a23abb6f.gif\"/>\n).\nCấu hình electron đúng là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_684bdd24.gif\"/>\n.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q15",
+        "part": 1,
+        "num": 15,
+        "html": "<p>Câu\n15: Nguyên\ntử không mang điện vì</p><p>\nA.\nđược tạo nên bởi các hạt không mang điện.</p><p>\nB.\ncó tổng số hạt proton bằng tổng số hạt electron.</p><p>\nC.\ncó tổng số hạt electron bằng tổng số hạt neutron.</p><p>\nD.\ntổng số hạt neutron bằng tổng số hạt proton.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nNguyên\ntử luôn trung hòa về điện do có tổng số hạt proton\n(mang điện dương) bằng đúng tổng số hạt electron (mang\nđiện âm).</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q16",
+        "part": 1,
+        "num": 16,
+        "html": "<p>Câu\n16: Cho\ncác phát biểu sau:</p><p>\n(a)\nTất cả các hạt nhân nguyên tử đều chứa proton và\nneutron.</p><p>\n(b)\nKhối lượng nguyên tử tập trung phần lớn ở lớp vỏ.</p><p>\n(c)\nTrong nguyên tử, số electron bằng số proton.</p><p>\n(d)\nTrong hạt nhân nguyên tử, hạt mang điện là proton và\nelectron.</p><p>\n(e)\nTrong nguyên tử, hạt electron có khối lượng không đáng\nkể so với các hạt còn lại.</p><p>\nSố\nphát biểu đúng là</p><p>\nA.\n1. B.\n2.\tC.\n3.\tD.\n4.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nĐánh\ngiá các phát biểu: \n</p><ol>\n<li><p>\nSai.\n\tĐồng vị phổ biến nhất của hydrogen (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_3578733c.gif\"/>\n)\n\tchỉ có 1 proton, không chứa neutron.</p></li>\n<li><p>\nSai.\n\tKhối lượng nguyên tử tập trung phần lớn ở hạt\n\tnhân, khối lượng lớp vỏ electron là không đáng kể.</p></li>\n<li><p>\nĐúng.\n\tTrong nguyên tử, số hạt electron luôn bằng số hạt\n\tproton.</p></li>\n<li><p>\nSai.\n\tTrong hạt nhân nguyên tử, chỉ có proton mang điện tích\n\tdương, neutron không mang điện. Electron nằm ở lớp vỏ.</p></li>\n<li><p>\nĐúng.\n\tHạt electron có khối lượng rất nhỏ (bằng khoảng\n\t1/1836 khối lượng proton) nên không đáng kể so với các\n\thạt còn lại.</p></li>\n</ol><p>\nCó\n2 phát biểu đúng là (c) và (e).</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q17",
+        "part": 1,
+        "num": 17,
+        "html": "<p>Câu\n17: Nitrogen\ncó hai đồng vị bền là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_858f9ae8.gif\"/>\n\nvà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_27a1e7d8.gif\"/>\n.\nOxygen có ba đồng vị bền là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_830dab07.gif\"/>\n,\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_2185139b.gif\"/>\n,\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_6295f560.gif\"/>\n.\nSố hợp chất NO<sub>2</sub>\ntạo bởi các đồng vị trên là</p><p>\nA.\n3.\tB.\n6.\tC.\n9. D.\n12.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tD.\n\n</p><p>\nPhân\ntử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_254f4c52.gif\"/>\n\nđược cấu tạo từ 1 nguyên tử nitrogen và 2 nguyên tử\noxygen.</p><p>\nSố\ncách chọn 1 nguyên tử nitrogen từ 2 đồng vị (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_bb751f64.gif\"/>\n)\nlà 2 cách.</p><p>\nNhóm\n2 nguyên tử oxygen có thể được ghép theo 2 trường hợp:\n\n</p><p>\nTrường\nhợp 1: Hai nguyên tử oxygen là cùng một đồng vị (có 3\ncách chọn: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_8333716.gif\"/>\n;\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_6a2addfa.gif\"/>\n;\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_2d48be1f.gif\"/>\n).</p><p>\nTrường\nhợp 2: Hai nguyên tử oxygen là hai đồng vị khác nhau (có\n3 cách chọn: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_efc1f9d8.gif\"/>\n;\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_e24aea2d.gif\"/>\n;\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_f163985e.gif\"/>\n).</p><p>\nTổng\nsố kiểu ghép 2 nguyên tử oxygen là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_2c974380.gif\"/>\n\nkiểu.</p><p>\nTổng\nsố phân tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_16c65a84.gif\"/>\n\ntạo thành là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_20dfc70e.gif\"/>\n\nphân tử.</p>",
+        "answer": "D",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p1-q18",
+        "part": 1,
+        "num": 18,
+        "html": "<p>\nCâu\n18: Cho\nnguyên tử R có tổng số hạt cơ bản là 46, số hạt\nmang điện nhiều hơn số hạt không mang điện là 14. Cấu\nhình electron nguyên tử của R là</p><p>\nA.\n[Ne]3s<sup>2</sup>3p<sup>3</sup>.\tB.\n[Ne]3s<sup>2</sup>3p<sup>5</sup>.\tC.\n[Ar]3d<sup>1</sup>4s<sup>2</sup>.\tD.\n[Ar]4s<sup>2</sup>.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng: A. \n</p><p>\nCách\n1: Tư duy từng bước\n\n</p><p>\nGọi\nsố hạt proton, electron và neutron trong nguyên tử R lần\nlượt là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_dc7b46d2.gif\"/>\n\nvà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_3ae0736b.gif\"/>\n.</p><p>\nTổng\nsố hạt cơ bản là 46: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_d6a038e5.gif\"/>\n.</p><p>\nSố\nhạt mang điện (proton và electron) nhiều hơn số hạt\nkhông mang điện (neutron) là 14: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_d75c650a.gif\"/>\n.</p><p>\nGiải\nhệ phương trình ta được: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_43dceee0.gif\"/>\n\n(Nguyên tố phosphorus, P).</p><p>\nCấu\nhình electron của nguyên tử có \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_8363209b.gif\"/>\n\nlà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_a5d64324.gif\"/>\n\nhay viết gọn là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_bb3bdeee.gif\"/>\n.</p><p>\nCách\n2: Bấm máy tính\n\n</p><p>\nGiải\nnhanh hệ 2 ẩn trên máy tính cầm tay: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_ef9ae872.gif\"/>\n.\nXác định cấu hình \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_55584744.gif\"/>\n.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p2-q1",
+        "part": 2,
+        "num": 1,
+        "html": "<p>\nCâu\n1: Trong\nthí nghiệm lá vàng (1911), chùm hạt α (He²⁺) được bắn\nvào lá vàng rất mỏng. Kết quả: phần lớn hạt α xuyên\nqua, một số bị lệch hướng, rất ít hạt bật ngược\ntrở lại theo hình bên dưới.</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_8f94eb35.png\"/>\n</p><p>\na)\nĐây là thí nghiệm khám phá sự tồn tại của hạt nhân\nnguyên tử.</p><p>\nb)\nThí nghiệm trên do Ernest Rutherford và cộng sự thực hiện\nlần đầu tiên vào năm 1911.</p><p>\nc)\nHạt nhân nguyên tử mang điện tích âm.</p><p>\nd)\nNguyên tử có cấu tạo đặc khít.</p>",
+        "solution": "<p>\nHướng\ndẫn giải</p><p>\na)\nĐúng.\nThông qua hiện tượng một số ít hạt alpha bị bật\nngược trở lại, Rutherford đã chứng minh được sự tồn\ntại của một hạt nhân rất nhỏ bé, đặc khít và mang\nđiện tích dương ở trung tâm nguyên tử.</p><p>\nb)\nĐúng.\nThí nghiệm này là một trong những mốc son lịch sử của\nhóa học và vật lý hiện đại, được Ernest Rutherford\nthực hiện năm 1911.</p><p>\nc)\nSai.\nHạt alpha mang điện tích dương (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_a48ed2f6.gif\"/>\n)\nbị đẩy ngược lại, chứng tỏ hạt nhân nguyên tử\nphải mang điện tích cùng dấu, tức là điện tích dương.</p><p>\nd)\nSai.\nPhần lớn các hạt alpha đều xuyên thẳng qua lá vàng mà\nkhông bị lệch hướng, chứng tỏ nguyên tử có cấu tạo\nrỗng, khoảng không gian giữa hạt nhân và lớp vỏ\nelectron là rất lớn.</p>",
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p2-q2",
+        "part": 2,
+        "num": 2,
+        "html": "<p>Câu\n2: Trong công nghiệp xử lý nước, người ta\nthường dùng chlorine (Cl₂) để khử trùng. Nguyên tử\nchlorine có 17 electron.</p><p>\na)\nĐiện tích hạt nhân của nguyên tử chlorine là +17.</p><p>\nb)\nĐiện tích hạt nhân của nguyên tử chlorine được kí\nhiệu là 17+.</p><p>\nc)\nSố hiệu nguyên tử của chlorine là 17.</p><p>\nd)\nSố proton bằng số neutron và đều bằng +17.</p>",
+        "solution": "<p>\nHướng\ndẫn giải</p><p>\na)\nĐúng.\nNguyên tử chlorine trung hòa về điện, có 17 hạt electron\nnên cũng có 17 hạt proton. Mỗi hạt proton mang điện tích\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_bcc42811.gif\"/>\n,\ndo đó điện tích hạt nhân là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_457f6207.gif\"/>\n.</p><p>\nb)\nSai.\nTheo quy ước quốc tế, điện tích hạt nhân (mang điện\ndương) được viết dấu đứng trước số, kí hiệu là\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_77750027.gif\"/>\n.\n(Kí hiệu \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_1347e024.gif\"/>\n\nthường dùng để chỉ điện tích của ion).</p><p>\nc)\nĐúng.\nSố hiệu nguyên tử (kí hiệu là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_44d1d2a1.gif\"/>\n)\nđược định nghĩa chính bằng số hạt proton trong hạt\nnhân, do đó \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_dbe3deb1.gif\"/>\n.</p><p>\nd)\nSai.\nSố lượng hạt (như số proton hay số neutron) là một số\nđếm tự nhiên, không kèm theo dấu điện tích. Hơn nữa,\nnguyên tử chlorine có nhiều đồng vị (phổ biến là 35\nvà 37), số neutron hoàn toàn khác số proton. Phát biểu\ntrên sai cả hai ý.</p>",
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p2-q3",
+        "part": 2,
+        "num": 3,
+        "html": "<p>Câu\n3: Năm 1897, Thomson chứng minh electron là hạt cơ\nbản có trong lớp vỏ nguyên tử. Điện tích của electron\nlà –1,602×10⁻¹⁹ C, khối lượng 9,109×10⁻²⁸ g.</p><p>\na)\nElectron mang điện tích âm. <br/>\nb)\nElectron có khối lượng gần bằng proton. <br/>\nc)\nKhi đặt điện trường ngoài, chùm tia electron bị lệch\nvề cực âm.<br/>\nd)\nSố electron trong nguyên tử trung hòa luôn bằng số proton\ntrong hạt nhân.</p>",
+        "solution": "<p>\nHướng\ndẫn giải</p><p>\na)\nĐúng.\nJ.J. Thomson đã chứng minh tia âm cực thực chất là một\nchùm các hạt nhỏ bé mang điện tích âm, sau này được\ngọi là electron.</p><p>\nb)\nSai.\nKhối lượng của hạt electron rất nhỏ (khoảng \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_2fc12b50.gif\"/>\n\ngam), chỉ bằng khoảng 1/1836 khối lượng của hạt\nproton.</p><p>\nc)\nSai.\nHạt electron mang điện tích âm, do đó khi bay qua một điện\ntrường, chúng sẽ bị lực hút tĩnh điện làm lệch\nhướng về phía cực dương của điện trường.</p><p>\nd)\nĐúng.\nNguyên tử được định nghĩa là phần tử nhỏ nhất\ntrung hòa về điện, do đó tổng điện tích âm của\nelectron lớp vỏ phải cân bằng tuyệt đối với tổng\nđiện tích dương của proton trong hạt nhân.</p>",
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": true
+        },
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p2-q4",
+        "part": 2,
+        "num": 4,
+        "html": "<p>Câu\n4: Trong hạt nhân nguyên tử có chứa proton và\nneutron. Số proton đặc trưng cho từng nguyên tố hóa học,\ncòn số neutron có thể thay đổi tạo nên các đồng vị.\nSố hiệu nguyên tử (Z) là đại lượng được ghi trong ô\nnguyên tố của bảng tuần hoàn và dùng để xác định\nvị trí của nguyên tố trong bảng tuần hoàn.</p><p>\na)\nSố hiệu nguyên tử cho biết số proton trong hạt nhân.</p><p>\nb)\nSố hiệu nguyên tử cho biết số khối của nguyên tử.</p><p>\nc)\nHai nguyên tử có cùng Z chắc chắn thuộc cùng một nguyên\ntố hóa học.</p><p>\nd)\nNếu số electron thay đổi, nguyên tử sẽ biến thành\nnguyên tố khác.</p>",
+        "solution": "<p>\nHướng\ndẫn giải</p><p>\na)\nĐúng.\nTheo định nghĩa, số hiệu nguyên tử bằng đúng số đơn\nvị điện tích hạt nhân, tức là số lượng hạt proton\ncó trong hạt nhân đó.</p><p>\nb)\nSai.\nSố khối (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_9eadedf8.gif\"/>\n)\nbằng tổng số proton và neutron. Số hiệu nguyên tử (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_44d1d2a1.gif\"/>\n)\nchỉ cho biết số proton.</p><p>\nc)\nĐúng.\nSố hiệu nguyên tử (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_44d1d2a1.gif\"/>\n)\nlà \"chứng minh thư\" của nguyên tố hóa học. Mọi\nnguyên tử có cùng số hạt proton đều thuộc về cùng\nmột nguyên tố hóa học.</p><p>\nd)\nSai.\nBản chất của một nguyên tố hóa học được quyết\nđịnh duy nhất bởi số hạt proton. Khi số hạt electron\nthay đổi (nhường hoặc nhận), nguyên tử chỉ biến\nthành ion, nhưng nó vẫn thuộc về nguyên tố hóa học ban\nđầu.</p>",
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p3-q1",
+        "part": 3,
+        "num": 1,
+        "html": "<p>Câu\n1: Nguyên tử của các nguyên tố (trừ hydrogen)\nđược tạo nên từ mấy loại hạt cơ bản?</p>",
+        "solution": "<p><span>Đáp\nán: 3.</span></p><p>\nHướng\ndẫn giải</p><p>\nTrừ\nđồng vị protium của nguyên tố hydrogen (chỉ có 1 hạt\nproton và 1 hạt electron), nguyên tử của tất cả các\nnguyên tố hóa học khác trong tự nhiên đều được tạo\nnên từ 3 loại hạt cơ bản là: proton, neutron và electron.</p>",
+        "answer": "3.",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p3-q2",
+        "part": 3,
+        "num": 2,
+        "html": "<p>Câu\n2: Phân lớp 3d có số electron tối đa là bao\nnhiêu?</p>",
+        "solution": "<p><span>Đáp\nán: 10.</span></p><p>\nHướng\ndẫn giải</p><p>\nTheo\nnguyên lý cấu tạo nguyên tử, phân lớp s chứa tối đa\n2 electron, phân lớp p chứa tối đa 6 electron, phân lớp d\nchứa tối đa 10 electron và phân lớp f chứa tối đa 14\nelectron.</p>",
+        "answer": "10.",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p3-q3",
+        "part": 3,
+        "num": 3,
+        "html": "<p>Câu\n3: Cho nguyên tử của các nguyên tố sau: <sub>3</sub>X,\n<sub>9</sub>Y, <sub>12</sub>Z, <sub>13</sub>T, <sub>19</sub>G, <sub>20</sub>R.\nCó bao nhiêu nguyên tố có 1 electron hóa trị?</p>",
+        "solution": "<p>\nĐáp\nán: 2. Gồm <sub>3</sub>X,\n<sub>19</sub>G</p><p>\nHướng\ndẫn giải</p><p>\nViết\ncấu hình electron của các nguyên tử: \n</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_23ee2b3a.gif\"/>\n:\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_32e25280.gif\"/>\n\n(Có 1 electron hóa trị).</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_56bca0c7.gif\"/>\n:\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_2cabdb2d.gif\"/>\n\n(Có 7 electron hóa trị).</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_1eeebc70.gif\"/>\n:\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_a65d454e.gif\"/>\n\n(Có 2 electron hóa trị).</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_41894cb1.gif\"/>\n:\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_7fbb2ba9.gif\"/>\n\n(Có 3 electron hóa trị).</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_48e39eb3.gif\"/>\n:\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_d7e91560.gif\"/>\n\n(Có 1 electron hóa trị).</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_1e50d246.gif\"/>\n:\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_38223f2c.gif\"/>\n\n(Có 2 electron hóa trị).</p><p>\nVậy\ncó 2 nguyên tố (X và G) có 1 electron hóa trị.</p>",
+        "answer": "2. Gồm 3 X, 19 G",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p3-q4",
+        "part": 3,
+        "num": 4,
+        "html": "<p>\nCâu\n4: <span>Cho\nnguyên tố X có 2 lớp electron</span>\nvà<span>\nlớp thứ 2 có 6 electron. Xác định số hiệu nguyên tử\ncủa X</span>.</p>",
+        "solution": "<p>\nĐáp\nán: 8</p><p>\nHướng\ndẫn giải</p><p>\n<span>Cấu\nhình electron nguyên tử của</span>\nX<span>\nlà</span>\n1s<sup>2</sup>2s<sup>2</sup>2p<sup>4</sup></p><p>\nVậy\nX có số p = số e = 8 nên số hiệu nguyên tử của X là 8</p>",
+        "answer": "8",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p3-q5",
+        "part": 3,
+        "num": 5,
+        "html": "<p>\n<span>Câu\n5: </span><span>Một\ncation R</span><sup><span>3+</span></sup><span>\ncó tổng số hạt là 37. </span><span>Tỉ\nlệ số hạt </span><span>electron</span><span>\nvà neutron là 5/7. Tổng số neutron trong R</span><sup><span>3+\n </span></sup><span>là\nbao nhiêu?</span></p>",
+        "solution": "<p>\nĐáp\nán: 14</p><p>\nHướng\ndẫn giải</p><p>\nGọi\nsố hạt proton, neutron của nguyên tử R lần lượt là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_848c380.gif\"/>\n\nvà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_91c5d623.gif\"/>\n.</p><p>\nĐể\ntạo thành cation \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_6440009c.gif\"/>\n,\nnguyên tử R đã nhường đi 3 electron. \n</p><p>\nVậy\nsố hạt electron trong cation \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_6440009c.gif\"/>\n\nlà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_ee241023.gif\"/>\n.</p><p>\nTổng\nsố hạt trong cation là 37: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_b7a8a2a6.gif\"/>\n\n(1).</p><p>\nTỉ\nlệ số hạt electron và neutron trong cation là 5/7: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_4f0a62fd.gif\"/>\n\n(2).</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_7f860e05.gif\"/>\n(Nguyên\ntố aluminum, Al).</p>",
+        "answer": "14",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      },
+      {
+        "id": "de1-p3-q6",
+        "part": 3,
+        "num": 6,
+        "html": "<p>\nCâu\n6: Đồng\nvị phóng xạ colbat (Co-60) phát ra tia γ có khả năng đâm\nxuyên mạnh, dùng điều trị các khối u ở sâu trong cơ\nthể. Cobalt có ba đồng vị: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_be59acdf.gif\"/>\n\n(chiếm 98%), \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_bcf68de.gif\"/>\n\nvà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_5704f3a.gif\"/>\n;\nnguyên tử khối trung bình là 58,982. Xác định hàm lượng\n% của đồng vị phóng xạ Co-60. (Kết quả làm tròn đến\nhàng phần mười).</p>",
+        "solution": "<p><span>Đáp\nán: 0,1</span></p><p>\nHướng\ndẫn giải</p><p>\nNguyên\ntố cobalt có 3 đồng vị. Gọi phần trăm số lượng\nnguyên tử của đồng vị \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_1ff2f81c.gif\"/>\n\nlà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_31b3141e.gif\"/>\n\nvà đồng vị phóng xạ \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_e2e28390.gif\"/>\n\nlà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_a1a18ce4.gif\"/>\n.</p><p>\nTổng\nphần trăm các đồng vị phải bằng 100%: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_d138d68c.gif\"/>\n\n(1).</p><p>\nÁp\ndụng công thức tính nguyên tử khối trung bình: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_677608b1.gif\"/>\n\n(2).</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_c32e8447.gif\"/>\n.</p><p>\nVậy\nhàm lượng phần trăm của đồng vị phóng xạ \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_e2e28390.gif\"/>\n\n(b%) là 0,1%.</p><p>\n–––––Hết–––––</p><p>\n<br/>\n</p><p>\n<br/>\n</p><p>\n<br/>\n</p><p>\n<br/>\n</p><p>\n<br/>\n</p><p>\n<br/>\n</p><p>\n<br/>\n</p><p>\n<br/>\n</p><p><br/>\n</p><div><p>\n<span>11</span><img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de1_H10_CHUONG 1_DE 1(2)_html_a29a29af.gif\"/>\n</p>\n<p><br/>\n</p>\n</div>",
+        "answer": "0,1",
+        "source": "H10_CHUONG 1_DE 1(2).docx"
+      }
+    ]
+  },
+  {
+    "id": "de2",
+    "title": "Đề ôn tập chương 1 – Đề số 2",
+    "minutes": 50,
+    "questions": [
+      {
+        "id": "de2-p1-q1",
+        "part": 1,
+        "num": 1,
+        "html": "<p>Câu\n1. Nguyên\ntố hóa học là những nguyên tử có cùng</p><p>\nA.\nsố\nkhối.\t\tB.\nsố\nneutron.</p><p>\nC.\nsố\nproton.\t\tD.\nsố\nneutron và số proton.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tC.\n\n</p><p>\nNguyên\ntố hóa học được định nghĩa là tập hợp những\nnguyên tử có cùng điện tích hạt nhân, tức là có cùng\nsố lượng hạt proton trong hạt nhân.</p>",
+        "answer": "C",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q2",
+        "part": 1,
+        "num": 2,
+        "html": "<p>Câu\n2. Kí\nhiệu phân lớp electron nào sau đây sai?</p><p>\nA.\n1s.\tB.\n3p. C.\n2d.\tD.\n4f.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tC.\n\n</p><p>\nPhân\nlớp d bắt đầu xuất hiện từ lớp electron thứ 3 (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_6a573b74.gif\"/>\n),\nđược kí hiệu là 3d. Hoàn toàn không tồn tại phân lớp\n2d trong mô hình cấu tạo nguyên tử.</p>",
+        "answer": "C",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q3",
+        "part": 1,
+        "num": 3,
+        "html": "<p>Câu\n3. Lớp\nvỏ nguyên tử của nguyên tử P (Z=15) có giá trị điện\ntích là</p><p>\nA.\n+\n2,403.10<sup>-19</sup>\ncoulomb.\t\tB.\n+\n2,6846.10<sup>-19</sup>\ncoulomb.</p><p>\nC.\n–\n2,403.10<sup>-19</sup>\ncoulomb. D.\n–\n2,403.10<sup>-18</sup>\ncoulomb.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tD.\n\n</p><p>\nNguyên\ntử phosphorus (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_bf525944.gif\"/>\n)\ncó số hiệu nguyên tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_842aad74.gif\"/>\n.\nSố hạt electron ở lớp vỏ là 15. Mỗi hạt electron mang\nđiện tích là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_fc9c82a0.gif\"/>\n\ncoulomb. Điện tích của lớp vỏ là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_be0018ed.gif\"/>\n\ncoulomb.</p>",
+        "answer": "D",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q4",
+        "part": 1,
+        "num": 4,
+        "html": "<p>Câu\n4. Cấu\nhình electron nào sau đây là của fluorine (Z = 9)</p><p>\nA.\n1s<sup>2</sup>2s<sup>2</sup>2p<sup>3</sup>.\tB.\n1s<sup>2</sup>2s<sup>2</sup>2p<sup>4</sup>.\tC.\n1s<sup>2</sup>2s<sup>3</sup>2p<sup>4</sup>. D.\n1s<sup>2</sup>2s<sup>2</sup>2p<sup>5</sup>.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tD.\n\n</p><p>\nNguyên\ntử fluorine (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_fea2c73c.gif\"/>\n)\ncó số hiệu nguyên tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_cb4a606c.gif\"/>\n.\nTheo nguyên lý vững bền, 9 electron được phân bố theo\nthứ tự: lớp 1s chứa tối đa 2 electron (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_ad5ab7a1.gif\"/>\n),\nlớp 2s chứa 2 electron (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_60af2f92.gif\"/>\n)\nvà 5 electron còn lại điền vào phân lớp 2p (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_d7ef6213.gif\"/>\n).\nCấu hình chuẩn là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_3281b6ce.gif\"/>\n.</p>",
+        "answer": "D",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q5",
+        "part": 1,
+        "num": 5,
+        "html": "<p><span>Câu\n5. </span><span>Trong\nthí nghiệm phát hiện ra chùm tia âm cực của thomson ( sơ\nđồ thí nghiệm như sau).</span></p><p>\nPhát\nbiểu nào sau đây không\nđúng?</p><table>\n\n\n<tr>\n<td><p>\nA.\nBản kim loại\n\t\t\t(A), (B) làm thay đổi đường đi của chùm tia.</p>\n<p>\nB.\n\t\t\tMàn huỳnh\n\t\t\tquang sẽ phát sáng tại điểm tiếp xúc giữa chùm tia\n\t\t\tvà màn huỳnh quang.</p>\n<p>\nC.\n\t\t\tChùm tia bị\n\t\t\tlệch về phía bản kim loại (A) vì do bản kim loại (A)\n\t\t\tđược tích điện tích âm.</p>\n<p>D.\n\t\t\tThí nghiệm\n\t\t\tđược thực hiện trong môi trường chân không.</p>\n</td>\n<td><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_e27f9cf8.png\"/>\n</p>\n</td>\n</tr>\n</table>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tC.\n\n</p><p>\nPhát\nbiểu C không đúng. Hạt electron tạo nên tia âm cực mang\nđiện tích âm, do đó khi đi qua điện trường giữa hai\nbản kim loại, chùm tia sẽ bị lệch về phía bản kim\nloại mang điện tích dương (cực đối lập để tạo lực\nhút tĩnh điện).</p>",
+        "answer": "C",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q6",
+        "part": 1,
+        "num": 6,
+        "html": "<p>Câu\n6. Orbital\nnguyên tử là</p><p>\nA.\nđám\nmây chứa electron có dạng hình cầu.</p><p>\nB.\nđám\nmây chứa electron có dạng hình số 8 nổi.</p><p>\nC.\nkhu\nvực không gian xung quanh hạt nhân mà tại đó xác suất\ncó mặt electron lớn nhất.</p><p>\nD.\nquỹ\nđạo chuyển động của electron quay quanh hạt nhân có\nkích thước năng lượng xác định.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tC.\n\n</p><p>\nTheo\nmô hình nguyên tử hiện đại, orbital nguyên tử (kí hiệu\nlà AO) là khu vực không gian xung quanh hạt nhân mà tại đó\nxác suất tìm thấy (có mặt) electron là lớn nhất (khoảng\n90%).</p>",
+        "answer": "C",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q7",
+        "part": 1,
+        "num": 7,
+        "html": "<p>\nCâu\n7. Sự\nphân bố electron trong một orbital: “mỗi orbital chỉ chứa\ntối đa 2 electron và có chiều tự quay ngược nhau” là\nnguyên lí hay quy tắc nào sau đày?</p><p>\nA.\nQuy\ntắc Hund. B.\nNguyên\nlí Pauli. </p><p>\nC.\nQuy\ntắc Pauli.\t\tD.\nNguyên\nlí vững bền.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nSự\nphân bố tối đa 2 electron trên cùng một orbital và hai\nelectron này bắt buộc phải có chiều tự quay ngược nhau\nlà nội dung định đề của Nguyên lý Pauli.</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q8",
+        "part": 1,
+        "num": 8,
+        "html": "<p>Câu\n8. Hình\nvẽ nào sau đây mô tả đúng các đường đi của các hạt\nelectron, neutron hoặc proton dưới tác dụng của điện\ntrường trong chân không?</p><center>\n<table>\n\n\n\n<tr>\n<td><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_b213810.png\"/>\n</p>\n<p>(1)</p>\n</td>\n<td><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_8f9cf031.png\"/>\n</p>\n<p>(2)</p>\n</td>\n<td><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_4012ff6f.png\"/>\n</p>\n<p>(3)</p>\n</td>\n</tr>\n</table>\n</center><p>\n<span>A.</span>\nHình 1 và 2.<span>\tB.</span>\nHình 1 và 3.<span>\tC.</span>\nHình 2 và 3.<span>\tD</span><span>.</span><span>\n</span>Hình\n1, 2 và 3.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng: A.\n\n</p><p>\nHình\n(1) biểu diễn chùm hạt lệch về bản cực dương, phù\nhợp với hạt electron mang điện tích âm. Hình (2) biểu\ndiễn chùm hạt đi thẳng, không bị lệch hướng, phù hợp\nvới hạt neutron không mang điện. Hình (3) biểu diễn chùm\nhạt mang điện dương (proton) nhưng lại lệch về cực\ndương là sai quy luật tương tác tĩnh điện (proton phải\nlệch về cực âm). Vậy Hình 1 và 2 đúng.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q9",
+        "part": 1,
+        "num": 9,
+        "html": "<p>Câu\n9. Cho\ncác cấu hình electron nguyên tử của các nguyên tố sau:</p><p>\n(X).\n1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>;\n(Y): 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>4s<sup>1</sup>;\n(R). 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>5</sup>;\n(T).1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>.</p><p>\nNhóm\ngồm các nguyên tố kim loại là</p><p>\nA.\nX,\nY, T.\tB.\nX,\nY, R.\tC.\nX,\nR. D.\nX,\nY.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tD.\n\n</p><p>\n<br/>\n</p><p>\n(X)\ncó cấu hình lớp ngoài cùng là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_67723c00.gif\"/>\n\n(2 electron hóa trị) \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_af310e5d.gif\"/>\n\nKim loại (Magnesium).</p><p>\n(Y)\ncó cấu hình lớp ngoài cùng là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_c434270d.gif\"/>\n\n(1 electron hóa trị) \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_af310e5d.gif\"/>\n\nKim loại (Potassium).</p><p>\n(R)\ncó cấu hình lớp ngoài cùng là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_35325f0a.gif\"/>\n\n(7 electron hóa trị) \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_fc312a9f.gif\"/>\n\nPhi kim (Chlorine).</p><p>\n(T)\ncó cấu hình lớp ngoài cùng là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_9645392f.gif\"/>\n\n(8 electron hóa trị bão hòa) \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_fc312a9f.gif\"/>\n\nKhí hiếm (Neon).</p><p>\nVậy\nnhóm nguyên tố kim loại là X và Y.</p>",
+        "answer": "D",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q10",
+        "part": 1,
+        "num": 10,
+        "html": "<p>\nCâu\n10. Cấu\nhình electron của nguyên tử nguyên tố X có dạng\n1s<sup>2</sup>2s<sup>2</sup>2p<sup>5</sup>.\nPhát biểu nào sau đây sai?</p><p>\nA.\nNguyên\ntử của nguyên tố X có 3 phân lớp electron.</p><p>\nB.\nNguyên\ntử của nguyên tố X có 2 electron độc thân.</p><p>\nC.\nX\nlà một phi kim.</p><p>\nD.\nX\nở ô số 9 trong bảng tuần hoàn.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nCấu\nhình electron \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_2bd46715.gif\"/>\n\nthuộc về nguyên tố fluorine (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_7a209e75.gif\"/>\n).\nPhân lớp 2p có 3 orbital, khi điền 5 electron theo quy tắc\nHund, sẽ có 2 orbital chứa cặp electron ghép đôi và chỉ\ncó 1 orbital chứa 1 electron độc thân. Phát biểu B sai.</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q11",
+        "part": 1,
+        "num": 11,
+        "html": "<p>Câu\n11. Krypton\nlà một trong những khí hiếm được ứng dụng trong chiếu\nsáng và nhiếp ảnh. Ánh sáng của Krypton có nhiều dải\nphổ, do đó nó được sử dụng nhiều làm tia laser có\nmức năng lượng cao. Quan sát biểu thị phổ khối của\nKrypton</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_758f2b5e.png\"/>\n</p><p>\n<span>Krypton\ncó bao nhiêu đồng vị bền?</span></p><p>\n<span>A.\n</span><span>5.</span><span> </span><span>B</span><span>.\n</span><span>6.</span><span>\tC.\n</span><span>7.</span><span>\tD.\n</span><span>8.</span></p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nĐọc\nbiểu đồ phổ khối lượng của nguyên tố krypton, ta\nthấy có tổng cộng 6 vạch tín hiệu (peak) tương ứng\nvới các tỉ số \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_44d7fcac.gif\"/>\n\nlà 78, 80, 82, 83, 84, 86. Mỗi một peak đại diện cho một\nđồng vị bền, do đó krypton có 6 đồng vị bền.</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q12",
+        "part": 1,
+        "num": 12,
+        "html": "<p>\nCâu\n12. <span>Nguyên\ntử của nguyên tố X có electron cuối cùng ở phân lớp\n4p</span><sup><span>x</span></sup><span>\nvà nguyên tố Y có electron cuối cùng ở phân lớp 4s</span><sup><span>y</span></sup><span>.\nBiết x + y = 7 và nguyên tố X không phải là khí hiếm. Số\nhiệu nguyên tử của X là</span></p><p>\n<span>A.\n</span><span>33.</span><span> </span><span>B</span><span>.\n</span><span>35.</span><span>\tC.\n</span><span>34.</span><span>\tD.\n</span><span>36.</span></p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nPhân\nlớp 4s chứa tối đa 2 electron nên \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_e3ac7f65.gif\"/>\n\ncó thể bằng 1 hoặc 2. \n</p><p>\nTrường\nhợp \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_260a88c1.gif\"/>\n.\nCấu hình lớp ngoài cùng của X là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_933cef1c.gif\"/>\n.\nĐây là cấu hình bão hòa của khí hiếm krypton, không\nthỏa mãn điều kiện đề bài.</p><p>\nTrường\nhợp \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_b361a8d.gif\"/>\n.\nCấu hình lớp ngoài cùng của X là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_f69270d7.gif\"/>\n\n(tổng số electron là 35). Nguyên tố này là bromine (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_d54b4d7.gif\"/>\n),\nmột phi kim. Vậy số hiệu nguyên tử của X là 35.</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q13",
+        "part": 1,
+        "num": 13,
+        "html": "<p>Câu\n13. Kí\nhiệu nguyên tử nào sau đây được viết đúng?</p><p>\nA.\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_4aeb95da.gif\"/>\n.\tB.\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_ec470e70.gif\"/>\n.\tC.\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_ddd139f7.gif\"/>\n.\tD.\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_8deb31ff.gif\"/>\n.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng: A.\n\n</p><p>\nKí\nhiệu chuẩn của nguyên tử có dạng \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_e7efdcac.gif\"/>\n<i>\nvới số khối </i>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_b8d04590.gif\"/>\n<i>\nở trên và số hiệu nguyên tử </i>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_62ac7ac9.gif\"/>\n<i>\nở dưới. Đáp án A </i>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_8183d3c1.gif\"/>\n\nbiểu diễn đúng định dạng (đây là một đồng vị có\nthật của nitrogen).</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q14",
+        "part": 1,
+        "num": 14,
+        "html": "<p>Câu\n14. Bán\nkính nguyên tử và khối lượng mol nguyên tử iron lần\nlượt là 1,28 \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_ab0d10c4.gif\"/>\n\nvà 56\ng/mol. Biết rằng trong tinh thể, các tinh thể iron\nchiếm 74% thể tích còn lại là phần rỗng.\nKhối lượng riêng của iron có giá trị là</p><p>\nA.\n0,765g/cm<sup>3</sup>. B.\n7,84g/cm<sup>3</sup>.\tC.\n7,32g/cm<sup>3</sup>.\tD.\n7,96g/cm<sup>3</sup>.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nCách\n1: Tư duy từng bước\n\n</p><p>\nBán\nkính nguyên tử iron: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_8647cc5.gif\"/>\n\ncm.</p><p>\nThể\ntích thực của 1 mol nguyên tử iron (dạng hình cầu): \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_83b103dd.gif\"/>\n\ncm³.</p><p>\nDo\ntinh thể chỉ đặc khít 74%, thể tích thực tế của 1\nmol tinh thể iron là: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_37ec4c21.gif\"/>\n\ncm³.</p><p>\nKhối\nlượng riêng của tinh thể iron là: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_7833a9f3.gif\"/>\n\ng/cm³ (Giá trị làm tròn bám sát đáp án B là 7,84 g/cm³\ndo sự chênh lệch nhỏ trong việc lấy số Pi hoặc hằng\nsố Avogadro).</p><p>\nCách\n2: Thiết lập biểu thức toán học (Bấm máy tính)\n\n</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_d314f5a5.gif\"/>\ng/cm³.</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q15",
+        "part": 1,
+        "num": 15,
+        "html": "<p>Câu\n15. Phát\nbiểu nào sau đây đúng?</p><p>\nA.\nSố\nphân lớp electron có trong lớp N là 4.</p><p>\nB.\nSố\nphân lớp electron có trong lớp M là 4.</p><p>\nC.\nSố\norbital có trong lớp N là 9.</p><p>\nD.\nSố\norbital có trong lớp M là 8.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng: A.\n\n</p><p>\nLớp\nN là lớp thứ tư (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_b50ef0d6.gif\"/>\n).\nSố lượng phân lớp trong lớp thứ \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_c7a6567b.gif\"/>\n\nchính bằng \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_94a672b9.gif\"/>\n.\nDo đó lớp N có 4 phân lớp (gồm 4s, 4p, 4d, 4f). Số lượng\norbital của lớp N là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_560df4fa.gif\"/>\n.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q16",
+        "part": 1,
+        "num": 16,
+        "html": "<p>Câu\n16. Trong\ntự nhiên, bromine có hai đồng vị bền là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_1f85a885.gif\"/>\nchiếm\n50,69% số nguyên tử và \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_8ace289f.gif\"/>\nchiếm\n49,31% số nguyên tử. Nguyên tử khối trung bình của\nbromine là</p><p>\nA.\n80,00.\tB.\n80,112.\tC.\n80,986. D.\n79,986.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tD.\n\n</p><p>\nCách\n1: Tư duy từng bước\n\n</p><p>\nBromine\ncó hai đồng vị là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_7f19b0be.gif\"/>\n\n(50,69%) và \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_868a77e2.gif\"/>\n\n(49,31%).</p><p>\nÁp\ndụng công thức nguyên tử khối trung bình: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_a2f3dcd1.gif\"/>\n.</p><p>\nLàm\ntròn số liệu, ta có kết quả 79,986.</p><p>\nCách\n2: Bấm máy tính\n\n</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_52c5171d.gif\"/>\n.</p>",
+        "answer": "D",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q17",
+        "part": 1,
+        "num": 17,
+        "html": "<p>Câu\n17. Nguyên\ntử Fe có cấu hình \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_cb8dc430.gif\"/>\n.\nCho các phát biểu sau về Fe:</p><p>\n(1)\nNguyên tử của nguyên tố Fe có 8 electron ở lớp ngoài\ncùng.</p><p>\n(2)\nNguyên tử của nguyên tố Fe có 30 neutron ở trong hạt\nnhân.</p><p>\n(3)\nFe là một phi kim.</p><p>\n(4)\nFe là nguyên tố d.</p><p>\nTrong\ncác phát biểu trên, phát biểu nào là đúng</p><p>\nA.\n(1),\n(2), (3) và (4).\tB.\n(1),\n(2) và (4). C.\n(2)\nvà (4).\tD.\n(2),\n(3) và (4).</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tC.\n\n</p><p>\nNguyên\ntử iron có kí hiệu \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_47d20e20.gif\"/>\n.\nSố hạt proton là 26, số hạt neutron là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_1fb7d189.gif\"/>\n.\nCấu hình electron là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_b0ca98c3.gif\"/>\n.\n\n</p><p>\nCó\n8 electron lớp ngoài cùng \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_44ed9bdc.gif\"/>\n\nSai, lớp ngoài cùng (lớp 4) chỉ có 2 electron.</p><p>\nCó\n30 neutron \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_44ed9bdc.gif\"/>\n\nĐúng.</p><p>\nFe\nlà phi kim \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_44ed9bdc.gif\"/>\n\nSai, Fe là kim loại chuyển tiếp.</p><p>\nFe\nlà nguyên tố d \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_17edbf1e.gif\"/>\n\nĐúng, electron cuối cùng điền vào phân lớp 3d.</p><p>\nVậy\ncó (2) và (4) đúng.</p>",
+        "answer": "C",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p1-q18",
+        "part": 1,
+        "num": 18,
+        "html": "<p>Câu\n18. Sự\nphân bố electron vào AO nào sau đây là đúng theo nguyên lí\nPauli và quy tắc Hund?</p><p>\nA.\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_bd8ded57.png\"/>\n.\tB.\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_fe792ace.png\"/>\n.\tC.\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_46745ba3.png\"/>\n. D.\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_74cdd4a7.png\"/>\n</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tD.\n\n</p><p>\nPhương\nán D mô tả cấu hình electron của phân lớp 3p chứa 3\nelectron. Theo quy tắc Hund, 3 electron này được phân bố\nvào 3 orbital riêng biệt với chiều mũi tên cùng hướng\nlên (spin song song). Đây là sự phân bố chính xác nhất,\nđạt mức năng lượng ổn định.</p>",
+        "answer": "D",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p2-q1",
+        "part": 2,
+        "num": 1,
+        "html": "<p>\nCâu\n1: Kí\nhiệu nguyên tử nguyên tố chlorine:</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_5f912183.png\"/>\n</p><p>\na)\nNếu một nguyên tử có 17 electron thì nguyên tử đó cũng\ncó 17 proton.</p><p>\nb)\nChlorine là một nguyên tử phi kim.</p><p>\nc)\nCấu hình electron của nguyên tử chlorine là 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>5</sup></p><p>\nd)\nTrong nguyên tử chlorine tổng số hạt cấu tạo nên nguyên\ntử là 35.</p>",
+        "solution": "<p><strong>\nHướng\ndẫn giải</strong></p><p>\na)\nĐúng.\nNguyên tử luôn trung hòa về điện, do đó tổng số hạt\nmang điện tích âm (electron) bằng chính xác tổng số hạt\nmang điện tích dương (proton).</p><p>\nb)\nĐúng.\nChlorine thuộc nhóm halogen, nguyên tử có 7 electron ở lớp\nngoài cùng nên thể hiện tính chất phi kim rất mạnh.</p><p>\nc)\nĐúng.\nSố hạt proton \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_e11ad4c1.gif\"/>\n,\nnên có 17 electron. Điền theo mức năng lượng ta được\ncấu hình chuẩn: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_de3893c.gif\"/>\n.</p><p>\nd)\nSai.\nGiá trị 35 là số khối \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_ebd06152.gif\"/>\n\n(tổng số proton và neutron). Tổng số hạt cơ bản cấu\ntạo nên nguyên tử phải bao gồm cả electron, được tính\nbằng \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_2ca4ffe6.gif\"/>\n\nhạt.</p>",
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": false
+        },
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p2-q2",
+        "part": 2,
+        "num": 2,
+        "html": "<p>\nCâu\n2: Nguyên\ntố Y là một khoáng chất thiết yếu đối với sự phát\ntriển của xương và răng, trong cơ thể Y tham gia vào quá\ntrình co cơ, đông máu, điều hòa chức năng thận, thần\nkinh, tái tạo mô, tế bào và đảm bảo quá trình hoạt\nđộng của tim. Trong nguyên tử của nguyên tố Y có tổng\nsố các hạt là 46. Biết số hạt mang điện dương ít\nhơn số hạt không mang điện là 1. Biết điện tích của\n1 hạt electron bằng -1,6.10<sup>–19</sup>\n(C).</p><p>\n a.\nNguyên\ntử Y có điện tích hạt nhân của Y là +2,4.10<sup>-18</sup>\nC.</p><p>\n b.\nY\nlà nguyên tố phi kim, có số hiệu nguyên tử là 15, có 9\nelectron ở phân lớp p.</p><p>\n c.\nNguyên\ntử Y có 30 hạt mang điện và 1 electron độc thân.</p><p>\n d.\nY\nlà khoáng chất được biết đến dồi dào thứ hai sau\ncalcium, có vai trò quan trọng đối với sự phát triển\ncủa hệ xương, răng.</p>",
+        "solution": "<p>\n Hướng\ndẫn giải</p><p>\na)\nĐúng.\nTổng số hạt cơ bản là 46: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_2a2e7c0e.gif\"/>\n.\nHạt mang điện dương (proton) ít hơn hạt không mang điện\n(neutron) là 1: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_956b5085.gif\"/>\n.\nGiải hệ phương trình ta được \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_ba91551a.gif\"/>\n\nvà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_dacfec1d.gif\"/>\n.\nY là nguyên tố phosphorus (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_bf525944.gif\"/>\n).\nĐiện tích hạt nhân của Y là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_40229664.gif\"/>\n\ncoulomb.</p><p>\nb)\nĐúng.\nY có số hiệu nguyên tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_2e317049.gif\"/>\n.\nCấu hình electron là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_99b279b2.gif\"/>\n.\nTổng số hạt electron ở các phân lớp p là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_2509ea88.gif\"/>\n\nhạt. Y là phi kim.</p><p>\nc)\nSai.\nY có tổng số hạt mang điện là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_d4a6225e.gif\"/>\n\nhạt (đúng). Tuy nhiên, phân lớp 3p có 3 electron, theo quy\ntắc Hund chúng phân bố vào 3 orbital riêng biệt nên Y có\n3 electron độc thân, không phải 1.</p><p>\nd)\nĐúng.\nPhosphorus là khoáng chất thiết yếu trong cơ thể, tồn\ntại chủ yếu ở cấu trúc xương và răng dưới dạng\nhợp chất calcium phosphate.</p>",
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p2-q3",
+        "part": 2,
+        "num": 3,
+        "html": "<p>\nCâu\n3: Trong tự\nnhiên, chlorine có hai đồng vị bền: ³⁵Cl (75,77%) và\n³⁷Cl (24,23%). Nguyên tử khối trung bình của Cl là 35,5.</p><p>\na)\nĐồng vị là các nguyên tử có cùng số proton nhưng khác\nsố neutron.<br/>\nb)\nHai đồng vị của Cl có tính chất hóa học khác nhau.<br/>\nc)\nNguyên tử khối trung bình của Cl tính theo công thức có\nxét phần trăm số nguyên tử đồng vị.<br/>\nd)\nMột phân tử Cl₂ có thể có khối lượng 70, 72 hoặc\n74.</p>",
+        "solution": "<p>\n Hướng\ndẫn giải</p><p>\na)\nĐúng.\nĐây là định nghĩa khoa học chuẩn xác về khái niệm\nđồng vị.</p><p>\nb)\nSai.\nCác đồng vị của cùng một nguyên tố hóa học có cùng\ncấu hình electron lớp vỏ, do đó chúng có tính chất hóa\nhọc gần như giống hệt nhau.</p><p>\nc)\nĐúng.\nNguyên tử khối trung bình được tính toán bằng cách lấy\ntổng tích của số khối từng đồng vị nhân với phần\ntrăm số lượng nguyên tử tương ứng, sau đó chia cho\n100.</p><p>\nd)\nĐúng.\nPhân tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_267717b4.gif\"/>\n\nđược cấu tạo từ 2 nguyên tử chlorine. Có 3 cách ghép\ncặp đồng vị: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_5cfbe255.gif\"/>\n\n(khối lượng 70), \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_61ce6f00.gif\"/>\n\n(khối lượng 72), và \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_5af6467e.gif\"/>\n\n(khối lượng 74).</p>",
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": true
+        },
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p2-q4",
+        "part": 2,
+        "num": 4,
+        "html": "<p>\nCâu\n4: J.\nJ. Thomson, nhà vật lí người Anh, được trao Giải thưởng\nNobel Vật lí vào năm 1906 vì phát hiện ra một loại hạt\ncơ bản tạo nên nguyên tử. Thomson đã chế tạo ống tia\nâm cực gồm một ống thuỷ tinh được hút phần lớn\nkhông khí ra khỏi ống, một hiệu điện thế cao được\nđặt vào hai điện cực gắn ở hai đầu ống. Năm 1897,\nông phát hiện ra một dòng hạt đi ra từ điện cực tích\nđiện âm sang điện cực tích điện dương.</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_2e13d604.png\"/>\n</p><p>\nỐng\ntia âm cực</p><p>\na)\nCác hạt tạo nên tia âm cực khác nhau khi các vật liệu\nlàm cực âm khác nhau.</p><p>\nb)\nHạt tạo nên tia âm cực là hạt electron.\t</p><p>\nc)\nKhi\nđặt điện trường giữa ống tia âm cực, các hạt tạo\nnên tia âm cực chuyển động theo đường thẳng trong ống.</p><p>\nd)\nHạt\ntạo nên tia âm cực không mang điện tích.</p>",
+        "solution": "<p>\n Hướng\ndẫn giải</p><p>\na)\nSai.\nDù thay đổi vật liệu làm cực âm (cathode) hay thay đổi\nloại khí loãng bên trong ống, bản chất của tia âm cực\nvẫn không đổi. Chùm tia luôn được cấu tạo từ các\nhạt electron đồng nhất.</p><p>\nb)\nĐúng.\nThí nghiệm này là bằng chứng thực nghiệm đầu tiên\nkhẳng định tia âm cực là một dòng các hạt electron.</p><p>\nc)\nSai.\nDo hạt electron mang điện tích âm, khi bay qua một không\ngian có điện trường, chúng sẽ bị lực tĩnh điện kéo\nlệch về phía bản cực dương, quỹ đạo không còn là\nđường thẳng.</p><p>\nd)\nSai.\nHạt electron tạo nên tia âm cực mang điện tích âm cơ\nbản.</p>",
+        "answer": {
+          "a": false,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p3-q1",
+        "part": 3,
+        "num": 1,
+        "html": "<p>\nCâu\n1: A\ndùng để chế tạo đèn có độ sáng cao. Nguyên tử A có\nelectron ở phân lớp 3d chỉ bằng một nửa phân lớp 4s.\nTổng số electron của nguyên tử A là bao nhiêu?</p>",
+        "solution": "<p>\nĐáp\nán: 21</p><p>\n Hướng\ndẫn giải</p><p>\nNguyên\ntử A có sự phân bố electron ở phân lớp 4s. Phân lớp\n4s chứa tối đa 2 electron. Đề bài cho biết số lượng\nelectron ở phân lớp 3d chỉ bằng một nửa số lượng ở\nphân lớp 4s. Do đó, phân lớp 3d chứa \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_c8430776.gif\"/>\n\nelectron. Cấu hình electron hoàn chỉnh của nguyên tử A là\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_8ea615d2.gif\"/>\n\n(Scandium). Tổng số electron là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_6f153877.gif\"/>\n.</p>",
+        "answer": "21",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p3-q2",
+        "part": 3,
+        "num": 2,
+        "html": "<p>\nCâu\n2: Cho\ncác nguyên tố có số hiệu nguyên tử lần lượt là 1,\n2, 9, 11, 15. Trong số các nguyên tố trên có bao nhiêu\nnguyên tố phi kim?</p>",
+        "solution": "<p><span>Đáp\nán: 3. </span>\n</p><p>\n Hướng\ndẫn giải</p><p>\nLần\nlượt xác định vị trí và tính chất của các nguyên\ntố: \n</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_be075363.gif\"/>\n:\nHydrogen (H), là phi kim.</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_6a6d017a.gif\"/>\n:\nHelium (He), là khí hiếm.</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_cb4a606c.gif\"/>\n:\nFluorine (F), là phi kim mạnh.</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_7e870a66.gif\"/>\n:\nSodium (Na), là kim loại mạnh.</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_c395a0b8.gif\"/>\n:\nPhosphorus (P), là phi kim.</p>",
+        "answer": "3.",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p3-q3",
+        "part": 3,
+        "num": 3,
+        "html": "<p>\nCâu\n3: Nitrogen\ncó hai đồng vị bền là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_858f9ae8.gif\"/>\n\nvà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_27a1e7d8.gif\"/>\n.\nOxygen có ba đồng vị bền là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_830dab07.gif\"/>\n,\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_2185139b.gif\"/>\n,\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_6295f560.gif\"/>\n.\nSố hợp chất NO<sub>2</sub>\ntạo bởi các đồng vị trên.</p>",
+        "solution": "<p>\nĐáp\nán: 12</p><p>\n Hướng\ndẫn giải</p><p>\nCách\n1: Tư duy từng bước\n\n</p><p>\nPhân\ntử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_3b7912cd.gif\"/>\n\ncấu tạo từ 1 nguyên tử nitrogen và 2 nguyên tử oxygen.</p><p>\nNguyên\ntố nitrogen có 2 đồng vị, do đó có 2 cách chọn nguyên\ntử N.</p><p>\nĐối\nvới nhóm 2 nguyên tử oxygen (từ 3 đồng vị), ta xét 2\ntrường hợp: \n</p><p>\n2\nnguyên tử giống nhau: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_c6f182c7.gif\"/>\n\n(3 loại).</p><p>\n2\nnguyên tử khác nhau: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_b8a854d4.gif\"/>\n\n(3 loại).</p><p>\nTổng\nsố loại nhóm \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_a18915c3.gif\"/>\n\nlà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_69e42d6e.gif\"/>\n\nloại.</p><p>\nTổng\nsố phân tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_f001d0cd.gif\"/>\n\ntạo thành là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_20dfc70e.gif\"/>\n\nphân tử.</p><p>\nCách\n2: Bấm máy tính\n\n</p><p>\n\tSố\nhợp chất NO<sub>2</sub>\ntạo bởi các đồng vị trên là  = số cách chọn Nx số\ncách chọn O<sub>2</sub>\n= 2×6 = 12</p>",
+        "answer": "12",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p3-q4",
+        "part": 3,
+        "num": 4,
+        "html": "<p>\nCâu\n4: Một\nmẫu Magnesium được tìm thấy chứa 78,70% số nguyên tử\n<sup>24</sup>Mg\n(khối lượng 23,98 amu), 10,13% trong số <sup>25</sup>Mg\nnguyên tử (khối lượng 24,99 amu), và 11,17% trong số\nnguyên tử <sup>26</sup>Mg\n(khối lượng 25,98 amu). Tính nguyên tử khối trung bình\ncủa Magnesium. (Kết quả làm tròn đến hàng phần mười).</p>",
+        "solution": "<p>\nĐáp\nán: 24,3</p><p>\n Hướng\ndẫn giải</p><p>\nÁp\ndụng công thức tính nguyên tử khối trung bình dựa trên\nphần trăm số lượng nguyên tử.</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_405e9822.gif\"/>\n=\n24,3</p>",
+        "answer": "24,3",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p3-q5",
+        "part": 3,
+        "num": 5,
+        "html": "<p>\nCâu\n5: Nguyên\ntử N có 7 proton, nguyên tử H có 1 proton. Số lượng hạt\nelectron trong ion \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_47dc2ff6.gif\"/>\n\nlà bao nhiêu?</p>",
+        "solution": "<p>\nĐáp\nán: 10</p><p>\n Hướng\ndẫn giải</p><p>\nNguyên\ntử nitrogen (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_b0d92a61.gif\"/>\n)\ncó 7 hạt electron.</p><p>\nNguyên\ntử hydrogen (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_6f00f45f.gif\"/>\n)\ncó 1 hạt electron.</p><p>\nPhân\ntử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_fedad987.gif\"/>\n\n(nếu trung hòa) sẽ có tổng số hạt electron là: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_c6672d4a.gif\"/>\n\nhạt.</p><p>\nIon\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_51602d5f.gif\"/>\n\nmang điện tích \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_4af69871.gif\"/>\n,\nchứng tỏ phân tử đã nhường đi 1 electron.</p><p>\nSố\nhạt electron trong ion \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_bbc5cdcd.gif\"/>\n\nlà: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_bb9eccd7.gif\"/>\n.</p>",
+        "answer": "10",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      },
+      {
+        "id": "de2-p3-q6",
+        "part": 3,
+        "num": 6,
+        "html": "<p>\nCâu\n6: Trong\ntự nhiên nguyên tố copper có 2 đồng vị là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_d183aa93.gif\"/>\nvà\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_8b694657.gif\"/>\n,\ntrong đó đồng vị \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_8b694657.gif\"/>\nchiếm\n27% về số nguyên tử. Xác định phần trăm khối lượng\ncủa \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_a699ec85.gif\"/>\ntrong\nphân tử Cu<sub>2</sub>O\nbiết rằng nguyên tử khối của O bằng 16. (Kết\nquả làm tròn đến hàng phần mười).</p>",
+        "solution": "<p>\nĐáp\nán: 64,3</p><p>\n Hướng\ndẫn giải</p><p>\nNguyên\ntử khối trung bình của đồng là: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_7fccf736.gif\"/>\n</p><p>\nPhân\ntử khối của Cu<sub>2</sub>O\nlà: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_f570f056.gif\"/>\n</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_fa6281f6.gif\"/>\nPhần\ntrăm khối lượng của \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_a699ec85.gif\"/>\ntrong\nphân tử Cu<sub>2</sub>O\nlà:</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_a4448409.gif\"/>\n</p><p>\n-----Hết-----</p><div><p>\n<span>11</span><img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de2_H10_CHUONG 1_DE 2(2)_html_a29a29af.gif\"/>\n</p>\n<p><br/>\n</p>\n</div>",
+        "answer": "64,3",
+        "source": "H10_CHUONG 1_DE 2(2).docx"
+      }
+    ]
+  },
+  {
+    "id": "de3",
+    "title": "Đề ôn tập chương 1 – Đề số 3",
+    "minutes": 50,
+    "questions": [
+      {
+        "id": "de3-p1-q1",
+        "part": 1,
+        "num": 1,
+        "html": "<ol>\n<li><p>\nCho\n\tcác chất: Ca, CO<sub>2</sub>,\n\tCH<sub>3</sub>Cl,\n\tNaCl, O<sub>3</sub>.\n\tSố hợp chất là</p></li>\n</ol><p>\nA.\n<span>3.</span>\tB.\n<span>4.</span>\tC.\n<span>1.</span>\tD.\n<span>2.</span></p>",
+        "solution": "<p>\n<span>Lời\ngiải</span></p><p>\nĐáp\nán đúng: A.\n\n</p><p>\nHợp\nchất là những chất được tạo nên từ hai nguyên tố\nhóa học trở lên. Trong dãy chất đã cho, các hợp chất\nbao gồm: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_7fed6461.gif\"/>\n\n(tổng cộng 3 hợp chất). Chất \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_2897644.gif\"/>\n\nvà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_dee1d32f.gif\"/>\n\nlà đơn chất vì chỉ được tạo nên từ một nguyên tố.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q2",
+        "part": 1,
+        "num": 2,
+        "html": "<ol>\n<li><p>\n<span>Trong\n\tcác hiện tượng sau đây hiện tượng nào là hiện tượng\n\tvật lí?</span></p></li>\n</ol><p>\nA.\n<span>Lưu\nhuỳnh cháy trong không khí, tạo ra chất khí mùi hắc.</span></p><p>\nB.\n<span>Đốt\ncháy khí methane, thu được khí carbonic và hơi nước.</span></p><p>\nC.\n<span>Hòa\ntan đường vào nước, thu được dung dịch nước đường.</span></p><p>\nD.\n<span>Nung\nđá vôi, thu được vôi sống và khí carbonic.</span></p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tC.\n\n</p><p>\nQuá\ntrình hòa tan đường vào nước chỉ làm thay đổi trạng\nthái tồn tại của đường (từ thể rắn sang dung dịch)\nmà không sinh ra chất mới, do đó đây là hiện tượng\nvật lí. Các hiện tượng cháy hoặc nung đá vôi đều\nsinh ra chất mới nên là hiện tượng hóa học.</p>",
+        "answer": "C",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q3",
+        "part": 1,
+        "num": 3,
+        "html": "<ol>\n<li><p>\nHình\n\tvẽ sau đây mô tả thí nghiệm của J.J.Thomson khi phóng\n\tđiện qua không khí loãng đã phát hiện ra chùm tia phát\n\tra từ cực âm và bị hút lệch về phía cực dương của\n\tđiện trường.</p></li>\n</ol><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_c2e20f3e.gif\"/>\n</p><p>\nĐây\nlà thí nghiệm đã phát hiện ra hạt nào của nguyên tử?</p><p>\nA.\nHạt electron.\tB.\nHạt proton.\tC.\nHạt neutron.\tD.\nHạt nhân.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng: A.\n\n</p><p>\nThí\nnghiệm phóng điện qua ống thủy tinh chứa không khí\nloãng của J.J. Thomson đã tạo ra chùm tia âm cực. Vì chùm\ntia này bị hút lệch về phía cực dương của điện\ntrường, ông kết luận nó được cấu tạo từ các hạt\nmang điện tích âm, sau này được đặt tên là hạt\nelectron.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q4",
+        "part": 1,
+        "num": 4,
+        "html": "<ol>\n<li><p>\nTrong\n\tnguyên tử, hạt mang điện tích dương là</p></li>\n</ol><p>\nA.\nproton.\tB.\nneutron.\tC.\nelectron.\tD.\nion dương.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng: A.\n\n</p><p>\nTrong\ncấu tạo nguyên tử, chỉ có hạt proton (nằm ở hạt\nnhân) là mang điện tích dương. Hạt electron mang điện\ntích âm, còn hạt neutron không mang điện.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q5",
+        "part": 1,
+        "num": 5,
+        "html": "<ol>\n<li><p>\nĐặc\n\tđiểm của electron là</p></li>\n</ol><p>\nA.\nmang điện tích dương và có khối lượng khoảng 0,00055\namu.</p><p>\nB.\nmang điện tích âm và có khối lượng khoảng 1 amu.</p><p>\nC.\nkhông mang điện và có khối lượng khoảng 1 amu.</p><p>\nD.\nmang điện tích âm và có khối lượng khoảng 0,00055 amu.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tD.\n\n</p><p>\nHạt\nelectron mang điện tích âm (điện tích cơ bản \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_d2a81061.gif\"/>\n)\nvà có khối lượng vô cùng nhỏ bé, chỉ khoảng 0,00055\namu (xấp xỉ 1/1836 khối lượng của hạt proton).</p>",
+        "answer": "D",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q6",
+        "part": 1,
+        "num": 6,
+        "html": "<ol>\n<li><p>\nKhối\n\tlượng nguyên tử hầu như tập trung ở</p></li>\n</ol><p>\nA.\nhạt nhân.\tB.\nhạt proton.\tC.\nhạt neutron.\tD.\nvỏ nguyên tử.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng: A.\n\n</p><p>\nKhối\nlượng của nguyên tử hầu như tập trung toàn bộ ở hạt\nnhân (nơi chứa các hạt proton và neutron có khối lượng\nxấp xỉ 1 amu). Khối lượng của lớp vỏ electron là quá\nnhỏ nên thường được bỏ qua.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q7",
+        "part": 1,
+        "num": 7,
+        "html": "<ol>\n<li><p>\nMọi\n\tnguyên tử đều trung hoà về điện do trong nguyên tử có</p></li>\n</ol><p>\nA.\nsố neutron bằng số electron.\tB.\nhạt neutron không mang điện.</p><p>\nC.\nsố proton bằng số neutron. D.\nsố proton bằng số electron.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tD.\n\n</p><p>\nNguyên\ntử luôn trung hòa về điện tích vì tổng số hạt mang\nđiện dương (proton trong hạt nhân) luôn bằng chính xác\ntổng số hạt mang điện âm (electron ở lớp vỏ).</p>",
+        "answer": "D",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q8",
+        "part": 1,
+        "num": 8,
+        "html": "<ol>\n<li><p>\n<span>Nguyên\n\ttố hóa học là tập hợp các nguyên tử có cùng</span></p></li>\n</ol><p>\n<span>A.</span><span>\n</span><span>số\nkhối.</span><span> </span><span>B</span><span>.</span><span>\nđiện tích hạt nhân.</span><span>\tC.</span><span>\nsố neutron.</span><span>\tD.</span><span>\nnguyên tử khối.</span></p>",
+        "solution": "<p>\n<span>Lời\ngiải</span></p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nNguyên\ntố hóa học được định nghĩa là tập hợp các nguyên\ntử có cùng số đơn vị điện tích hạt nhân (cùng số\nlượng hạt proton).</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q9",
+        "part": 1,
+        "num": 9,
+        "html": "<ol>\n<li><p>\n<span>Các\n\tđồng vị của nguyên tố hóa học được phân biệt bởi\n\tyếu tố nào dưới đây?</span></p></li>\n</ol><p>\n<span>A</span><span>.</span><span>\n</span><span>Số\nneutron.</span><span>\tB.</span><span>\nSố electron hoá trị.</span><span> </span><span>C.</span><span>\nSố proton.</span><span>\tD.</span><span>\nSố lớp electron.</span></p>",
+        "solution": "<p>\n<span>Lời\ngiải</span></p><p>\nĐáp\nán đúng: A.\n\n</p><p>\nCác\nđồng vị của cùng một nguyên tố hóa học giống nhau\nvề số hạt proton nhưng khác nhau về số hạt neutron\ntrong hạt nhân, dẫn đến khối lượng của chúng khác\nnhau.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q10",
+        "part": 1,
+        "num": 10,
+        "html": "<ol>\n<li><p>\nDựa\n\tvào số hiệu nguyên tử có thể biết được thông tin\n\tnào sau đây?</p></li>\n</ol><p>\nA.\nSố proton.\tB.\nSố neutron.\tC.\nSố khối.\tD.\nNguyên tử khối.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng: A.\n\n</p><p>\nSố\nhiệu nguyên tử (kí hiệu là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_62ac7ac9.gif\"/>\n)\nbằng đúng số hạt proton trong hạt nhân nguyên tử, đồng\nthời cũng bằng số hạt electron ở lớp vỏ nguyên tử.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q11",
+        "part": 1,
+        "num": 11,
+        "html": "<ol>\n<li><p>\nBromine\n\tlà một nguyên tố thuộc nhóm halogen, được biết đến\n\ttừ những ứng dụng hữu ích của nó như làm phẩm\n\tnhuộm, chế tạo phim ảnh, chất chống cháy,.. Một\n\tnguyên tử bromine có kí hiệu \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_c646a958.gif\"/>\n.\n\tThông tin nào không\n\tđúng về nguyên tử bromine trên?</p></li>\n</ol><p>\nA.\nSố đơn vị điện tích hạt nhân là 35. B.\nSố neutron là 35.</p><p>\nC.\nSố khối là 81.\t\tD.\nSố electron là 35</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nDựa\nvào kí hiệu nguyên tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_351bd0ec.gif\"/>\n,\nta có số hiệu nguyên tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_c40fe096.gif\"/>\n\n(nên số đơn vị điện tích hạt nhân là 35 và số hạt\nelectron là 35) và số khối \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_88b92477.gif\"/>\n.\nSố lượng hạt neutron là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_5549ef18.gif\"/>\n\nhạt. Do đó, phát biểu B (số neutron là 35) là sai.</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q12",
+        "part": 1,
+        "num": 12,
+        "html": "<ol>\n<li><p>\nKhi\n\tbiểu diễn cấu hình electron nguyên tử dưới dạng ô\n\tlượng tử (các ô vuông), theo nguyên lí Pauli mỗi ô\n\tlượng tử chứa tối đa bao nhiêu electron?</p></li>\n</ol><p>\nA.\n2.\tB.\n3.\tC.\n6.\tD.\n1.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng: A.\n\n</p><p>\nTheo\nnguyên lí Pauli, trên mỗi một ô lượng tử (hay một\norbital nguyên tử) chỉ có thể chứa tối đa 2 hạt\nelectron và hai hạt electron này phải có chiều tự quay\n(spin) ngược nhau.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q13",
+        "part": 1,
+        "num": 13,
+        "html": "<ol>\n<li><p>\nCác\n\tlớp electron được đánh số từ trong (gần hạt nhân)\n\tra ngoài bằng các con số tự nhiên khác không: n = 1, 2,\n\t3,.. với tên gọi là các chữ cái in hoa tương ứng. Lớp\n\tcó n = 2 tương ứng với tên lớp là</p></li>\n</ol><p>\nA.\nK. B.\nL.\tC.\nM.\tD.\nN.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nCác\nlớp electron được kí hiệu bằng chữ cái in hoa theo thứ\ntự \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_ed54d441.gif\"/>\n\ntương ứng với K, L, M, N. Do đó, lớp có \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_25b015ad.gif\"/>\n\nđược gọi là lớp L.</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q14",
+        "part": 1,
+        "num": 14,
+        "html": "<ol>\n<li><p>\n<span>Trong\n\tcác AO sau, AO nào là AOs ?</span></p></li>\n</ol><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_81666684.gif\"/>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_47523a59.gif\"/>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_f52201a9.gif\"/>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_554c7c6.gif\"/>\n</p><p>\n<span>\t(1)\n(2) (3) (4)</span></p><p>\nA.<span>\n1.</span>\tB.\n<span>2.</span>\tC.\n<span>4.</span>\tD.\n<span>3.</span></p>",
+        "solution": "<p>\n<span>Lời\ngiải</span></p><p>\nĐáp\nán đúng: A.\n\n</p><p>\nOrbital\ns (AOs) có hình dạng đối xứng hình cầu tâm là hạt\nnhân nguyên tử (ứng với hình 1). Các hình còn lại mang\nhình số 8 nổi, đặc trưng cho các orbital p.</p>",
+        "answer": "A",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q15",
+        "part": 1,
+        "num": 15,
+        "html": "<ol>\n<li><p>\nLớp\n\telectron ngoài cùng của nguyên tử có thể chứa tối đa\n\tbao nhiêu electron?</p></li>\n</ol><p>\nA.\n2. B.\n8.\tC.\n10.\tD.\n18.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nTheo\nquy luật cấu trúc nguyên tử, lớp vỏ electron ngoài cùng\ncủa mọi nguyên tử (trừ nguyên tử helium có 2 electron)\nchỉ có thể chứa tối đa 8 hạt electron (cấu hình bền\nvững của khí hiếm).</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q16",
+        "part": 1,
+        "num": 16,
+        "html": "<ol>\n<li><p>\nCấu\n\thình electron của một nguyên tử được biểu diễn dưới\n\tdạng các ô orbital như sau: \n</p></li>\n</ol><p><img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_f4b1f09.gif\"/>\n</p><p>\nSố\nelectron lớp ngoài cùng và tính chất đặc trưng của\nnguyên tố hoá học này là</p><p>\nA.\n3,\ntính kim loại. B.\n5,\ntính phi kim.</p><p>\nC.\n7,\ntính phi kim.\t\tD.\n4,\ntính kim loại.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tB.\n\n</p><p>\nQuan\nsát biểu diễn ô lượng tử, phân lớp s chứa 2 electron\nvà phân lớp p chứa 3 electron. Cấu hình lớp ngoài cùng\ncó dạng \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_7fee5283.gif\"/>\n.\nTổng số hạt electron ở lớp ngoài cùng là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_2d9a1ed8.gif\"/>\n\nhạt. Nguyên tử có 5 electron hóa trị thường thể hiện\ntính chất đặc trưng của một phi kim.</p>",
+        "answer": "B",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q17",
+        "part": 1,
+        "num": 17,
+        "html": "<ol>\n<li><p>\nBằng\n\tphương pháp phổ khối lượng người ta xác định được\n\ttrong tự nhiên, nguyên tố gallium <span>có\n\t2 đồng vị </span>bền\n\t<span>là\n\t</span><sup><span>69</span></sup><span>Ga\n\t(60,1%) và </span><sup><span>71</span></sup><span>Ga\n\t(39,9%)</span>\n\t(hình bên dưới)</p></li>\n</ol><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_a68982a5.gif\"/>\n</p><p>\nNguyên\ntử khối<span>\ntrung bình của Gallium là</span></p><p>\n<span>A.</span><span>\n</span><span>70</span>,80.<span>\tB.</span><span>\n71,20</span>.<span> </span><span>C</span><span>.</span><span>\n69,80.</span><span>\tD.</span><span>\n70,20</span>.</p>",
+        "solution": "<p>\nLời\ngiải</p><p>\nĐáp\nán đúng:\tC.\n\n</p><p>\nCách\n1: Tư duy từng bước\n\n</p><p>\nDựa\nvào phổ khối lượng, nguyên tố gallium (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_156c70bb.gif\"/>\n)\ncó 2 đồng vị là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_acb50ae6.gif\"/>\n\nchiếm 60,1% và \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_57f5c92f.gif\"/>\n\nchiếm 39,9%.</p><p>\nÁp\ndụng công thức tính nguyên tử khối trung bình: Lấy tổng\ncủa (số khối \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_f1ee6226.gif\"/>\n\nphần trăm) chia cho 100.</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_8ff0310e.gif\"/>\n.</p><p>\nLàm\ntròn số liệu, ta có kết quả 69,80.</p><p>\nCách\n2: Thiết lập biểu thức (Bấm máy tính)\n\n</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_4da457c1.gif\"/>\n.</p>",
+        "answer": "C",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p1-q18",
+        "part": 1,
+        "num": 18,
+        "html": "<ol>\n<li><p>\n<span>Magnesium\n\tđược sử dụng để làm cho hợp kim bền nhẹ, đặc\n\tbiệt là cho ngành công nghiệp hàng không vũ trụ, cũng\n\tnhư sử dụng trong pháo hoa bởi vì nó đốt cháy với\n\tmột ngọn lửa trắng rực rỡ. Nguyên tử magnesium có số\n\tđơn vị điện tích hạt nhân bằng 12. Electron lớp ngoài\n\tcùng của nguyên tử magnesium thuộc lớp</span></p></li>\n</ol><p>\n<span>A.\nK.\tB.\nL. C.\nM. D.\nN.</span></p>",
+        "solution": "<p>\n<span>Lời\ngiải</span></p><p>\nĐáp\nán đúng:\tC.\n\n</p><p>\nNguyên\ntử magnesium (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_7af96755.gif\"/>\n)\ncó số hiệu nguyên tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_298f05f.gif\"/>\n.\nCấu hình electron được phân bố là: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_a65d454e.gif\"/>\n.\nElectron lớp ngoài cùng đang nằm ở lớp thứ 3 (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_7fddf293.gif\"/>\n).\nTên gọi tương ứng của lớp số 3 là lớp M.</p>",
+        "answer": "C",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p2-q1",
+        "part": 2,
+        "num": 1,
+        "html": "<p>Câu\n1. Cho\nsơ đồ nguyên tử của nguyên tố X như sau:</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_1c0a5c0c.png\"/>\n</p><p>\na)\nNguyên tử nguyên tố X có 5 electron ở lớp ngoài cùng. \n</p><p>\nb)\nSố hiệu nguyên tử của X là 15.</p><p>\nc)\nX\nlà nguyên tố khí hiếm.</p><p>\nd)\nNguyên\ntử của nguyên tố X có electron ở mức năng lượng cao\nnhất là 3d.</p>",
+        "solution": "<p>\nHướng\ndẫn giải:</p><p>\na)\nĐúng.\nDựa vào hình vẽ mô hình nguyên tử, đếm số lượng\nchấm đen (hạt electron) ở vòng tròn xa hạt nhân nhất,\nta thu được đúng 5 hạt electron.</p><p>\nb)\nĐúng.\nHạt nhân có điện tích là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_20912205.gif\"/>\n,\nchứng tỏ nguyên tử có 15 hạt proton. Vậy số hiệu\nnguyên tử của nguyên tố X là 15 (nguyên tố phosphorus).</p><p>\nc)\nSai.\nNguyên tử X có 5 electron ở lớp ngoài cùng, do đó X là\nnguyên tố phi kim, không phải nguyên tố khí hiếm (khí\nhiếm phải có 8 electron lớp ngoài cùng, trừ helium).</p><p>\nd)\nSai.\nVới \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_502661c9.gif\"/>\n,\ncấu hình electron là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_99b279b2.gif\"/>\n.\nElectron ở mức năng lượng cao nhất nằm ở phân lớp\n3p, không phải 3d.</p>",
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": false
+        },
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p2-q2",
+        "part": 2,
+        "num": 2,
+        "html": "<p>\nCâu\n2.\nHình\n2.3 và 2.4 dưới đây mô tả thí nghiệm của nhà vật lí\nngười New Zealand E.Rutherford khi khám phát hạt nhân nguyên\ntử.</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_e9723be6.gif\"/>\n</p><p>\na)\nỞ\nhình 2.4, hầu hết các hạt alpha xuyên qua lá vàng chứng\ntỏ nguyên tử có cấu trúc rỗng.</p><p>\nb)\nThí\nnghiệm trên đã phát hiện ra hạt proton và neutron.</p><p>\nc)\nVa\nchạm khiến cho một phần nhỏ các hạt alpha bật ngược\ntrở lại trước lá vàng là do tiếp cận gần, trực diện\nvới hạt nhân nguyên tử vàng nên bị đẩy mạnh trở\nlại.</p><p>\nd)\nMột\nsố ít các hạt alpha bị tán xạ với các góc\nlệch khác nhau chứng tỏ các hạt alpha này đã\ntương tác với các hạt nhân mang điện tích âm nằm\ntrong nguyên tử vàng.\n\n</p>",
+        "solution": "<p>\nHướng\ndẫn giải:</p><p>\na)\nĐúng.\nViệc hầu hết các hạt alpha xuyên thẳng qua lá vàng siêu\nmỏng chứng tỏ phần lớn thể tích của nguyên tử là\nkhoảng không gian rỗng.</p><p>\nb)\nSai.\nThí nghiệm này của Rutherford chỉ chứng minh được sự\ntồn tại của hạt nhân nguyên tử nguyên khối ở tâm.\nSự tồn tại của proton và neutron được khám phá trong\ncác thí nghiệm độc lập sau này.</p><p>\nc)\nĐúng.\nHạt alpha mang điện tích dương và có khối lượng lớn,\nkhi tiến lại gần trực diện với hạt nhân vàng (cũng\nmang điện tích dương rất lớn và siêu đặc), lực đẩy\ntĩnh điện khổng lồ đã làm chúng bật ngược trở lại.</p><p>\nd)\nSai.\nHạt alpha bị lệch hướng do tương tác đẩy với hạt\nnhân mang điện tích dương, hoàn toàn không phải do tương\ntác với hạt mang điện tích âm (electron có khối lượng\nquá nhỏ không đủ sức làm lệch quỹ đạo hạt alpha).</p>",
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": true,
+          "d": false
+        },
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p2-q3",
+        "part": 2,
+        "num": 3,
+        "html": "<p>\nCâu\n3. Silicon\n(Si) là nguyên tố được sử dụng để chế tạo vật\nliệu bán dẫn, có vai trò quan trọng trong sản xuất công\nnghiệp. Trong tự nhiên, nguyên tố này có ba đồng vị\nvới số khối lần lượt là 28, 29, 30. Biết nguyên tố\nsilicon có số hiệu nguyên tử là 14. \n</p><p>\na)<span>\n</span>Kí\nhiệu các đồng vị của silicon lần lượt là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_79f53410.gif\"/>\n</p><p>\nb)\nHạt nhân nguyên tử silicon\ncó 14 proton, vỏ nguyên tử có 14 neutron.</p><p>\nc)\nCác đồng vị của silicon\nđều\ncó\ntính chất vật lí và tính chất hóa học giống nhau.</p><p>\nd)\nĐiện tích hạt nhân của các đồng vị silicon lần lượt\nlà +14, +15 và +16.</p>",
+        "solution": "<p>\nHướng\ndẫn giải:</p><p>\na)\nĐúng.\nCú pháp kí hiệu nguyên tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_ce98c64f.gif\"/>\n<i>\nhoàn toàn chính xác với số khối </i>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_b8d04590.gif\"/>\n<i>\nở trên và số hiệu </i>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_f4b981de.gif\"/>\n<i>\nở dưới: </i>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_c0d367c3.gif\"/>\n,\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_7d49e51e.gif\"/>\n<i>,\n</i>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_1c2a0cf2.gif\"/>\n.</p><p>\nb)\nSai.\nLớp vỏ nguyên tử chỉ chứa các hạt electron, không bao\ngiờ chứa hạt neutron. Nguyên tử silicon có 14 hạt\nelectron ở lớp vỏ.</p><p>\nc)\nSai.\nCác đồng vị có cùng cấu hình electron nên tính chất\nhóa học rất giống nhau. Tuy nhiên, do khối lượng nguyên\ntử khác nhau nên tính chất vật lí (nhiệt độ sôi, khối\nlượng riêng) của chúng có sự sai khác.</p><p>\nd)\nSai.\nDo là đồng vị của cùng một nguyên tố silicon nên tất\ncả đều phải có chung một số hạt proton là 14. Do đó,\nđiện tích hạt nhân của cả 3 đồng vị đều là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_9c2d968c.gif\"/>\n.</p>",
+        "answer": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": false
+        },
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p2-q4",
+        "part": 2,
+        "num": 4,
+        "html": "<p>\nCâu\n4. Nguyên\ntố R đóng một vai trò quan trọng trong sinh học, tạo\nthành các phức chất với oxygen trong hemoglobin. Nguyên tử\nR có điện tích lớp vỏ nguyên tử là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_96ee43bf.gif\"/>\n\nvà có phổ khối lượng như Hình 1.5.</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_da72a068.gif\"/>\n</p><p>\nHình\n1.5.\nPhổ khối lượng của R</p><p>\na)\nLớp vỏ nguyên tử R có 26 electron.</p><p>\nb)\nNguyên tử R có bốn đồng vị bền.</p><p>\nc)\nR\nlà nguyên tố phi kim.</p><p>\nd)\nNguyên tử khối trung bình của R (làm tròn đến hàng phần\nchục) là 55,9.</p>",
+        "solution": "<p>\nHướng\ndẫn giải:</p><p>\na)\nĐúng.\nĐiện tích của lớp vỏ nguyên tử là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_e3c12b63.gif\"/>\n\nC.\nĐiện tích của 1 hạt electron là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_67f47f33.gif\"/>\nC.\nSố\nlượng hạt electron ở lớp vỏ là: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_eb12626e.gif\"/>\n\nhạt.</p><p>\nb)\nĐúng.\nQuan sát phổ khối lượng (Mass Spectrometry), nguyên tố R\nthể hiện 4 vạch tín hiệu (peak) tại các giá trị tỉ\nsố \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_121de321.gif\"/>\n\nlà 54, 56, 57 và 58. Điều này chứng tỏ R có 4 đồng vị\nbền.</p><p>\nc)\nSai.\nNguyên tố R có \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_fa05be79.gif\"/>\n\n(Iron, \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_73e6f9e8.gif\"/>\n).\nCấu hình electron là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_9e738ae9.gif\"/>\n.\nDo electron cuối cùng điền vào phân lớp d nên R là một\nnguyên tố kim loại chuyển tiếp, không phải phi kim.</p><p>\nd)\nĐúng.\nNguyên tử khối trung bình của R được tính bằng: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_6c3e3ebf.gif\"/>\n.\nLàm tròn đến hàng phần chục ta thu được 55,9.</p>",
+        "answer": {
+          "a": true,
+          "b": true,
+          "c": false,
+          "d": true
+        },
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p3-q1",
+        "part": 3,
+        "num": 1,
+        "html": "<p>\nCâu\n1. Số\nelectron thuộc phân lớp ngoài cùng trong cấu hình electron\nnguyên tử của Y (Z = 16) là bao nhiêu?</p>",
+        "solution": "<p>\nHướng\ndẫn giải:</p><p>\nĐáp\nán: 4</p><p>\nNguyên\ntử Y có số hiệu nguyên tử \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_54617ea5.gif\"/>\n.\nCấu hình electron đầy đủ là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_7e9aa167.gif\"/>\n.\nPhân lớp ngoài cùng của nguyên tử này là phân lớp 3p.\nDựa vào cấu hình, số lượng hạt electron nằm trên phân\nlớp 3p là 4 electron.</p>",
+        "answer": "4",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p3-q2",
+        "part": 3,
+        "num": 2,
+        "html": "<p>\nCâu\n2. Có\nbao nhiêu nội\ndung nào dưới đây thuộc đối tượng nghiên cứu của\nhoá học?</p><p>\na)\nSự vận chuyển của máu trong hệ tuần hoàn.</p><p>\nb)\nSự tự quay của Trái Đất quanh trục riêng.</p><p>\nc)\nSự chuyển hoá thức ăn trong hệ tiêu hoá.</p><p>\nd)\nSự phá hủy tầng ozone bởi freon–12. \n</p>",
+        "solution": "<p>\nHướng\ndẫn giải:</p><p>Đáp\nán: 2.\n\n</p><p> Hóa\nhọc là ngành khoa học nghiên cứu về thành phần, cấu\ntrúc, tính chất và sự biến đổi của các chất. \n</p><p>\n(a)\nVận chuyển máu: Đối tượng của Sinh lý học/Y học.</p><p>\n(b)\nTrái Đất tự quay: Đối tượng của Vật lí/Địa lí.</p><p>\n(c)\nSự chuyển hóa thức ăn (nhờ enzyme phân giải chất): Là\nquá trình biến đổi chất, thuộc đối tượng của Hóa\nsinh/Hóa học.</p><p>\n(d)\nSự phá hủy tầng ozone bởi freon-12 (chuỗi phản ứng hóa\nhọc gốc tự do): Thuộc đối tượng của Hóa học môi\ntrường.</p><p>\nVậy\ncó 2 nội dung là (c) và (d).</p>",
+        "answer": "2.",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p3-q3",
+        "part": 3,
+        "num": 3,
+        "html": "<p>\nCâu\n3.\nMagnesium (Mg) là một trong những nguyên tố vi lượng đóng\nvai trò quan trọng của cơ thể, giúp xương chắc khỏe,\ntim khỏe mạnh và lượng đường trong máu bình thường.\nTỉ lệ phần trăm số nguyên tử các đồng vị của\nmagnesium được xác định theo phổ khối lượng như hình\ndưới đây (biết rằng điện tích z của các ion đồng\nvị của magnesium đều bằng +2): \n</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_fd67db67.gif\"/>\n</p><p>\nSố\nlượng đồng vị bền của magnesium ?</p>",
+        "solution": "<p>\nHướng\ndẫn giải:</p><p>\nĐáp\nán: 3\n\n</p><p>\n Trục\nhoành của phổ khối lượng biểu diễn giá trị \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_4d2426ca.gif\"/>\n\n(tỉ số giữa khối lượng và điện tích). Đề bài cho\nbiết các ion đồng vị của magnesium đều có điện tích\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_c09e7420.gif\"/>\n.\nDo đó, khối lượng \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_18930da1.gif\"/>\n\ncủa các đồng vị sẽ bằng giá trị trên trục hoành\nnhân với 2. Ta có 3 vạch: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_9871cc6f.gif\"/>\n;\n\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_d777eefc.gif\"/>\n;\nvà \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_966e4975.gif\"/>\n.\nNhư vậy magnesium có 3 đồng vị bền (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_84dbcaeb.gif\"/>\n).</p>",
+        "answer": "3",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p3-q4",
+        "part": 3,
+        "num": 4,
+        "html": "<p>\nCâu\n4. Một\nnguyên tố mà nguyên tử có 4 lớp electron, có phân lớp\nd, lớp ngoài cùng đã bão hòa electron. Hãy tính tổng số\nelectron s.</p>",
+        "solution": "<p>\nHướng\ndẫn giải:</p><p>\nĐáp\nán: 8</p><p>\nNguyên\ntử có 4 lớp electron, có chứa phân lớp d, và lớp ngoài\ncùng đã bão hòa electron. Điều này có nghĩa là cấu hình\nelectron lớp ngoài cùng (lớp số 4) phải là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_ac6f0340.gif\"/>\n\n(đã bão hòa phân lớp s đối với nguyên tố d). Cấu\nhình electron dạng thu gọn là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_272c8e67.gif\"/>\n.\nTổng số electron trên tất cả các phân lớp s (gồm 1s,\n2s, 3s, 4s) là: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_d3a35f89.gif\"/>\n\nelectron.</p>",
+        "answer": "8",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p3-q5",
+        "part": 3,
+        "num": 5,
+        "html": "<p>\nCâu\n5. <span>Các\nđám mây gây hiện tượng sấm sét tạo nên bởi những\nhạt nước nhỏ li ti mang điện tích. Một phép đo thực\nnghiệm cho thấy, một giọt nước có đường kính 50 </span>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_cd07b6d1.gif\"/>\n<span>,\nmang một lượng điện tích âm là -3,33 x 10</span><sup><span>-17</span></sup><span> C.\nHãy cho biết điện tích âm của giọt nước trên tương\nđương với điện tích của bao nhiêu electron?</span></p>",
+        "solution": "<p>\nHướng\ndẫn giải:</p><p>\nĐáp\nán: 208</p><p>\nCách\n1: Tư duy từng bước\n\n</p><p>\nTổng\nlượng điện tích âm của giọt nước là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_beac6b28.gif\"/>\nC.</p><p>\nĐiện\ntích cơ bản của 1 hạt electron là \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_1ad38361.gif\"/>\nC.</p><p>\nSố\nlượng hạt electron tương đương là: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_82f506d3.gif\"/>\n.</p><p>\nThực\nhiện phép tính ta thu được \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_e4925750.gif\"/>\n\nhạt.</p><p>\nVì\nsố lượng electron phải là số nguyên, ta làm tròn thành\n208.</p><p>\nCách\n2: Bấm máy tính\n\n</p><p>\n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_722297d8.gif\"/>\n.</p>",
+        "answer": "208",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      },
+      {
+        "id": "de3-p3-q6",
+        "part": 3,
+        "num": 6,
+        "html": "<p>\nCâu\n6. Calcium\nlà một khoáng chất có vai trò rất quan trọng trong cơ\nthể người. Trong cơ thể, calcium chiếm 1,5 – 2% trọng\nlượng, 99% lượng calcium tồn tại trong xương, răng, móng\nvà 1% trong máu. Calcium kết hợp với phosphorus là thành\nphần cấu tạo cơ bản của xương và răng, làm cho xương\nvà răng chắc khỏe. Khối lượng riêng của calcium kim\nloại là 1,55 g/cm<sup>3</sup>.\nGiả thiết rằng, trong tinh thể calcium, các nguyên tử là\nnhững hình cầu chiếm 74% thể tích tinh thể, phần còn\nlại là khe rỗng. Xác định bán kính (<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_35fac4ff.gif\"/>\n)\nnguyên tử calcium. Cho nguyên tử khối của calcium là 40.</p>",
+        "solution": "<p>\nHướng\ndẫn giải:</p><p>\nĐáp\nán: 1,96</p><p>\nThể\ntích của 1 mol tinh thể calcium nguyên khối là: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_74a82d47.gif\"/>\n\ncm³.</p><p>\nDo\ncác nguyên tử hình cầu chỉ chiếm 74% thể tích tinh thể,\nthể tích thực tế của 1 mol nguyên tử calcium là: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_1a029186.gif\"/>\n\ncm³.</p><p>\nThể\ntích của 1 nguyên tử calcium riêng lẻ là: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_23b514ed.gif\"/>\n\ncm³.</p><p>\nÁp\ndụng công thức thể tích hình cầu \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_3228b0be.gif\"/>\n,\nta có: \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_8cf4c801.gif\"/>\n\ncm³.</p><p>\nBán\nkính \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_e0e4885a.gif\"/>\n\ncm.</p><p>\nĐổi\nđơn vị sang Ångström (1 Å = \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_d6ad614a.gif\"/>\n\ncm), ta thu được \n<img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_cb441e03.gif\"/>\n\nÅ.</p><p>\n-----Hết-----</p><p>\n<br/>\n</p><div><p>\n<span>1</span><img alt=\"Kí hiệu / hình từ đề gốc\" loading=\"lazy\" src=\"tai_nguyen/de3_H10_CHUONG 1_DE 3(2)_html_a29a29af.gif\"/>\n</p>\n<p><br/>\n</p>\n</div>",
+        "answer": "1,96",
+        "source": "H10_CHUONG 1_DE 3(2).docx"
+      }
+    ]
+  }
+]
